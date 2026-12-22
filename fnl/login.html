@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Авторизация — ФНЛ Fantasy</title>
+<meta name="description" content="Вход в личный кабинет ФНЛ Fantasy: авторизация по номеру телефона или e-mail, показ пароля и регистрация на FNL.PRO.">
+<meta name="theme-color" content="#09111A">
+<link rel="icon" type="image/svg+xml" href="assets/logos/fnl.svg">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/leagues.css">
+</head>
+<body data-page="login" class="login-body">
+<div id="fnlTop"></div>
+<main class="page login-page">
+
+  <!-- ================= HERO ================= -->
+  <header class="page-head login-hero">
+    <div class="wrap">
+      <div class="page-head__in">
+        <div class="page-head__main">
+          <nav class="crumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><i></i><b>Авторизация</b></nav>
+          <span class="eyebrow">Вход в личный кабинет · сезон 2026/27</span>
+          <h1>Авторизация</h1>
+          <p class="page-head__lead">Войдите, чтобы собрать состав, следить за очками и участвовать в турнирах <b>ФНЛ Fantasy</b>.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= ФОРМА + БРЕНД-БЛОК ================= -->
+  <div class="wrap">
+    <div class="login-grid">
+
+      <!-- Форма входа -->
+      <section class="login-panel panel panel--glow" aria-labelledby="loginTitle">
+        <div class="login-panel__head">
+          <span class="login-panel__kicker">Вход в аккаунт</span>
+          <h2 class="login-panel__title" id="loginTitle">Рады видеть снова</h2>
+          <p class="login-panel__sub">Используйте телефон или e-mail, указанные при регистрации на FNL.PRO.</p>
+        </div>
+
+        <form class="login-form" id="loginForm" novalidate>
+          <div class="field">
+            <label class="field__label" for="loginId">Номер телефона или E-mail</label>
+            <div class="input-wrap">
+              <span class="input-wrap__ic" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.6"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>
+              </span>
+              <input class="input input--lg" id="loginId" name="login" type="text" inputmode="email" autocomplete="username" autocapitalize="off" spellcheck="false" placeholder="+7 900 000-00-00 или e-mail" required aria-describedby="loginIdError">
+            </div>
+            <p class="field__err" id="loginIdError" role="alert" hidden></p>
+          </div>
+
+          <div class="field">
+            <div class="field__row">
+              <label class="field__label" for="loginPass">Пароль</label>
+              <button type="button" class="login-forgot" id="forgotLink">Забыли пароль?</button>
+            </div>
+            <div class="input-wrap input-wrap--pw">
+              <span class="input-wrap__ic" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="1"/><path d="M8 10.5V7.8a4 4 0 0 1 8 0v2.7M12 14.6v2.4"/></svg>
+              </span>
+              <input class="input input--lg" id="loginPass" name="password" type="password" autocomplete="current-password" placeholder="Введите пароль" required aria-describedby="loginPassError">
+              <button type="button" class="pw__toggle" id="pwToggle" aria-label="Показать пароль" aria-pressed="false" title="Показать пароль">
+                <svg class="pw__eye pw__eye--show" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12S6 5.8 12 5.8 21.5 12 21.5 12 18 18.2 12 18.2 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+                <svg class="pw__eye pw__eye--hide" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l16 16M10.6 6.1A9.8 9.8 0 0 1 12 6c6 0 9.5 6 9.5 6a17.5 17.5 0 0 1-3.2 3.9M6.4 7.7A17 17 0 0 0 2.5 12S6 18 12 18a9.5 9.5 0 0 0 3.9-.8"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg>
+              </button>
+            </div>
+            <p class="field__err" id="loginPassError" role="alert" hidden></p>
+          </div>
+
+          <button class="btn btn--lg btn--block login-submit" type="submit" id="loginSubmit">
+            <span>Войти
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+            </span>
+          </button>
+
+          <div class="login-divider"><span>или</span></div>
+
+          <a class="btn btn--lg btn--block btn--ghost login-register" href="https://fnl.pro/" target="_blank" rel="noopener">
+            <span>Регистрация на FNL.PRO
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M10 5H5v14h14v-5"/></svg>
+            </span>
+          </a>
+
+          <p class="login-legal note">Входя в аккаунт, вы соглашаетесь с <a href="rules.html">правилами</a> и <a href="https://fantasy.fnl.pro/filestorage/fantasy/fantasy_rules_s2.pdf" target="_blank" rel="noopener">условиями участия</a> ФНЛ Fantasy.</p>
+        </form>
+      </section>
+
+      <!-- Бренд-блок -->
+      <aside class="login-promo" aria-label="О ФНЛ Fantasy">
+        <div class="login-promo__bg" aria-hidden="true"></div>
+        <div class="login-promo__top">
+          <img class="login-promo__logo" src="assets/logos/fantasy.svg" alt="ФНЛ Fantasy League" width="148" height="38">
+          <span class="badge badge--solid"><i></i>Сезон 2026/27</span>
+        </div>
+
+        <div class="login-promo__main">
+          <span class="eyebrow">Фэнтези на Лигу PARI</span>
+          <h2 class="login-promo__title">Твой состав.<br>Твоя <em>игра</em>.<br>Твоя лига.</h2>
+          <p class="login-promo__lead">Собери виртуальную команду из футболистов Лиги PARI, набирай очки в каждом туре и соревнуйся с друзьями и болельщиками всех 18 клубов.</p>
+        </div>
+
+        <ul class="login-promo__features">
+          <li>
+            <b class="login-promo__num">01</b>
+            <div><span class="login-promo__ft">Собери состав</span><small>18 клубов Лиги PARI и реальная статистика туров</small></div>
+          </li>
+          <li>
+            <b class="login-promo__num">02</b>
+            <div><span class="login-promo__ft">Набирай очки</span><small>Очки за действия футболистов в матчах тура</small></div>
+          </li>
+          <li>
+            <b class="login-promo__num">03</b>
+            <div><span class="login-promo__ft">Играй с друзьями</span><small>Личные лиги, H2H-турниры и «Царь горы»</small></div>
+          </li>
+        </ul>
+
+        <div class="login-promo__foot">
+          <a class="btn btn--sm btn--ghost" href="rules.html"><span>Правила игры</span></a>
+          <span class="login-promo__sponsor"><span>Титульный спонсор</span><img src="assets/logos/pari.svg" alt="PARI" width="94" height="18"></span>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+
+</main>
+<div id="fnlFoot"></div>
+<div id="fnlMobNav"></div>
+<script src="assets/js/shell.js"></script>
+<script src="assets/js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,657 @@
+/* ==========================================================================
+   ФНЛ Fantasy · новая вёрстка на дизайн-системе fnl.pro (20.12.2026)
+   leagues.css — страничные стили для leagues.html, profile.html, login.html.
+   Токены, кнопки, поля, таблицы, модалки — в base.css (не редактируется).
+   ========================================================================== */
+
+/* ==========================================================================
+   00. Общие мелочи для трёх страниц
+   ========================================================================== */
+.input--lg{height:52px;padding:0 16px;font-size:15px}
+.input.is-invalid,.input.is-invalid:hover{border-color:var(--red);background:rgba(214,38,40,.08)}
+.input.is-invalid:focus{border-color:#FF7779;background:rgba(214,38,40,.08)}
+.field__err{margin:0;font:400 12.5px/1.45 var(--font-norms);color:#FF8587}
+.field__err:not([hidden]){display:block}
+.modal__title{overflow-wrap:anywhere}
+.modal__text{overflow-wrap:anywhere}
+.modal__text b{color:#fff;font-weight:700}
+
+.linklike{display:inline;padding:0;margin:0;border:0;background:none;color:var(--green);font:inherit;letter-spacing:inherit;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:rgba(5,206,124,.45);text-underline-offset:3px;transition:color .15s var(--ease),text-decoration-color .15s var(--ease)}
+.linklike:hover{color:#fff;text-decoration-color:#fff}
+.linklike:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+
+@keyframes rowFlash{
+  0%{box-shadow:inset 0 0 0 1px var(--green),inset 0 0 34px rgba(5,206,124,.38)}
+  100%{box-shadow:inset 0 0 0 1px rgba(5,206,124,0),inset 0 0 34px rgba(5,206,124,0)}
+}
+@keyframes btnShake{
+  0%,100%{transform:skewX(-16deg) translateX(0)}
+  20%{transform:skewX(-16deg) translateX(-5px)}
+  40%{transform:skewX(-16deg) translateX(5px)}
+  60%{transform:skewX(-16deg) translateX(-3px)}
+  80%{transform:skewX(-16deg) translateX(3px)}
+}
+
+/* ==========================================================================
+   01. LEAGUES · hero + «Лиги сезона»
+   ========================================================================== */
+.leagues-hero{padding-bottom:30px}
+.leagues-hero .page-head__side{flex:0 1 352px;min-width:0}
+
+.hero-plate{position:relative;width:100%;max-width:352px;padding:18px 22px 14px;overflow:hidden;
+  background:linear-gradient(160deg,#13212d 0%,#0e1822 55%,#0b141c 100%);
+  border:1px solid var(--line)}
+.hero-plate::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;
+  background:linear-gradient(180deg,var(--green) 0%,rgba(5,206,124,.05) 82%)}
+.hero-plate::after{content:"";position:absolute;right:-38px;top:-38px;width:118px;height:118px;
+  border:1px solid rgba(5,206,124,.22);transform:rotate(45deg);pointer-events:none}
+.hero-plate__top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;padding-bottom:10px;border-bottom:1px solid rgba(52,62,75,.6)}
+.hero-plate__kicker{font:700 10px/1 var(--font-runs);letter-spacing:.16em;text-transform:uppercase;color:var(--green)}
+.hero-plate__season{font:700 13px/1 var(--font-runs);letter-spacing:.05em;color:#fff}
+.hero-plate__row{display:flex;align-items:center;gap:14px;padding:9px 0}
+.hero-plate__row + .hero-plate__row{border-top:1px solid rgba(52,62,75,.42)}
+.hero-plate__n{flex:none;width:62px;font:900 38px/1 var(--font-runs);letter-spacing:-.02em;color:#fff}
+.hero-plate__row:first-of-type .hero-plate__n{color:var(--green)}
+.hero-plate__body{display:flex;flex-direction:column;gap:2px;min-width:0}
+.hero-plate__t{font:700 14px/1.2 var(--font-runs);letter-spacing:.02em;text-transform:uppercase;color:#fff}
+.hero-plate__body small{font:400 12px/1.35 var(--font-norms);color:var(--muted)}
+.hero-plate__foot{display:flex;align-items:center;gap:7px;margin-top:7px;padding-top:10px;border-top:1px solid rgba(52,62,75,.6);font:400 11px/1.35 var(--font-norms);color:var(--dim)}
+
+/* заголовок секции + счётчик */
+.leagues-sechead{align-items:flex-end;margin-bottom:16px}
+.leagues-sechead__main{min-width:0;flex:1 1 420px}
+.leagues-sechead__main .sec-note{margin-top:8px;max-width:680px}
+.leagues-count{display:inline-flex;align-items:baseline;gap:5px;flex:none;padding:8px 12px;border:1px solid var(--line-soft);background:rgba(16,24,32,.7);font:700 11px/1 var(--font-runs);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.leagues-count b{font:900 18px/1 var(--font-runs);color:var(--green);letter-spacing:0}
+.leagues-count em{font-style:normal;color:var(--dim)}
+
+/* ==========================================================================
+   02. LEAGUES · создание лиги
+   ========================================================================== */
+.league-create{position:relative;overflow:hidden;padding:20px 24px 18px;
+  background:radial-gradient(520px 240px at 88% 0%,rgba(5,206,124,.14),transparent 70%),linear-gradient(120deg,#12202b 0%,#101a23 55%,#0d161f 100%);
+  border:1px solid var(--line-soft);
+  clip-path:polygon(0 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%)}
+.league-create::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--green);transition:background .2s var(--ease)}
+.league-create.is-locked{background:linear-gradient(120deg,#171f27 0%,#111a22 55%,#0d161f 100%);border-color:var(--line)}
+.league-create.is-locked::before{background:var(--gold)}
+.league-create__form{display:flex;align-items:flex-start;gap:16px}
+.league-create__locked{display:flex;align-items:center;gap:16px}
+.league-create__icon{flex:none;width:48px;height:48px;display:grid;place-items:center;background:rgba(5,206,124,.12);border:1px solid rgba(5,206,124,.42);color:var(--green)}
+.league-create__icon svg{width:24px;height:24px;display:block}
+.league-create__icon--lock{background:rgba(255,188,0,.09);border-color:rgba(255,188,0,.42);color:var(--gold)}
+.league-create__body{flex:1 1 auto;min-width:0}
+.league-create__top{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:11px}
+.league-create__k{display:block;margin-bottom:4px;font:700 9.5px/1.2 var(--font-runs);letter-spacing:.15em;text-transform:uppercase;color:var(--green)}
+.league-create.is-locked .league-create__k{color:var(--gold)}
+.league-create__title{margin:0;font:900 24px/1.05 var(--font-runs);letter-spacing:0;text-transform:uppercase;color:#fff}
+.league-create__limit{font:400 11.5px/1.3 var(--font-norms);color:var(--dim);white-space:nowrap}
+.league-create__row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:stretch}
+.league-create__input{height:52px;font-size:16px;background:rgba(29,38,49,.82)}
+.league-create__btn{height:52px;padding:0 26px;font-size:15px}
+.league-create .field__err{margin-top:8px}
+.league-create__locked-title{display:block;margin-bottom:4px;font:900 20px/1.14 var(--font-runs);text-transform:uppercase;color:#fff;letter-spacing:0}
+.league-create__locked-text{max-width:660px;margin:0;font:400 13.5px/1.5 var(--font-norms);color:var(--muted)}
+.league-create__locked-text b{color:#fff;font-weight:700}
+.league-create__to{flex:none;align-self:center}
+
+/* ==========================================================================
+   03. LEAGUES · входящее приглашение
+   ========================================================================== */
+.invite-strip{display:flex;align-items:center;gap:14px;margin-top:12px;padding:13px 18px;
+  background:linear-gradient(90deg,rgba(0,199,177,.14) 0%,rgba(0,199,177,.02) 70%),#0f1a22;
+  border:1px solid rgba(0,199,177,.42);border-left:3px solid var(--teal)}
+.invite-strip__ic{flex:none;width:42px;height:42px;display:grid;place-items:center;border:1px solid rgba(0,199,177,.45);background:rgba(0,199,177,.1);color:#39D9C5}
+.invite-strip__ic svg{width:21px;height:21px;display:block}
+.invite-strip__body{flex:1 1 200px;min-width:0;display:flex;flex-direction:column;gap:1px}
+.invite-strip__k{font:700 9.5px/1.2 var(--font-runs);letter-spacing:.14em;text-transform:uppercase;color:#39D9C5}
+.invite-strip__title{font:700 16px/1.25 var(--font-runs);color:#fff;letter-spacing:.01em}
+.invite-strip__meta{font:400 12.5px/1.4 var(--font-norms);color:var(--muted)}
+.invite-strip__meta b{color:#DCE3E9;font-weight:700}
+.invite-strip__btn{flex:none}
+
+/* ==========================================================================
+   04. LEAGUES · таблица «Мои лиги»
+   ========================================================================== */
+.my-leagues-scroll{margin-top:14px;scroll-margin-top:110px}
+.my-leagues-tbl{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0 6px}
+.my-leagues-tbl th{padding:4px 16px 6px;font:700 10.5px/1.2 var(--font-runs);letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.my-leagues-tbl th:nth-child(1){width:auto;padding-left:19px}
+.my-leagues-tbl th:nth-child(2){width:112px}
+.my-leagues-tbl th:nth-child(3){width:430px}
+.my-leagues-tbl td{height:auto;padding:12px 16px;vertical-align:middle;background:#101a23;
+  border-top:1px solid rgba(52,62,75,.42);border-bottom:1px solid rgba(52,62,75,.42);
+  font:400 13.5px/1.4 var(--font-norms);color:#fff}
+.my-leagues-tbl td:last-child{border-right:1px solid rgba(52,62,75,.42)}
+.my-leagues-tbl tbody tr:hover td{background:#16232e}
+.my-league-row td:first-child{border-left:3px solid var(--line)}
+.my-league-row--member td:first-child{border-left-color:var(--blue)}
+.my-league-row--owner td:first-child{border-left-color:var(--green)}
+.my-leagues-tbl tbody tr.my-league-row--owner td{background:#0e1f1e}
+.my-leagues-tbl tbody tr.my-league-row--owner:hover td{background:#112a25}
+.my-league-row.is-new td{animation:rowFlash .95s ease-out}
+
+.my-league__id{display:flex;align-items:center;gap:13px;min-width:0}
+.my-league__mono{flex:none;width:38px;height:38px;display:grid;place-items:center;background:var(--panel-2);border:1px solid var(--line-soft);color:#fff;font:900 17px/1 var(--font-runs);text-transform:uppercase}
+.my-league-row--system .my-league__mono{color:var(--muted);background:rgba(52,62,75,.3)}
+.my-league-row--member .my-league__mono{background:rgba(78,141,255,.12);border-color:rgba(78,141,255,.45);color:#8FB5FF}
+.my-league-row--owner .my-league__mono{background:rgba(5,206,124,.14);border-color:rgba(5,206,124,.5);color:var(--green)}
+.my-league__text{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:5px}
+.my-league__title{display:flex;align-items:center;gap:9px;flex-wrap:wrap;min-width:0}
+.my-league__title b{font:700 17px/1.2 var(--font-runs);letter-spacing:.01em;color:#fff;overflow-wrap:anywhere}
+.my-league__members{display:inline-flex;align-items:center;gap:6px;margin:0;padding:0;border:0;background:none;color:var(--muted);font:400 13px/1.3 var(--font-norms);text-decoration:none;text-transform:none;letter-spacing:0;cursor:pointer;transition:color .15s var(--ease)}
+.my-league__members svg{width:14px;height:14px;flex:none;color:var(--dim);transition:color .15s var(--ease)}
+.my-league__members:hover{color:var(--green);text-decoration:none}
+.my-league__members:hover svg{color:var(--green)}
+.my-league__place{white-space:nowrap}
+.place-num{font:900 26px/1 var(--font-runs);letter-spacing:-.01em;color:#fff}
+.my-league-row--owner .place-num{color:var(--green)}
+.place-sub{margin-left:6px;font:400 11.5px/1 var(--font-norms);color:var(--dim);white-space:nowrap}
+.my-league__acts{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.my-league__danger:hover{border-color:var(--red)!important;color:#FF8587!important;background:rgba(214,38,40,.08)!important}
+
+.leagues-foot{display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;margin-top:10px}
+.leagues-reset{font:700 11px/1.3 var(--font-runs);letter-spacing:.05em;text-transform:uppercase;color:var(--muted);text-decoration:none;white-space:nowrap}
+.leagues-reset:hover{color:var(--green)}
+.leagues-reset::before{content:"↺ ";font-size:12px}
+
+/* ==========================================================================
+   05. LEAGUES · официальные лиги клубов
+   ========================================================================== */
+.clubs-tools{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.clubs-search{width:240px;max-width:100%}
+.clubs-search .input{height:40px;background:#101a23}
+.clubs-found{font:700 10.5px/1.2 var(--font-runs);letter-spacing:.08em;text-transform:uppercase;color:var(--dim);white-space:nowrap}
+
+.club-rules{display:flex;align-items:flex-start;flex-wrap:wrap;gap:8px 12px;padding:13px 16px;margin-bottom:12px;background:rgba(16,24,32,.85);border:1px solid var(--line-soft);border-left:3px solid var(--green)}
+.club-rules__ic{flex:none;width:20px;height:20px;color:var(--green);margin-top:1px}
+.club-rules__ic svg{width:20px;height:20px;display:block}
+.club-rules__text{flex:1 1 260px;min-width:0;margin:0;font:400 13px/1.55 var(--font-norms);color:#B9C4CD}
+.club-rules__link{flex:none;margin-top:2px}
+
+.club-current{display:flex;align-items:center;gap:12px;padding:11px 16px;margin-bottom:12px;background:rgba(5,206,124,.1);border:1px solid rgba(5,206,124,.4);border-left:3px solid var(--green)}
+.club-current__ic{flex:none;width:28px;height:28px;display:grid;place-items:center;background:var(--green);color:#09111A}
+.club-current__ic svg{width:16px;height:16px;display:block}
+.club-current__body{min-width:0;display:flex;flex-direction:column;gap:1px}
+.club-current__body b{font:700 14px/1.3 var(--font-runs);letter-spacing:.01em;color:#fff}
+.club-current__body span{font:400 12px/1.4 var(--font-norms);color:var(--muted)}
+
+.clubs-tbl{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0 4px}
+.clubs-tbl th{padding:6px 14px 8px;font:700 10.5px/1.2 var(--font-runs);letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.clubs-tbl th:nth-child(1){width:auto;padding-left:17px}
+.clubs-tbl th:nth-child(2){width:150px}
+.clubs-tbl th:nth-child(3){width:152px}
+.clubs-tbl .club-th-action{text-align:center}
+.clubs-tbl td{height:52px;padding:8px 14px;background:#101a23;border-top:1px solid rgba(52,62,75,.38);border-bottom:1px solid rgba(52,62,75,.38)}
+.clubs-tbl td:first-child{border-left:3px solid transparent}
+.clubs-tbl td:last-child{border-right:1px solid rgba(52,62,75,.38)}
+.clubs-tbl tbody tr:hover td{background:#17242f}
+.clubs-tbl .t-team{gap:11px}
+.clubs-tbl .t-team img{width:32px;height:32px}
+.clubs-tbl .t-team span{font:700 14.5px/1.25 var(--font-norms);color:#fff}
+.clubs-tbl .club-members{text-align:center;font-variant-numeric:tabular-nums;white-space:nowrap}
+.club-count{font:700 15px/1 var(--font-norms);color:#fff}
+.club-members__label{display:none}
+.clubs-tbl td.club-action{text-align:center;white-space:nowrap}
+.clubs-tbl .btn--join{border-color:var(--line);color:#E8EDF1}
+.clubs-tbl tbody tr:hover .btn--join{background:var(--green);border-color:var(--green);color:#09111A}
+.btn--join{height:36px;padding:0 16px;font-size:12px;min-width:96px}
+.club-joined{min-height:36px;height:36px;padding:0 12px;gap:5px;font-size:9.5px}
+.club-joined svg{width:13px;height:13px;display:block;flex:none}
+.clubs-tbl tbody tr.is-joined td,.clubs-tbl tbody tr.is-joined:hover td{background:rgba(5,206,124,.13)}
+.clubs-tbl tbody tr.is-joined td:first-child{border-left-color:var(--green)}
+.clubs-tbl tbody tr.is-joined .club-count{color:var(--green)}
+.clubs-tbl tr.is-new td{animation:rowFlash .95s ease-out}
+.clubs-tbl tr.is-flash td{animation:rowFlash 1.2s ease-out}
+.clubs-empty td{background:transparent!important;border:0!important;padding:0!important}
+.clubs-empty .empty{padding:26px 18px}
+.clubs-empty .linklike{font-size:inherit}
+.clubs-note{margin-top:10px}
+
+/* ==========================================================================
+   06. LEAGUES · модалки (участники, приглашение, подтверждения)
+   ========================================================================== */
+.members-self{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0 12px;padding:10px 14px;background:rgba(5,206,124,.13);border:1px solid rgba(5,206,124,.42);border-left:3px solid var(--green);font:700 13px/1.3 var(--font-norms);color:#EAF3EE}
+.members-self__ic{flex:none;width:20px;height:20px;color:var(--green)}
+.members-self__ic svg{width:20px;height:20px;display:block}
+.members-self__txt b{font:900 17px/1 var(--font-runs);color:var(--green);padding:0 1px}
+.members-self__total{margin-left:auto;font:700 10px/1.2 var(--font-runs);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.members-scroll{border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);padding:4px 0}
+.members-tbl{width:100%;table-layout:fixed}
+.members-tbl thead th{padding:6px 12px}
+.members-tbl th:nth-child(1){width:88px}
+.members-tbl th:nth-child(3){width:92px}
+.members-tbl td{padding:8px 12px;height:50px}
+.members-tbl td.members-place span{display:inline-flex;align-items:center;justify-content:center;min-width:30px;height:28px;padding:0 6px;background:rgba(52,62,75,.42);font:700 13px/1 var(--font-runs);color:#fff}
+.members-tbl tr.is-self .members-place span{background:var(--green);color:#09111A}
+.member{display:flex;align-items:center;gap:10px;min-width:0}
+.member__ava{flex:none;width:30px;height:30px;display:grid;place-items:center;background:var(--panel-3);border:1px solid var(--line-soft);font:700 10px/1 var(--font-runs);letter-spacing:.03em;color:#CBD5DD;text-transform:uppercase}
+.member__name{min-width:0;font:700 14px/1.3 var(--font-norms);color:#fff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.member__you{flex:none;min-height:20px;padding:2px 6px;font-size:9px}
+.members-tbl tr.is-self .member__ava{background:var(--green);border-color:var(--green);color:#09111A}
+.members-tbl td.members-pts{font:700 15px/1 var(--font-norms);font-variant-numeric:tabular-nums;color:#fff}
+.members-tbl tr.is-self td.members-pts{color:var(--green)}
+.members-gap td{background:transparent!important;height:auto!important;padding:6px 12px!important;text-align:center;font:700 10px/1.3 var(--font-runs)!important;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)!important}
+
+.invite-link{display:flex;align-items:stretch;gap:14px;flex-wrap:wrap;margin:2px 0 10px}
+.invite-link .input{flex:1 1 220px;min-width:0;height:46px;padding:0 12px;background:#0b1218;border:1px solid var(--line);font:400 11.5px/1.3 var(--mono);color:#C3CCD4;text-overflow:ellipsis}
+.invite-link .input:focus{border-color:var(--green);background:#0b1218}
+.invite-link .btn{height:46px;flex:none;padding:0 18px}
+.invite-code{display:flex;align-items:center;gap:8px;margin-bottom:8px;font:400 11.5px/1.3 var(--font-norms);color:var(--dim)}
+.invite-code b{font:700 11px/1.2 var(--mono);letter-spacing:.05em;color:var(--muted);padding:2px 6px;border:1px solid var(--line-soft);background:rgba(29,38,49,.6)}
+.invite-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin:2px 0 4px;background:var(--line-soft);border:1px solid var(--line-soft)}
+.invite-facts > div{min-width:0;padding:10px 12px;background:var(--panel-2);display:flex;flex-direction:column;gap:3px}
+.invite-facts span{font:700 9px/1.2 var(--font-runs);letter-spacing:.13em;text-transform:uppercase;color:var(--dim)}
+.invite-facts b{font:700 13px/1.3 var(--font-runs);letter-spacing:.01em;color:#fff;overflow-wrap:anywhere}
+
+.modal__warn{display:flex;align-items:flex-start;gap:10px;margin:0 0 4px;padding:12px 14px;background:rgba(255,188,0,.08);border:1px solid rgba(255,188,0,.38);border-left:3px solid var(--gold);font:400 13px/1.5 var(--font-norms);color:#F1E4C0}
+.modal__warn svg{flex:none;width:18px;height:18px;margin-top:1px;color:var(--gold)}
+
+/* ==========================================================================
+   07. PROFILE · hero, карточка команды
+   ========================================================================== */
+.profile-hero{padding-bottom:28px}
+.profile-hero .page-head__main{flex:1 1 440px}
+.profile-hero .page-head__side{flex:0 1 440px;min-width:0}
+.account-card{position:relative;display:flex;align-items:center;gap:14px;width:100%;max-width:440px;padding:15px 18px;overflow:hidden;
+  background:radial-gradient(320px 160px at 100% 0%,rgba(5,206,124,.16),transparent 70%),linear-gradient(135deg,#13212d 0%,#0e1822 60%,#0b141c 100%);
+  border:1px solid var(--line)}
+.account-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(180deg,var(--green),rgba(5,206,124,.05))}
+.account-card__ava{flex:none;width:64px;height:64px;padding:2px;border-radius:50%;border:2px solid var(--green);background:#0b1218;overflow:hidden}
+.account-card__ava img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.account-card__body{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:3px}
+.account-card__k{font:700 9.5px/1.2 var(--font-runs);letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
+.account-card__name{font:900 26px/1.05 var(--font-runs);text-transform:uppercase;color:#fff;letter-spacing:.01em;overflow-wrap:break-word;word-break:normal}
+.account-card__name.is-long{font-size:17px;line-height:1.1}
+.account-card__name.is-xlong{font-size:15px;line-height:1.12}
+.account-card__sub{display:inline-flex;align-items:center;gap:6px;font:400 11.5px/1.3 var(--font-norms);color:var(--muted)}
+.account-card__place{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:1px;padding-left:12px;border-left:1px solid var(--line-soft)}
+.account-card__place-k{font:700 9px/1.2 var(--font-runs);letter-spacing:.1em;text-transform:uppercase;color:var(--dim);text-align:right}
+.account-card__place-v{font:900 29px/1 var(--font-runs);letter-spacing:-.01em;color:var(--green)}
+.account-card__place-s{font:400 11px/1.3 var(--font-norms);color:var(--muted);white-space:nowrap}
+.account-card__place-s b{color:#fff;font-weight:700}
+
+/* ==========================================================================
+   08. PROFILE · раскладка, панели, форма команды, согласия
+   ========================================================================== */
+.profile-layout{display:grid;grid-template-columns:minmax(0,1fr) 392px;gap:24px;align-items:start}
+.profile-main{min-width:0}
+.profile-side{min-width:0}
+
+.profile-panel{padding:22px 24px 22px;margin-bottom:16px;background:var(--panel);border:1px solid var(--line-soft)}
+.profile-panel::before{content:"";position:absolute;left:0;top:0;width:52px;height:3px;background:var(--green)}
+.profile-panel__head{display:flex;align-items:center;justify-content:space-between;gap:10px 14px;flex-wrap:wrap;margin-bottom:16px}
+.profile-panel__head .h-sec{margin:0}
+.profile-panel__tag{display:inline-flex;align-items:center;gap:6px;font:700 9.5px/1.2 var(--font-runs);letter-spacing:.12em;text-transform:uppercase;color:var(--dim);white-space:nowrap}
+.profile-panel__tag i{width:5px;height:5px;border-radius:50%;background:var(--green);display:inline-block}
+
+.team-form{display:flex;flex-direction:column;gap:8px}
+.team-form__row{display:flex;align-items:stretch;gap:18px}
+.team-form__input{flex:1 1 auto;min-width:0;max-width:460px;height:50px;font-size:16px;background:var(--panel-2)}
+.team-form__btn{flex:none;height:50px;padding:0 22px;font-size:13.5px}
+.team-form__btn.is-ok{background:#fff;border-color:#fff;color:#09111A}
+.team-form__foot{display:flex;align-items:flex-start;justify-content:space-between;gap:6px 14px;flex-wrap:wrap}
+.team-form__foot .note{max-width:540px}
+
+.consents{display:flex;flex-direction:column;gap:12px}
+.consent-row{display:flex;align-items:flex-start;gap:11px}
+.consent-check{flex:none}
+.consent-row__text{min-width:0;font:400 14px/1.5 var(--font-norms);color:#DDE3E8}
+.consent-row__text .linklike{text-decoration-color:rgba(5,206,124,.5)}
+.consents-warn{display:flex;align-items:flex-start;gap:8px;margin-top:14px;padding:10px 12px;background:rgba(214,38,40,.09);border:1px solid rgba(214,38,40,.42);font:400 12.5px/1.45 var(--font-norms);color:#FFB3B4}
+.consents-warn svg{flex:none;width:17px;height:17px;margin-top:1px;color:#FF8587}
+.consents-note{margin-top:12px}
+
+.profile-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:2px}
+.profile-actions__main{min-width:180px}
+.profile-logout:hover{border-color:var(--red);color:#FF8587;background:rgba(214,38,40,.07)}
+
+/* полезное */
+.profile-side__head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:2px 0 14px}
+.profile-side__head .h-sec{margin:0}
+.quick-links{display:flex;flex-direction:column;gap:8px}
+.quick-link{display:flex;align-items:center;gap:12px;min-width:0;padding:12px 14px;background:var(--panel);border:1px solid var(--line-soft);color:#fff;transition:border-color .15s var(--ease),background .15s var(--ease)}
+.quick-link:hover{color:#fff;border-color:var(--green);background:#121e29}
+.quick-link__ic{flex:none;width:42px;height:42px;display:grid;place-items:center;background:var(--panel-2);border:1px solid var(--line-soft);color:var(--green);transition:background .15s var(--ease),color .15s var(--ease),border-color .15s var(--ease)}
+.quick-link__ic svg{width:20px;height:20px;display:block}
+.quick-link:hover .quick-link__ic{background:var(--green);border-color:var(--green);color:#09111A}
+.quick-link__body{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.quick-link__body b{font:700 13.5px/1.25 var(--font-runs);letter-spacing:.02em;text-transform:uppercase;color:#fff}
+.quick-link__body small{font:400 12px/1.4 var(--font-norms);color:var(--muted)}
+.quick-link__arr{flex:none;color:var(--dim);font:700 16px/1 var(--font-runs);transition:transform .15s var(--ease),color .15s var(--ease)}
+.quick-link:hover .quick-link__arr{color:var(--green);transform:translateX(3px)}
+.profile-tip{margin-top:14px;padding:16px 18px;background:linear-gradient(160deg,rgba(5,206,124,.1),rgba(16,24,32,.65));border:1px solid var(--line-soft);border-top:2px solid var(--green)}
+.profile-tip__k{display:inline-block;margin-bottom:7px;font:700 9.5px/1 var(--font-runs);letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
+.profile-tip p{margin:0 0 10px;font:400 13px/1.55 var(--font-norms);color:#C3CCD4}
+
+/* модалки профиля */
+.doc-links{display:flex;flex-direction:column;gap:8px;margin:2px 0 4px}
+.doc-link{display:flex;align-items:center;gap:12px;padding:11px 13px;background:var(--panel-2);border:1px solid var(--line-soft);color:#fff;transition:border-color .15s var(--ease),background .15s var(--ease)}
+.doc-link:hover{border-color:var(--green);color:#fff;background:#222d3a}
+.doc-link__ic{flex:none;width:38px;height:38px;display:grid;place-items:center;background:rgba(5,206,124,.1);border:1px solid rgba(5,206,124,.35);color:var(--green)}
+.doc-link__ic svg{width:19px;height:19px;display:block}
+.doc-link__body{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.doc-link__body b{font:700 12.5px/1.3 var(--font-runs);letter-spacing:.02em;color:#fff}
+.doc-link__body small{font:400 11.5px/1.3 var(--font-norms);color:var(--muted)}
+.doc-link__arr{flex:none;color:var(--green);font:700 16px/1 var(--font-runs)}
+
+.consent-scroll{max-height:min(56vh,520px);margin:6px 0 2px;padding:4px 16px 4px 0;overflow-y:auto;overscroll-behavior:contain;border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+.consent-scroll:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.consent-doc{padding:14px 0 10px;font:400 13.5px/1.62 var(--font-norms);color:#C3CCD4}
+.consent-doc p{margin:0 0 12px}
+.consent-doc p:last-child{margin-bottom:0}
+.consent-doc h3{margin:20px 0 8px;font:700 12.5px/1.35 var(--font-runs);letter-spacing:.07em;text-transform:uppercase;color:#fff}
+.consent-doc a{color:var(--green);text-decoration:underline;text-underline-offset:2px}
+.consent-doc a:hover{color:#fff}
+.consent-list{display:flex;flex-direction:column;gap:5px;margin:0 0 14px;padding:0;list-style:none}
+.consent-list li{position:relative;padding-left:16px}
+.consent-list li::before{content:"";position:absolute;left:0;top:.68em;width:5px;height:5px;background:var(--green);transform:skewX(-20deg)}
+.consent-doc__more{margin-top:16px!important;padding-top:12px;border-top:1px solid var(--line-soft)}
+.consent-doc__more a{font:700 12px/1.4 var(--font-runs);letter-spacing:.03em;text-decoration:none}
+
+/* ==========================================================================
+   09. LOGIN · раскладка, форма, бренд-блок
+   ========================================================================== */
+.login-page{padding-bottom:48px}
+.login-hero{padding-bottom:22px}
+.login-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:stretch}
+
+.login-panel{position:relative;display:flex;flex-direction:column;justify-content:center;min-width:0;padding:32px 34px 30px;
+  background:radial-gradient(520px 260px at 0% 0%,rgba(5,206,124,.12),transparent 68%),linear-gradient(165deg,#13212d 0%,#101a23 55%,#0c151d 100%);
+  border:1px solid var(--line);clip-path:polygon(0 0,100% 0,100% calc(100% - 22px),calc(100% - 22px) 100%,0 100%)}
+.login-panel::before{content:"";position:absolute;left:0;top:0;width:4px;height:104px;background:var(--green)}
+.login-panel__head{margin-bottom:22px}
+.login-panel__kicker{display:block;margin-bottom:8px;font:700 10px/1.2 var(--font-runs);letter-spacing:.16em;text-transform:uppercase;color:var(--green)}
+.login-panel__title{margin:0 0 8px;font:900 clamp(26px,2.6vw,34px)/1.05 var(--font-runs);letter-spacing:0;text-transform:uppercase;color:#fff}
+.login-panel__sub{max-width:430px;margin:0;font:400 13.5px/1.55 var(--font-norms);color:var(--muted)}
+
+.login-form{display:flex;flex-direction:column;gap:16px}
+.field__row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.login-forgot{padding:0;border:0;background:none;font:700 10.5px/1.2 var(--font-runs);letter-spacing:.05em;text-transform:uppercase;color:var(--muted);cursor:pointer;transition:color .15s var(--ease)}
+.login-forgot:hover{color:var(--green)}
+.input-wrap{position:relative;min-width:0}
+.input-wrap__ic{position:absolute;left:14px;top:50%;width:18px;height:18px;transform:translateY(-50%);color:var(--dim);pointer-events:none;transition:color .15s var(--ease)}
+.input-wrap__ic svg{width:18px;height:18px;display:block}
+.input-wrap .input{height:52px;padding-left:42px;font-size:15px}
+.input-wrap--pw .input{padding-right:52px}
+.input-wrap:focus-within .input-wrap__ic{color:var(--green)}
+.pw__toggle{position:absolute;right:4px;top:50%;width:44px;height:44px;transform:translateY(-50%);display:grid;place-items:center;padding:0;border:0;background:none;color:var(--muted);cursor:pointer;transition:color .15s var(--ease)}
+.pw__toggle:hover{color:var(--green)}
+.pw__toggle svg{width:20px;height:20px;display:block}
+.pw__toggle .pw__eye--hide{display:none}
+.pw__toggle.is-on .pw__eye--show{display:none}
+.pw__toggle.is-on .pw__eye--hide{display:block}
+
+.login-submit{height:52px;margin-top:2px;font-size:15px}
+.login-submit.is-loading[disabled]{opacity:.82;pointer-events:none}
+.login-submit.is-shake{animation:btnShake .34s var(--ease)}
+.login-divider{display:flex;align-items:center;gap:12px;font:700 9.5px/1 var(--font-runs);letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+.login-divider::before,.login-divider::after{content:"";flex:1;height:1px;background:var(--line-soft)}
+.login-register{height:50px;font-size:12.5px}
+.login-register:hover{border-color:var(--green);color:var(--green)}
+.login-legal{margin:2px 0 0;text-align:center;font-size:11.5px;line-height:1.55}
+.login-legal a{text-decoration:underline;text-underline-offset:2px}
+
+.login-promo{position:relative;display:flex;flex-direction:column;gap:16px;min-width:0;padding:28px 32px 24px;overflow:hidden;
+  background:radial-gradient(560px 340px at 88% 6%,rgba(5,206,124,.28),transparent 62%),radial-gradient(420px 300px at 0% 100%,rgba(0,199,177,.12),transparent 70%),linear-gradient(150deg,#12232c 0%,#0b1620 48%,#08111a 100%);
+  border:1px solid var(--line);clip-path:polygon(0 0,100% 0,100% 100%,22px 100%,0 calc(100% - 22px))}
+.login-promo > *{position:relative;z-index:1}
+.login-promo__bg{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;background:repeating-linear-gradient(-24deg,rgba(255,255,255,.022) 0 2px,transparent 2px 18px);-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 72%);mask-image:linear-gradient(180deg,#000 0%,transparent 72%)}
+.login-promo__bg::after{content:"FNL";position:absolute;right:-10px;bottom:-52px;font:900 236px/1 var(--font-runs);letter-spacing:-.05em;color:rgba(5,206,124,.07);white-space:nowrap}
+.login-promo__top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.login-promo__logo{height:36px;width:auto;display:block}
+.login-promo__main{padding-top:8px}
+.login-promo__title{margin:10px 0 14px;font:900 clamp(34px,3.7vw,52px)/.98 var(--font-runs);letter-spacing:-.005em;text-transform:uppercase;color:#fff}
+.login-promo__title em{font-style:normal;color:var(--green)}
+.login-promo__lead{max-width:480px;margin:0;font:400 14px/1.6 var(--font-norms);color:#B9C4CD}
+
+.login-promo__features{display:flex;flex-direction:column;margin:0;padding:0;list-style:none;border-top:1px solid rgba(52,62,75,.55)}
+.login-promo__features li{display:flex;align-items:flex-start;gap:12px;padding:10px 0;border-bottom:1px solid rgba(52,62,75,.55)}
+.login-promo__num{flex:none;width:28px;font:900 17px/1.35 var(--font-runs);color:var(--green)}
+.login-promo__ft{display:block;margin-bottom:2px;font:700 13px/1.3 var(--font-runs);letter-spacing:.02em;text-transform:uppercase;color:#fff}
+.login-promo__features small{display:block;font:400 12px/1.4 var(--font-norms);color:var(--muted)}
+.login-promo__foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:15px;border-top:1px solid rgba(52,62,75,.5)}
+.login-promo__sponsor{display:inline-flex;align-items:center;gap:8px;font:400 10px/1.2 var(--font-norms);color:var(--dim)}
+.login-promo__sponsor img{height:16px;width:auto;display:block}
+
+/* ==========================================================================
+   10. Адаптив
+   ========================================================================== */
+@media (max-width:1120px){
+  .profile-layout{grid-template-columns:minmax(0,1fr) 336px;gap:20px}
+  .login-panel{padding:28px 26px 26px}
+  .login-promo{padding:24px 26px 22px}
+  .my-leagues-tbl th:nth-child(3){width:400px}
+  .clubs-tbl th:nth-child(2){width:132px}
+  .clubs-tbl th:nth-child(3){width:140px}
+  .my-league__btn-text{display:none}
+}
+
+@media (max-width:1020px){
+  .login-panel__title{font-size:28px}
+  .login-promo__title{font-size:40px}
+}
+
+@media (max-width:980px){
+  .profile-hero .page-head__side{flex:1 1 100%;display:block}
+  .account-card{max-width:none}
+  .profile-layout{grid-template-columns:minmax(0,1fr)}
+  .profile-side{margin-top:6px}
+  .quick-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .profile-tip{margin-top:12px}
+}
+
+@media (max-width:900px){
+  .leagues-hero .page-head__side{flex:1 1 100%}
+  .hero-plate{max-width:none}
+  .leagues-hero .page-head__side{display:block}
+  .login-grid{grid-template-columns:minmax(0,1fr)}
+  .login-promo{min-height:0}
+  .login-promo__title{font-size:clamp(34px,5.4vw,46px)}
+  .login-promo__bg::after{font-size:190px;bottom:-36px}
+  .profile-hero .page-head__side{flex:1 1 100%;display:block}
+  .account-card{max-width:none}
+
+  /* «Мои лиги» → карточки */
+  .my-leagues-scroll{overflow:visible}
+  .my-leagues-tbl,.my-leagues-tbl tbody{display:block;width:100%}
+  .my-leagues-tbl thead{display:none}
+  .my-leagues-tbl tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:11px 10px;margin-bottom:8px;padding:13px 14px;background:#101a23;border:1px solid rgba(52,62,75,.45);border-left:3px solid var(--line)}
+  .my-leagues-tbl tbody tr:hover td{background:transparent}
+  .my-leagues-tbl tbody td{display:block;width:auto;height:auto;padding:0;background:transparent!important;border:0!important;box-shadow:none}
+  .my-leagues-tbl tr.my-league-row--system{border-left-color:var(--line)}
+  .my-leagues-tbl tr.my-league-row--member{border-left-color:var(--blue)}
+  .my-leagues-tbl tr.my-league-row--owner{border-left-color:var(--green);background:#0e1f1e}
+  .my-league__name{grid-column:1;grid-row:1;min-width:0}
+  .my-league__place{grid-column:2;grid-row:1;align-self:start;text-align:right;padding-top:3px!important}
+  .my-league__actions{grid-column:1/-1;grid-row:2;padding-top:2px!important}
+  .my-league__title b{font-size:16px}
+  .my-league__mono{width:34px;height:34px;font-size:15px}
+  .my-league__id{gap:11px}
+
+  /* клубная таблица → карточки */
+  .clubs-scroll{overflow:visible}
+  .clubs-tbl,.clubs-tbl tbody{display:block;width:100%}
+  .clubs-tbl thead{display:none}
+  .clubs-tbl tr{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:8px;margin-bottom:5px;padding:8px 10px;background:#101a23;border:1px solid rgba(52,62,75,.42);border-left:3px solid transparent}
+  .clubs-tbl tr.is-joined{border-left-color:var(--green);background:rgba(5,206,124,.1)}
+  .clubs-tbl tbody td{display:block;width:auto;height:auto;padding:0;background:transparent!important;border:0!important}
+  .clubs-tbl tbody tr:hover td{background:transparent!important}
+  .clubs-tbl .t-team img{width:28px;height:28px}
+  .clubs-tbl .t-team span{font-size:13px;line-height:1.2;white-space:normal;overflow:visible;text-overflow:clip}
+  .club-members{display:flex!important;flex-direction:column;align-items:center;gap:1px;min-width:38px}
+  .club-members__label{display:block;font:700 8px/1 var(--font-runs);letter-spacing:.07em;text-transform:uppercase;color:var(--dim)}
+  .club-count{font-size:14px}
+  .clubs-tbl td.club-action{display:flex!important;justify-content:flex-end}
+  .clubs-tbl .btn--join{height:32px;min-width:0;padding:0 11px;font-size:10.5px}
+  .club-joined{height:32px;min-height:32px;padding:0 9px;font-size:9px}
+  .clubs-tbl tr.clubs-empty{display:block;padding:0;border:1px dashed var(--line)!important;background:transparent!important}
+  .clubs-tbl tr.clubs-empty td{display:block!important}
+}
+
+@media (max-width:760px){
+  .leagues-hero .page-head__inner,.leagues-hero .page-head__in{gap:18px}
+  .profile-panel{padding:18px 18px 18px}
+  .profile-actions{margin-top:4px}
+  .profile-actions .btn{flex:1 1 auto}
+  .profile-actions__main{min-width:0}
+  .login-panel{padding:24px 20px 22px}
+  .login-promo{padding:22px 20px 20px}
+  .login-promo__title{font-size:clamp(32px,7.4vw,42px)}
+  .account-card__ava{width:56px;height:56px}
+  .account-card__name{font-size:23px}
+  .account-card__place-v{font-size:28px}
+  .doc-link__body b{font-size:12px}
+  .invite-strip{flex-wrap:wrap;padding:12px 14px;gap:10px}
+  .invite-strip__btn{flex:1 1 100%}
+  .league-create{padding:16px}
+  .league-create__form{gap:12px}
+  .league-create__icon{width:40px;height:40px}
+  .league-create__icon svg{width:20px;height:20px}
+  .league-create__title{font-size:21px}
+  .league-create__locked{flex-wrap:wrap;gap:12px}
+  .league-create__to{flex:1 1 100%}
+  .league-create__locked-title{font-size:18px}
+  .leagues-count{padding:6px 10px}
+  .leagues-foot{align-items:flex-start}
+  .hero-plate__body small{font-size:11.5px}
+}
+
+@media (max-width:640px){
+  .login-hero h1{font-size:clamp(28px,8.7vw,46px)}
+  .leagues-hero{padding-bottom:20px}
+  .leagues-sechead{margin-bottom:14px}
+  .sec-head.leagues-sechead .leagues-count{margin-top:2px}
+  .league-create__row{grid-template-columns:minmax(0,1fr)}
+  .league-create__btn{width:100%;height:48px}
+  .league-create__input{height:48px}
+  .league-create__top{margin-bottom:9px}
+  .league-create__limit{display:none}
+  .my-league__acts .btn--sm{height:36px;padding:0 12px;font-size:11.5px}
+  .my-league__actions{padding-top:0!important}
+  .members-self__total{margin-left:0;flex-basis:100%}
+  .members-tbl th:nth-child(1){width:64px}
+  .members-tbl th:nth-child(3){width:68px}
+  .members-tbl td{padding:8px 8px}
+  .members-tbl thead th{padding:6px 8px}
+  .member__ava{width:26px;height:26px;font-size:9px}
+  .member__name{font-size:13px}
+  .member{gap:8px}
+  .invite-facts{grid-template-columns:1fr}
+  .invite-facts > div{flex-direction:row;align-items:baseline;justify-content:space-between;gap:8px;padding:8px 11px}
+  .invite-link .btn{flex:1 1 100%}
+  .doc-link{padding:10px 11px;gap:10px}
+  .doc-link__ic{width:34px;height:34px}
+  .consent-scroll{max-height:52vh}
+  .profile-layout{gap:14px}
+  .profile-panel{margin-bottom:12px}
+  .profile-panel__head{margin-bottom:13px}
+  .team-form__foot .note{font-size:11.5px}
+  .quick-links{grid-template-columns:minmax(0,1fr)}
+  .profile-side__head{margin-bottom:12px}
+  .login-grid{gap:14px}
+  .login-hero{padding-bottom:18px}
+  .login-panel__title{font-size:25px}
+  .login-promo__title{font-size:clamp(30px,8.6vw,40px)}
+  .login-promo__lead{font-size:13.5px}
+  .login-promo__bg::after{font-size:150px;bottom:-28px}
+  .clubs-tools{width:100%}
+  .clubs-search{flex:1 1 160px;width:auto}
+  .hero-plate{padding:14px 16px 12px}
+  .hero-plate__n{font-size:32px;width:44px}
+  .hero-plate__t{font-size:13px}
+  .account-card{padding:13px 14px;gap:11px}
+  .account-card__name.is-long{font-size:15px}
+  .account-card__place{padding-left:11px}
+  .account-card__place-k{font-size:8px}
+  .profile-actions .btn--lg{height:44px;font-size:12.5px}
+}
+
+@media (max-width:480px){
+  .account-card__ava{width:46px;height:46px}
+  .account-card__name{font-size:20px}
+  .account-card__place-v{font-size:24px}
+  .account-card__sub{font-size:10.5px}
+  .account-card__k{font-size:9px}
+  .team-form__row{flex-direction:column}
+  .team-form__input{max-width:none;height:48px}
+  .team-form__btn{width:100%;height:46px}
+  .profile-actions .btn{flex:1 1 100%}
+  .login-panel{padding:20px 16px 18px;clip-path:none}
+  .login-panel__title{font-size:23px}
+  .login-panel__sub{font-size:12.5px}
+  .login-promo{padding:18px 16px 16px;clip-path:none}
+  .login-promo__logo{height:30px}
+  .login-promo__title{font-size:31px}
+  .login-promo__features li{padding:8px 0}
+  .login-promo__foot{gap:10px}
+  .login-submit,.login-register{height:48px}
+  .login-legal{font-size:11px}
+  .leagues-count{font-size:10px;padding:6px 9px}
+  .leagues-count b{font-size:16px}
+  .leagues-count em{display:none}
+  .league-create__icon{display:none}
+  .league-create__title{font-size:20px}
+  .my-league__place{display:flex;flex-direction:column;align-items:flex-end;gap:2px}
+  .place-sub{margin-left:0}
+  .place-num{font-size:23px}
+  .my-leagues-tbl tr{padding:12px 12px}
+  .my-league__acts{gap:6px}
+  .my-league__acts .btn--sm{padding:0 10px;height:34px;font-size:11px}
+  .invite-strip__ic{width:36px;height:36px}
+  .invite-strip__title{font-size:14.5px}
+  .club-rules{padding:11px 12px}
+  .club-rules__text{font-size:12.5px;line-height:1.5}
+  .club-current{padding:10px 12px}
+  .clubs-tbl tr{padding:7px 8px;gap:6px}
+  .clubs-tbl .t-team{gap:7px}
+  .club-members{min-width:32px}
+  .members-self{padding:9px 10px;font-size:12px}
+}
+
+@media (max-width:360px){
+  .leagues-hero h1,.profile-hero h1{font-size:32px}
+  .hero-plate__body small{display:none}
+  .hero-plate__row{padding:7px 0}
+  .hero-plate__n{font-size:28px;width:38px}
+  .account-card{gap:8px;padding:10px;flex-wrap:wrap}
+  .account-card__ava{width:38px;height:38px}
+  .account-card__body{flex:1 1 0}
+  .account-card__name{font-size:18px}
+  .account-card__name.is-long{font-size:15px}
+  .account-card__name.is-xlong{font-size:13px}
+  .account-card__place-v{font-size:22px}
+  .account-card__place{flex:1 1 100%;flex-direction:row;align-items:baseline;justify-content:flex-start;gap:6px;padding:8px 0 0 46px;border-left:0;border-top:1px solid var(--line-soft);margin-top:2px}
+  .account-card__sub{display:none}
+  .leagues-count{display:none}
+  .login-promo__title{font-size:28px}
+  .clubs-search{flex-basis:100%}
+  .clubs-found{margin-left:auto}
+  .my-league__acts .btn--sm{padding:0 8px;height:32px;font-size:10.5px}
+  .profile-panel{padding:15px 14px}
+  .doc-link__body b{font-size:11px}
+  .doc-link__body small{font-size:10.5px}
+  .login-panel{padding:18px 13px 16px}
+  .login-promo{padding:16px 13px 14px}
+}
+
+/* Узкие экраны 320px: локально поджимаем оболочку (base.css не меняем),
+   чтобы шапка и нижняя навигация не давали горизонтальный скролл. */
+@media (max-width:359px){
+  .verbar__in{padding-left:10px;padding-right:10px}
+  .site-head__in{padding:0 10px;gap:4px}
+  .brand{gap:7px}
+  .brand__logo{height:21px}
+  .brand__tag{height:17px;padding:0 5px;font-size:8px}
+  .head-actions{gap:4px}
+  .head-ic{width:30px;height:30px}
+  .head-ic svg{width:16px;height:16px}
+  .userchip{height:34px;padding:0 3px}
+  .userchip img{width:26px;height:26px}
+  .burger{width:34px;height:34px}
+}
+
+/* login: гостевая кнопка «Войти» шире чипа пользователя — поджимаем шапку на узких экранах */
+@media (max-width:400px){
+  .site-head__in{padding-left:10px;padding-right:10px;gap:6px}
+}

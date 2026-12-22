@@ -1,0 +1,62 @@
+{
+ "poyarkov": {
+  "name": "Поярков Н.",
+  "file": "assets/shirts/poyarkov.webp"
+ },
+ "bachinskiy": {
+  "name": "Бачинский М.",
+  "file": "assets/shirts/bachinskiy.webp"
+ },
+ "sheydaev": {
+  "name": "Шейдаев Р.",
+  "file": "assets/shirts/sheydaev.webp"
+ },
+ "bammatgereev": {
+  "name": "Бамматгереев М.",
+  "file": "assets/shirts/bammatgereev.webp"
+ },
+ "berkovskiy": {
+  "name": "Берковский И.",
+  "file": "assets/shirts/berkovskiy.webp"
+ },
+ "kulishev": {
+  "name": "Кулишев А.",
+  "file": "assets/shirts/kulishev.webp"
+ },
+ "gorbunov": {
+  "name": "Горбунов И.",
+  "file": "assets/shirts/gorbunov.webp"
+ },
+ "kalinin": {
+  "name": "Калинин И.",
+  "file": "assets/shirts/kalinin.webp"
+ },
+ "kotin": {
+  "name": "Котин Н.",
+  "file": "assets/shirts/kotin.webp"
+ },
+ "korotkov": {
+  "name": "Коротков А.",
+  "file": "assets/shirts/korotkov.webp"
+ },
+ "lyasov": {
+  "name": "Лясов А.",
+  "file": "assets/shirts/lyasov.webp"
+ },
+ "gyurdzhan": {
+  "name": "Гюрджан А.",
+  "file": "assets/shirts/gyurdzhan.webp"
+ },
+ "shubin": {
+  "name": "Шубин А.",
+  "file": "assets/shirts/shubin.webp"
+ },
+ "lomaev": {
+  "name": "Ломаев И.",
+  "file": "assets/shirts/lomaev.png"
+ },
+ "kamenshchikov": {
+  "name": "Каменщиков Д.",
+  "file": "assets/shirts/kamenshchikov.png"
+ }
+}

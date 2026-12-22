@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Моя команда — ФНЛ Fantasy</title>
+<meta name="description" content="«Локо» в ФНЛ Fantasy: состав на 21-й тур, стоимость 90.5, баланс 9.5, 601 очко и 993-е место. Трансферы, матчи 21-го тура и статистика.">
+<meta name="theme-color" content="#09111A">
+<link rel="icon" type="image/svg+xml" href="assets/logos/fnl.svg">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/team.css">
+</head>
+<body data-page="team">
+<a class="tm-skip" href="#teamBoard">Перейти к составу</a>
+<div id="fnlTop"></div>
+<main class="page tm-page" id="main">
+
+  <!-- ================= HERO ================= -->
+  <section class="tm-hero" aria-labelledby="team-title">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a><i></i><b>Моя команда</b>
+      </nav>
+      <div class="tm-hero__grid">
+        <div class="tm-hero__main">
+          <span class="eyebrow">Сезон 2026/27 · 21 тур</span>
+          <h1 id="team-title">Моя команда</h1>
+          <div class="tm-id">
+            <span class="tm-id__mono" aria-hidden="true"><span>Л</span></span>
+            <span class="tm-id__txt">
+              <span class="tm-id__name">Локо</span>
+              <span class="tm-id__meta"><span>Схема 4-4-2</span><i></i><span>15 игроков</span><i></i><span>Капитан — Поярков Н.</span></span>
+            </span>
+          </div>
+          <p class="page-head__lead">Заявка «Локо» на 21-й тур: <b>15 игроков</b>, схема <b>4-4-2</b>, капитан — <b>Поярков Н.</b> Дедлайн тура — 4 декабря, 15:00 МСК.</p>
+        </div>
+        <aside class="tm-hero__side" aria-label="Текущий тур и действия">
+          <div class="tm-round">
+            <div class="tm-round__txt">
+              <span class="tm-round__k">Текущий тур</span>
+              <span class="tm-round__s">Сезон 2026/27</span>
+            </div>
+            <span class="tm-round__num" aria-hidden="true">21</span>
+          </div>
+          <div class="tm-hero__actions">
+            <button class="btn btn--block" type="button" data-action="squad"><span>Мой состав <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span></button>
+            <button class="btn btn--ghost btn--block" type="button" data-tab-jump="transfers"><span>Трансферы <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+          </div>
+        </aside>
+      </div>
+
+      <div class="tm-kpis" aria-label="Показатели команды">
+        <article class="tm-kpi">
+          <div class="tm-kpi__head"><span class="tm-kpi__label">Стоимость команды</span><span class="tm-kpi__no" aria-hidden="true">01</span></div>
+          <div class="tm-kpi__num">90.5</div>
+          <div class="tm-kpi__foot">Заявка 15/15</div>
+        </article>
+        <article class="tm-kpi">
+          <div class="tm-kpi__head"><span class="tm-kpi__label">Баланс</span><span class="tm-kpi__no" aria-hidden="true">02</span></div>
+          <div class="tm-kpi__num">9.5</div>
+          <div class="tm-kpi__foot">На трансферы</div>
+        </article>
+        <article class="tm-kpi">
+          <div class="tm-kpi__head"><span class="tm-kpi__label">Очки команды</span><span class="tm-kpi__no" aria-hidden="true">03</span></div>
+          <div class="tm-kpi__num">601</div>
+          <div class="tm-kpi__foot">За сезон 2026/27</div>
+        </article>
+        <article class="tm-kpi tm-kpi--green">
+          <div class="tm-kpi__head"><span class="tm-kpi__label">Текущее место</span><span class="tm-kpi__no" aria-hidden="true">04</span></div>
+          <div class="tm-kpi__num">993</div>
+          <div class="tm-kpi__foot">В общем зачёте</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ТУРЫ ================= -->
+  <section class="tm-tours" aria-labelledby="tours-title">
+    <div class="wrap">
+      <div class="sec-head tm-tours__head">
+        <div class="tm-tours__title">
+          <h2 class="h-sec h-sec--sm" id="tours-title">Тур за туром</h2>
+          <p class="sec-note">Очки «Локо» по турам сезона · 601 очко за 19 туров</p>
+        </div>
+        <div class="tm-tours__now">
+          <span class="tm-tours__now-k">Выбранный тур</span>
+          <b id="tourSummary" aria-live="polite">21 тур · 48 очков</b>
+        </div>
+      </div>
+      <div class="tm-tours__bar">
+        <button type="button" class="tm-tours__arrow" id="tourPrev" aria-label="Прокрутить туры назад" aria-controls="tourStrip" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+        <div class="tm-tours__strip" id="tourStrip" role="group" aria-label="Туры сезона 2026/27">
+          <button class="tour" type="button" data-tour="1" data-points="30" aria-pressed="false" aria-label="1 тур — 30 очков"><span class="tour__n">1 тур</span><span class="tour__p">30</span><span class="tour__u">очков</span></button><button class="tour" type="button" data-tour="2" data-points="39" aria-pressed="false" aria-label="2 тур — 39 очков"><span class="tour__n">2 тур</span><span class="tour__p">39</span><span class="tour__u">очков</span></button><button class="tour" type="button" data-tour="3" data-points="19" aria-pressed="false" aria-label="3 тур — 19 очков"><span class="tour__n">3 тур</span><span class="tour__p">19</span><span class="tour__u">очков</span></button><button class="tour" type="button" data-tour="4" data-points="51" aria-pressed="false" aria-label="4 тур — 51 очко"><span class="tour__n">4 тур</span><span class="tour__p">51</span><span class="tour__u">очко</span></button><button class="tour" type="button" data-tour="5" data-points="50" aria-pressed="false" aria-label="5 тур — 50 очков"><span class="tour__n">5 тур</span><span class="tour__p">50</span><span class="tour__u">очков</span></button><button class="tour" type="button" data-tour="6" data-points="25" aria-pressed="false" aria-label="6 тур — 25 очков"><span class="tour__n">6 тур</span><span class="tour__p">25</span><span class="tour__u">очков</span></button><button class="tour" type="button" data-tour="8" data-points="28" aria-pressed="false" aria-label="8 тур — 28 очков"><span class="tour__n">8 тур</span><span class="tour__p">28</span><span class="tour__u">очков</span></button><button class="tour" type="button" data-tour="9" data-points="24" aria-pressed="false" aria-label="9 тур — 24 очка"><span class="tour__n">9 тур</span><span class="tour__p">24</span><span class="tour__u">очка</span></button><button class="tour" type="button" data-tour="10" data-points="36" aria-pressed="false" aria-label="10 тур — 36 очков"><span class="tour__n">10 тур</span><span class="tour__p">36</span><span class="tour__u">очков</span></button><button class="tour" type="button" data-tour="11" data-points="28" aria-pressed="false" aria-label="11 тур — 28 очков"><span class="tour__n">11 тур</span><span class="tour__p">28</span><span class="tour__u">очков</span></button><button class="tour" type="button" data-tour="12" data-points="34" aria-pressed="false" aria-label="12 тур — 34 очка"><span class="tour__n">12 тур</span><span class="tour__p">34</span><span class="tour__u">очка</span></button><button class="tour" type="button" data-tour="13" data-points="21" aria-pressed="false" aria-label="13 тур — 21 очко"><span class="tour__n">13 тур</span><span class="tour__p">21</span><span class="tour__u">очко</span></button><button class="tour" type="button" data-tour="14" data-points="13" aria-pressed="false" aria-label="14 тур — 13 очков"><span class="tour__n">14 тур</span><span class="tour__p">13</span><span class="tour__u">очков</span></button><button class="tour" type="button" data-tour="15" data-points="14" aria-pressed="false" aria-label="15 тур — 14 очков"><span class="tour__n">15 тур</span><span class="tour__p">14</span><span class="tour__u">очков</span></button><button class="tour" type="button" data-tour="16" data-points="24" aria-pressed="false" aria-label="16 тур — 24 очка"><span class="tour__n">16 тур</span><span class="tour__p">24</span><span class="tour__u">очка</span></button><button class="tour" type="button" data-tour="17" data-points="23" aria-pressed="false" aria-label="17 тур — 23 очка"><span class="tour__n">17 тур</span><span class="tour__p">23</span><span class="tour__u">очка</span></button><button class="tour" type="button" data-tour="18" data-points="46" aria-pressed="false" aria-label="18 тур — 46 очков"><span class="tour__n">18 тур</span><span class="tour__p">46</span><span class="tour__u">очков</span></button><button class="tour" type="button" data-tour="20" data-points="48" aria-pressed="false" aria-label="20 тур — 48 очков"><span class="tour__n">20 тур</span><span class="tour__p">48</span><span class="tour__u">очков</span></button><button class="tour is-active" type="button" data-tour="21" data-points="48" aria-pressed="true" aria-label="21 тур — 48 очков"><span class="tour__n">21 тур</span><span class="tour__p">48</span><span class="tour__u">очков</span></button>
+        </div>
+        <button type="button" class="tm-tours__arrow" id="tourNext" aria-label="Прокрутить туры вперёд" aria-controls="tourStrip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ВКЛАДКИ ================= -->
+  <section class="tm-board" id="teamBoard" aria-label="Состав и трансферы">
+    <div class="wrap">
+      <div class="tm-tabs" role="tablist" aria-label="Разделы команды">
+        <button class="tm-tab is-active" id="tab-pitch" type="button" role="tab" aria-selected="true" aria-controls="panel-pitch" data-tab="pitch">
+          <span class="tm-tab__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18"/><path d="M3 12h18M15 9.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0ZM8 3v3h8V3M8 21v-3h8v3"/></svg></span><span class="tm-tab__label">Поле</span><span class="tm-tab__count">15</span>
+        </button>
+        <button class="tm-tab" id="tab-transfers" type="button" role="tab" aria-selected="false" aria-controls="panel-transfers" data-tab="transfers" tabindex="-1">
+          <span class="tm-tab__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></span><span class="tm-tab__label">Трансферы</span><span class="tm-tab__count">13</span>
+        </button>
+        <span class="tm-tabs__note">Данные на 20.12.2026 · 21 тур</span>
+      </div>
+
+      <!-- ============ ПОЛЕ ============ -->
+      <div class="tm-panel" id="panel-pitch" role="tabpanel" aria-labelledby="tab-pitch">
+        <div class="tm-squadbar">
+          <div class="tm-squadbar__i"><span class="tm-squadbar__k">Схема</span><b>4-4-2</b></div>
+          <div class="tm-squadbar__i"><span class="tm-squadbar__k">Игроки</span><b>15 <small>/ 15</small></b></div>
+          <div class="tm-squadbar__i"><span class="tm-squadbar__k">Замены</span><b>0 <small>/ 3</small></b></div>
+          <div class="tm-squadbar__i tm-squadbar__i--deadline"><span class="tm-squadbar__k">Дедлайн тура</span><b>До 04.12.26 <small>15:00 МСК</small></b></div>
+        </div>
+
+        <div class="tm-squad">
+          <div class="pitch-wrap">
+            <div class="pitch" role="group" aria-label="Состав «Локо» на 21-й тур. Схема 4-4-2">
+              <div class="pitch__markings" aria-hidden="true">
+                <span class="pitch__half"></span>
+                <span class="pitch__circle"></span>
+                <span class="pitch__box pitch__box--top"></span>
+                <span class="pitch__box pitch__box--bottom"></span>
+                <span class="pitch__six pitch__six--top"></span>
+                <span class="pitch__six pitch__six--bottom"></span>
+                <span class="pitch__spot pitch__spot--top"></span>
+                <span class="pitch__spot pitch__spot--bottom"></span>
+                <span class="pitch__goal pitch__goal--top"></span>
+                <span class="pitch__goal pitch__goal--bottom"></span>
+              </div>
+              <div class="pitch__row pitch__row--fwd"><span class="pitch__tag" aria-hidden="true">НАП</span><button class="pcard" type="button" data-player-card data-kind="start" data-name="Бачинский М." data-pos="НАП" data-price="6" data-points="2" aria-label="Бачинский М., нападающий. Цена 6, очки 2. Подробнее" style="--k1:#0c2a4d;--k2:#0c2a4d;--k3:#ffffff"><span class="pcard__top"><span class="pcard__price" title="Цена"><i aria-hidden="true">₽</i>6</span></span><span class="pcard__shirt" aria-hidden="true"><svg class="pcard__jersey" viewBox="0 0 72 64" aria-hidden="true" focusable="false"><path class="j-body" d="M22 8 29 5Q36 12 43 5L50 8 68 19 61 33 52 28V59Q36 63 20 59V28L11 33 4 19Z"/><path class="j-sleeve" d="M22 8 4 19 11 33 20 28Z"/><path class="j-sleeve" d="M50 8 68 19 61 33 52 28Z"/><path class="j-hem" d="M20 55Q36 59.5 52 55V59Q36 63 20 59Z"/><path class="j-collar" d="M29 5Q36 12 43 5L40 4Q36 8.5 32 4Z"/></svg><img class="pcard__crest" src="assets/shirts/bachinskiy.webp" alt="" width="23" height="23"></span><span class="pcard__name">Бачинский М.</span><span class="pcard__pts" title="Очки"><b>2</b><small>очк.</small></span></button><button class="pcard" type="button" data-player-card data-kind="start" data-name="Шейдаев Р." data-pos="НАП" data-price="7" data-points="6.5" aria-label="Шейдаев Р., нападающий. Цена 7, очки 6.5. Подробнее" style="--k1:#0c2f52;--k2:#f4bd05;--k3:#f4bd05"><span class="pcard__top"><span class="pcard__price" title="Цена"><i aria-hidden="true">₽</i>7</span></span><span class="pcard__shirt" aria-hidden="true"><svg class="pcard__jersey" viewBox="0 0 72 64" aria-hidden="true" focusable="false"><path class="j-body" d="M22 8 29 5Q36 12 43 5L50 8 68 19 61 33 52 28V59Q36 63 20 59V28L11 33 4 19Z"/><path class="j-sleeve" d="M22 8 4 19 11 33 20 28Z"/><path class="j-sleeve" d="M50 8 68 19 61 33 52 28Z"/><path class="j-hem" d="M20 55Q36 59.5 52 55V59Q36 63 20 59Z"/><path class="j-collar" d="M29 5Q36 12 43 5L40 4Q36 8.5 32 4Z"/></svg><img class="pcard__crest" src="assets/shirts/sheydaev.webp" alt="" width="23" height="23"></span><span class="pcard__name">Шейдаев Р.</span><span class="pcard__pts" title="Очки"><b>6.5</b><small>очк.</small></span></button></div><div class="pitch__row pitch__row--mid"><span class="pitch__tag" aria-hidden="true">ПЗ</span><button class="pcard" type="button" data-player-card data-kind="start" data-name="Бамматгереев М." data-pos="ПЗ" data-price="6.5" data-points="–" aria-label="Бамматгереев М., полузащитник. Цена 6.5, очки нет. Подробнее" style="--k1:#0094e0;--k2:#ffffff;--k3:#ffffff"><span class="pcard__top"><span class="pcard__price" title="Цена"><i aria-hidden="true">₽</i>6.5</span></span><span class="pcard__shirt" aria-hidden="true"><svg class="pcard__jersey" viewBox="0 0 72 64" aria-hidden="true" focusable="false"><path class="j-body" d="M22 8 29 5Q36 12 43 5L50 8 68 19 61 33 52 28V59Q36 63 20 59V28L11 33 4 19Z"/><path class="j-sleeve" d="M22 8 4 19 11 33 20 28Z"/><path class="j-sleeve" d="M50 8 68 19 61 33 52 28Z"/><path class="j-hem" d="M20 55Q36 59.5 52 55V59Q36 63 20 59Z"/><path class="j-collar" d="M29 5Q36 12 43 5L40 4Q36 8.5 32 4Z"/></svg><img class="pcard__crest" src="assets/shirts/bammatgereev.webp" alt="" width="23" height="23"></span><span class="pcard__name">Бамматге&shy;реев М.</span><span class="pcard__pts is-empty" title="Очки"><b>–</b><small>очк.</small></span></button><button class="pcard" type="button" data-player-card data-kind="start" data-name="Берковский И." data-pos="ПЗ" data-price="7.5" data-points="3" aria-label="Берковский И., полузащитник. Цена 7.5, очки 3. Подробнее" style="--k1:#14181d;--k2:#14181d;--k3:#ffffff"><span class="pcard__top"><span class="pcard__price" title="Цена"><i aria-hidden="true">₽</i>7.5</span></span><span class="pcard__shirt" aria-hidden="true"><svg class="pcard__jersey" viewBox="0 0 72 64" aria-hidden="true" focusable="false"><path class="j-body" d="M22 8 29 5Q36 12 43 5L50 8 68 19 61 33 52 28V59Q36 63 20 59V28L11 33 4 19Z"/><path class="j-sleeve" d="M22 8 4 19 11 33 20 28Z"/><path class="j-sleeve" d="M50 8 68 19 61 33 52 28Z"/><path class="j-hem" d="M20 55Q36 59.5 52 55V59Q36 63 20 59Z"/><path class="j-collar" d="M29 5Q36 12 43 5L40 4Q36 8.5 32 4Z"/></svg><img class="pcard__crest" src="assets/shirts/berkovskiy.webp" alt="" width="23" height="23"></span><span class="pcard__name">Берковский И.</span><span class="pcard__pts" title="Очки"><b>3</b><small>очк.</small></span></button><button class="pcard" type="button" data-player-card data-kind="start" data-name="Кулишев А." data-pos="ПЗ" data-price="6.5" data-points="2" aria-label="Кулишев А., полузащитник. Цена 6.5, очки 2. Подробнее" style="--k1:#0c2a4d;--k2:#0c2a4d;--k3:#ffffff"><span class="pcard__top"><span class="pcard__price" title="Цена"><i aria-hidden="true">₽</i>6.5</span></span><span class="pcard__shirt" aria-hidden="true"><svg class="pcard__jersey" viewBox="0 0 72 64" aria-hidden="true" focusable="false"><path class="j-body" d="M22 8 29 5Q36 12 43 5L50 8 68 19 61 33 52 28V59Q36 63 20 59V28L11 33 4 19Z"/><path class="j-sleeve" d="M22 8 4 19 11 33 20 28Z"/><path class="j-sleeve" d="M50 8 68 19 61 33 52 28Z"/><path class="j-hem" d="M20 55Q36 59.5 52 55V59Q36 63 20 59Z"/><path class="j-collar" d="M29 5Q36 12 43 5L40 4Q36 8.5 32 4Z"/></svg><img class="pcard__crest" src="assets/shirts/kulishev.webp" alt="" width="23" height="23"></span><span class="pcard__name">Кулишев А.</span><span class="pcard__pts" title="Очки"><b>2</b><small>очк.</small></span></button><button class="pcard" type="button" data-player-card data-kind="start" data-name="Горбунов И." data-pos="ПЗ" data-price="7" data-points="8" aria-label="Горбунов И., полузащитник. Цена 7, очки 8. Подробнее" style="--k1:#f4c400;--k2:#e74522;--k3:#e74522"><span class="pcard__top"><span class="pcard__price" title="Цена"><i aria-hidden="true">₽</i>7</span></span><span class="pcard__shirt" aria-hidden="true"><svg class="pcard__jersey" viewBox="0 0 72 64" aria-hidden="true" focusable="false"><path class="j-body" d="M22 8 29 5Q36 12 43 5L50 8 68 19 61 33 52 28V59Q36 63 20 59V28L11 33 4 19Z"/><path class="j-sleeve" d="M22 8 4 19 11 33 20 28Z"/><path class="j-sleeve" d="M50 8 68 19 61 33 52 28Z"/><path class="j-hem" d="M20 55Q36 59.5 52 55V59Q36 63 20 59Z"/><path class="j-collar" d="M29 5Q36 12 43 5L40 4Q36 8.5 32 4Z"/></svg><img class="pcard__crest" src="assets/shirts/gorbunov.webp" alt="" width="23" height="23"></span><span class="pcard__name">Горбунов И.</span><span class="pcard__pts" title="Очки"><b>8</b><small>очк.</small></span></button></div><div class="pitch__row pitch__row--def"><span class="pitch__tag" aria-hidden="true">ЗЩ</span><button class="pcard" type="button" data-player-card data-kind="start" data-name="Калинин И." data-pos="ЗЩ" data-price="5.5" data-points="5" aria-label="Калинин И., защитник. Цена 5.5, очки 5. Подробнее" style="--k1:#0c2f52;--k2:#f4bd05;--k3:#f4bd05"><span class="pcard__top"><span class="pcard__price" title="Цена"><i aria-hidden="true">₽</i>5.5</span></span><span class="pcard__shirt" aria-hidden="true"><svg class="pcard__jersey" viewBox="0 0 72 64" aria-hidden="true" focusable="false"><path class="j-body" d="M22 8 29 5Q36 12 43 5L50 8 68 19 61 33 52 28V59Q36 63 20 59V28L11 33 4 19Z"/><path class="j-sleeve" d="M22 8 4 19 11 33 20 28Z"/><path class="j-sleeve" d="M50 8 68 19 61 33 52 28Z"/><path class="j-hem" d="M20 55Q36 59.5 52 55V59Q36 63 20 59Z"/><path class="j-collar" d="M29 5Q36 12 43 5L40 4Q36 8.5 32 4Z"/></svg><img class="pcard__crest" src="assets/shirts/kalinin.webp" alt="" width="23" height="23"></span><span class="pcard__name">Калинин И.</span><span class="pcard__pts" title="Очки"><b>5</b><small>очк.</small></span></button><button class="pcard" type="button" data-player-card data-kind="start" data-name="Котин Н." data-pos="ЗЩ" data-price="5" data-points="6" aria-label="Котин Н., защитник. Цена 5, очки 6. Подробнее" style="--k1:#0a33b5;--k2:#0a33b5;--k3:#9fc4ff"><span class="pcard__top"><span class="pcard__price" title="Цена"><i aria-hidden="true">₽</i>5</span></span><span class="pcard__shirt" aria-hidden="true"><svg class="pcard__jersey" viewBox="0 0 72 64" aria-hidden="true" focusable="false"><path class="j-body" d="M22 8 29 5Q36 12 43 5L50 8 68 19 61 33 52 28V59Q36 63 20 59V28L11 33 4 19Z"/><path class="j-sleeve" d="M22 8 4 19 11 33 20 28Z"/><path class="j-sleeve" d="M50 8 68 19 61 33 52 28Z"/><path class="j-hem" d="M20 55Q36 59.5 52 55V59Q36 63 20 59Z"/><path class="j-collar" d="M29 5Q36 12 43 5L40 4Q36 8.5 32 4Z"/></svg><img class="pcard__crest" src="assets/shirts/kotin.webp" alt="" width="23" height="23"></span><span class="pcard__name">Котин Н.</span><span class="pcard__pts" title="Очки"><b>6</b><small>очк.</small></span></button><button class="pcard" type="button" data-player-card data-kind="start" data-name="Коротков А." data-pos="ЗЩ" data-price="5.5" data-points="6" aria-label="Коротков А., защитник. Цена 5.5, очки 6. Подробнее" style="--k1:#ea5b01;--k2:#ea5b01;--k3:#1b1b1b"><span class="pcard__top"><span class="pcard__price" title="Цена"><i aria-hidden="true">₽</i>5.5</span></span><span class="pcard__shirt" aria-hidden="true"><svg class="pcard__jersey" viewBox="0 0 72 64" aria-hidden="true" focusable="false"><path class="j-body" d="M22 8 29 5Q36 12 43 5L50 8 68 19 61 33 52 28V59Q36 63 20 59V28L11 33 4 19Z"/><path class="j-sleeve" d="M22 8 4 19 11 33 20 28Z"/><path class="j-sleeve" d="M50 8 68 19 61 33 52 28Z"/><path class="j-hem" d="M20 55Q36 59.5 52 55V59Q36 63 20 59Z"/><path class="j-collar" d="M29 5Q36 12 43 5L40 4Q36 8.5 32 4Z"/></svg><img class="pcard__crest" src="assets/shirts/korotkov.webp" alt="" width="23" height="23"></span><span class="pcard__name">Коротков А.</span><span class="pcard__pts" title="Очки"><b>6</b><small>очк.</small></span></button><button class="pcard pcard--cap" type="button" data-player-card data-kind="start" data-name="Поярков Н." data-pos="ЗЩ" data-price="5" data-points="12" data-cap="Капитан" aria-label="Поярков Н., защитник, капитан. Цена 5, очки 12. Подробнее" style="--k1:#008fd4;--k2:#008fd4;--k3:#7fddf6"><span class="pcard__top"><span class="pcard__price" title="Цена"><i aria-hidden="true">₽</i>5</span><span class="pcard__cap" aria-hidden="true">К</span></span><span class="pcard__shirt" aria-hidden="true"><svg class="pcard__jersey" viewBox="0 0 72 64" aria-hidden="true" focusable="false"><path class="j-body" d="M22 8 29 5Q36 12 43 5L50 8 68 19 61 33 52 28V59Q36 63 20 59V28L11 33 4 19Z"/><path class="j-sleeve" d="M22 8 4 19 11 33 20 28Z"/><path class="j-sleeve" d="M50 8 68 19 61 33 52 28Z"/><path class="j-hem" d="M20 55Q36 59.5 52 55V59Q36 63 20 59Z"/><path class="j-collar" d="M29 5Q36 12 43 5L40 4Q36 8.5 32 4Z"/></svg><img class="pcard__crest" src="assets/shirts/poyarkov.webp" alt="" width="23" height="23"></span><span class="pcard__name">Поярков Н.</span><span class="pcard__pts" title="Очки"><b>12</b><small>очк.</small></span></button></div><div class="pitch__row pitch__row--gk"><span class="pitch__tag" aria-hidden="true">ВР</span><button class="pcard pcard--vice" type="button" data-player-card data-kind="start" data-name="Ломаев И." data-pos="ВР" data-price="6.5" data-points="2" data-cap="Вице-капитан" aria-label="Ломаев И., вратарь, вице-капитан. Цена 6.5, очки 2. Подробнее" style="--k1:#f2f2f2;--k2:#f2f2f2;--k3:#00b6e8"><span class="pcard__top"><span class="pcard__price" title="Цена"><i aria-hidden="true">₽</i>6.5</span><span class="pcard__cap" aria-hidden="true">В</span></span><span class="pcard__shirt" aria-hidden="true"><svg class="pcard__jersey" viewBox="0 0 72 64" aria-hidden="true" focusable="false"><path class="j-body" d="M22 8 29 5Q36 12 43 5L50 8 68 19 61 33 52 28V59Q36 63 20 59V28L11 33 4 19Z"/><path class="j-sleeve" d="M22 8 4 19 11 33 20 28Z"/><path class="j-sleeve" d="M50 8 68 19 61 33 52 28Z"/><path class="j-hem" d="M20 55Q36 59.5 52 55V59Q36 63 20 59Z"/><path class="j-collar" d="M29 5Q36 12 43 5L40 4Q36 8.5 32 4Z"/></svg><img class="pcard__crest" src="assets/shirts/lomaev.png" alt="" width="23" height="23"></span><span class="pcard__name">Ломаев И.</span><span class="pcard__pts" title="Очки"><b>2</b><small>очк.</small></span></button></div>
+            </div>
+            <p class="pitch__note"><span class="dot"></span> Клик по карточке — подробнее об игроке. Состав зафиксирован на 21-й тур.</p>
+          </div>
+
+          <aside class="tm-side" aria-label="Скамейка и сумма состава">
+            <div class="tm-bench">
+              <div class="tm-bench__head">
+                <h3>Скамейка</h3>
+                <span>4 игрока</span>
+              </div>
+              <ul class="tm-bench__list">
+                <li><button class="bench__item" type="button" data-player-card data-kind="bench" data-name="Лясов А." data-pos="ВР" data-price="4.5" data-points="–" aria-label="Лясов А., вратарь. Цена 4.5, очки нет. Подробнее" style="--k1:#2d1044;--k2:#2d1044;--k3:#addec7"><span class="pos pos--gk">ВР</span><span class="bench__shirt" aria-hidden="true"><svg class="bench__jersey" viewBox="0 0 72 64" aria-hidden="true" focusable="false"><path class="j-body" d="M22 8 29 5Q36 12 43 5L50 8 68 19 61 33 52 28V59Q36 63 20 59V28L11 33 4 19Z"/><path class="j-sleeve" d="M22 8 4 19 11 33 20 28Z"/><path class="j-sleeve" d="M50 8 68 19 61 33 52 28Z"/><path class="j-hem" d="M20 55Q36 59.5 52 55V59Q36 63 20 59Z"/><path class="j-collar" d="M29 5Q36 12 43 5L40 4Q36 8.5 32 4Z"/></svg><img class="bench__crest" src="assets/shirts/lyasov.webp" alt="" width="15" height="15"></span><span class="bench__name">Лясов А.</span><span class="bench__price" title="Цена"><i aria-hidden="true">₽</i>4.5</span><span class="bench__pts is-empty" title="Очки">–</span></button></li><li><button class="bench__item" type="button" data-player-card data-kind="bench" data-name="Гюрджан А." data-pos="ЗЩ" data-price="5" data-points="6" aria-label="Гюрджан А., защитник. Цена 5, очки 6. Подробнее" style="--k1:#e00a0a;--k2:#0074e9;--k3:#ffffff"><span class="pos pos--def">ЗЩ</span><span class="bench__shirt" aria-hidden="true"><svg class="bench__jersey" viewBox="0 0 72 64" aria-hidden="true" focusable="false"><path class="j-body" d="M22 8 29 5Q36 12 43 5L50 8 68 19 61 33 52 28V59Q36 63 20 59V28L11 33 4 19Z"/><path class="j-sleeve" d="M22 8 4 19 11 33 20 28Z"/><path class="j-sleeve" d="M50 8 68 19 61 33 52 28Z"/><path class="j-hem" d="M20 55Q36 59.5 52 55V59Q36 63 20 59Z"/><path class="j-collar" d="M29 5Q36 12 43 5L40 4Q36 8.5 32 4Z"/></svg><img class="bench__crest" src="assets/shirts/gyurdzhan.webp" alt="" width="15" height="15"></span><span class="bench__name">Гюрджан А.</span><span class="bench__price" title="Цена"><i aria-hidden="true">₽</i>5</span><span class="bench__pts" title="Очки">6</span></button></li><li><button class="bench__item" type="button" data-player-card data-kind="bench" data-name="Шубин А." data-pos="ПЗ" data-price="6" data-points="–" aria-label="Шубин А., полузащитник. Цена 6, очки нет. Подробнее" style="--k1:#0094e0;--k2:#ffffff;--k3:#ffffff"><span class="pos pos--mid">ПЗ</span><span class="bench__shirt" aria-hidden="true"><svg class="bench__jersey" viewBox="0 0 72 64" aria-hidden="true" focusable="false"><path class="j-body" d="M22 8 29 5Q36 12 43 5L50 8 68 19 61 33 52 28V59Q36 63 20 59V28L11 33 4 19Z"/><path class="j-sleeve" d="M22 8 4 19 11 33 20 28Z"/><path class="j-sleeve" d="M50 8 68 19 61 33 52 28Z"/><path class="j-hem" d="M20 55Q36 59.5 52 55V59Q36 63 20 59Z"/><path class="j-collar" d="M29 5Q36 12 43 5L40 4Q36 8.5 32 4Z"/></svg><img class="bench__crest" src="assets/shirts/shubin.webp" alt="" width="15" height="15"></span><span class="bench__name">Шубин А.</span><span class="bench__price" title="Цена"><i aria-hidden="true">₽</i>6</span><span class="bench__pts is-empty" title="Очки">–</span></button></li><li><button class="bench__item" type="button" data-player-card data-kind="bench" data-name="Каменщиков Д." data-pos="НП" data-price="7" data-points="1" aria-label="Каменщиков Д., нападающий. Цена 7, очки 1. Подробнее" style="--k1:#f2f2f2;--k2:#00b6e8;--k3:#00b6e8"><span class="pos pos--fwd">НП</span><span class="bench__shirt" aria-hidden="true"><svg class="bench__jersey" viewBox="0 0 72 64" aria-hidden="true" focusable="false"><path class="j-body" d="M22 8 29 5Q36 12 43 5L50 8 68 19 61 33 52 28V59Q36 63 20 59V28L11 33 4 19Z"/><path class="j-sleeve" d="M22 8 4 19 11 33 20 28Z"/><path class="j-sleeve" d="M50 8 68 19 61 33 52 28Z"/><path class="j-hem" d="M20 55Q36 59.5 52 55V59Q36 63 20 59Z"/><path class="j-collar" d="M29 5Q36 12 43 5L40 4Q36 8.5 32 4Z"/></svg><img class="bench__crest" src="assets/shirts/kamenshchikov.png" alt="" width="15" height="15"></span><span class="bench__name">Каменщиков Д.</span><span class="bench__price" title="Цена"><i aria-hidden="true">₽</i>7</span><span class="bench__pts" title="Очки">1</span></button></li>
+              </ul>
+            </div>
+            <div class="tm-sum">
+              <div class="tm-sum__row">
+                <span class="tm-sum__k">Сумма состава</span>
+                <b class="tm-sum__v">90.5</b>
+              </div>
+              <dl class="tm-sum__meta">
+                <div><dt>Капитан</dt><dd>Поярков Н. <b class="gold">12</b></dd></div>
+                <div><dt>Вице-капитан</dt><dd>Ломаев И. <b>2</b></dd></div>
+                <div><dt>Замены</dt><dd>0 / 3</dd></div>
+                <div><dt>Лимит из клуба</dt><dd>2 игрока</dd></div>
+              </dl>
+              <button class="btn btn--block" type="button" data-action="squad"><span>Мой состав <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span></button>
+              <p class="note">Заявка 15/15 · дедлайн 21-го тура — 04.12.26, 15:00 МСК.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <!-- ============ ТРАНСФЕРЫ ============ -->
+      <div class="tm-panel tm-panel--transfers" id="panel-transfers" role="tabpanel" aria-labelledby="tab-transfers" tabindex="0" hidden>
+        <div class="tr-top">
+          <div class="tr-top__title">
+            <h2 class="h-sec h-sec--sm">Трансферы</h2>
+            <p class="sec-note">Рынок 21-го тура · 13 игроков · цены и очки на 20.12.2026</p>
+          </div>
+          <div class="tr-top__meta">
+            <span class="tr-count" id="trCount" role="status" aria-live="polite">Найдено: 13</span>
+            <button class="btn btn--ghost btn--sm" type="button" id="trReset"><span>Сбросить фильтры</span></button>
+          </div>
+        </div>
+
+        <form class="tr-filters" id="trFilters" role="search" aria-label="Фильтры трансферного рынка" novalidate>
+          <div class="field tr-f tr-f--search">
+            <label class="field__label" for="trSearch">Поиск по имени</label>
+            <div class="search"><input class="input" id="trSearch" name="q" type="text" placeholder="Например, Грулев" autocomplete="off" spellcheck="false"></div>
+          </div>
+          <div class="field">
+            <label class="field__label" for="trPos">Позиция</label>
+            <select class="sel" id="trPos" name="pos">
+              <option value="">Любая позиция</option>
+              <option value="ВР">Вратарь</option>
+              <option value="ЗЩ">Защитник</option>
+              <option value="ПЗ">Полузащитник</option>
+              <option value="НП">Нападающий</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="field__label" for="trClub">Клуб</label>
+            <select class="sel" id="trClub" name="club">
+              <option value="">Любой клуб</option>
+              <option value="arsenal">Арсенал</option><option value="veles">Велес</option><option value="volga">Волга</option><option value="enisey">Енисей</option><option value="kamaz">КАМАЗ</option><option value="leningradets">Ленинградец</option><option value="neftekhimik">Нефтехимик</option><option value="nn">Нижний Новгород</option><option value="rotor">Ротор</option><option value="ska">СКА-Хабаровск</option><option value="sochi">Сочи</option><option value="spartak">Спартак Кострома</option><option value="tekstilshchik">Текстильщик</option><option value="torpedo">Торпедо Москва</option><option value="ural">Урал</option><option value="ufa">Уфа</option><option value="chelyabinsk">Челябинск</option><option value="shinnik">Шинник</option>
+            </select>
+          </div>
+          <div class="field">
+            <span class="field__label" id="trPriceLabel">Цена</span>
+            <div class="tr-price" role="group" aria-labelledby="trPriceLabel">
+              <input class="input" id="trPriceFrom" name="price_from" type="number" inputmode="decimal" min="0" step="0.5" placeholder="От" aria-label="Цена от">
+              <span class="tr-price__sep" aria-hidden="true">—</span>
+              <input class="input" id="trPriceTo" name="price_to" type="number" inputmode="decimal" min="0" step="0.5" placeholder="До" aria-label="Цена до">
+            </div>
+          </div>
+          <div class="field">
+            <label class="field__label" for="trSort">Сортировка</label>
+            <select class="sel" id="trSort" name="sort">
+              <option value="points">По очкам</option>
+              <option value="pop">По популярности</option>
+              <option value="goals">По голам</option>
+              <option value="assists">По передачам</option>
+              <option value="form">По текущей форме</option>
+            </select>
+          </div>
+        </form>
+        <p class="tr-hint">Голы, передачи, популярность и форма для сортировки — демо-показатели. Очки, цена, позиция и клуб — данные 21-го тура.</p>
+
+        <div class="tr-table-wrap" id="trTableWrap">
+          <p class="tr-scrollhint" id="trScrollHint" hidden>Таблица прокручивается по горизонтали →</p>
+          <div class="table-scroll">
+            <table class="tbl tr-tbl" id="transferTable">
+              <caption class="sr-only">Игроки на трансферном рынке, 21-й тур</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Игрок</th>
+                  <th scope="col" class="cell-num">Поз.</th>
+                  <th scope="col">Клуб</th>
+                  <th scope="col" class="cell-num tr-th-sort" data-sort-col="points">Очки <span class="tr-th-arrow" aria-hidden="true">↓</span></th>
+                  <th scope="col" class="cell-num">Цена</th>
+                </tr>
+              </thead>
+              <tbody id="transferBody">
+                <tr class="tr-row tr-row--link" data-href="player.html" data-idx="0" data-name="Грулев В." data-pos="НП" data-club="nn" data-points="132" data-price="8.5" data-pop="40.45" data-goals="23" data-assists="0" data-form="8.4" title="Открыть карточку игрока"><td class="tr-td-player"><span class="tr-name-wrap"><a href="player.html">Грулев В.</a><span class="tr-go" aria-hidden="true">→</span></span><span class="tr-club-inline">Нижний Новгород</span></td><td class="cell-num"><span class="pos pos--fwd">НП</span></td><td><div class="t-team"><img src="assets/clubs/nn.webp" alt="" width="26" height="26"><span>Нижний Новгород</span></div></td><td class="cell-num tr-pts">132</td><td class="cell-num"><span class="tr-price__v"><i aria-hidden="true">₽</i>8.5</span></td></tr><tr class="tr-row" data-idx="1" data-name="Гаджимурадов Р." data-pos="ПЗ" data-club="chelyabinsk" data-points="112" data-price="9" data-pop="28.4" data-goals="9" data-assists="6" data-form="8.1"><td class="tr-td-player"><span class="tr-name-wrap"><span class="tr-name">Гаджимурадов Р.</span></span><span class="tr-club-inline">Челябинск</span></td><td class="cell-num"><span class="pos pos--mid">ПЗ</span></td><td><div class="t-team"><img src="assets/clubs/chelyabinsk.webp" alt="" width="26" height="26"><span>Челябинск</span></div></td><td class="cell-num tr-pts">112</td><td class="cell-num"><span class="tr-price__v"><i aria-hidden="true">₽</i>9</span></td></tr><tr class="tr-row" data-idx="2" data-name="Селихов А." data-pos="ВР" data-club="ural" data-points="104" data-price="6.5" data-pop="31.6" data-goals="0" data-assists="0" data-form="7.6"><td class="tr-td-player"><span class="tr-name-wrap"><span class="tr-name">Селихов А.</span></span><span class="tr-club-inline">Урал</span></td><td class="cell-num"><span class="pos pos--gk">ВР</span></td><td><div class="t-team"><img src="assets/clubs/ural.webp" alt="" width="26" height="26"><span>Урал</span></div></td><td class="cell-num tr-pts">104</td><td class="cell-num"><span class="tr-price__v"><i aria-hidden="true">₽</i>6.5</span></td></tr><tr class="tr-row" data-idx="3" data-name="Калмыков А." data-pos="НП" data-club="spartak" data-points="96" data-price="9" data-pop="22.9" data-goals="14" data-assists="3" data-form="7.2"><td class="tr-td-player"><span class="tr-name-wrap"><span class="tr-name">Калмыков А.</span></span><span class="tr-club-inline">Спартак Кострома</span></td><td class="cell-num"><span class="pos pos--fwd">НП</span></td><td><div class="t-team"><img src="assets/clubs/spartak.webp" alt="" width="26" height="26"><span>Спартак Кострома</span></div></td><td class="cell-num tr-pts">96</td><td class="cell-num"><span class="tr-price__v"><i aria-hidden="true">₽</i>9</span></td></tr><tr class="tr-row" data-idx="4" data-name="Пополитов Г." data-pos="ПЗ" data-club="nn" data-points="95" data-price="7.5" data-pop="24.1" data-goals="8" data-assists="9" data-form="7.0"><td class="tr-td-player"><span class="tr-name-wrap"><span class="tr-name">Пополитов Г.</span></span><span class="tr-club-inline">Нижний Новгород</span></td><td class="cell-num"><span class="pos pos--mid">ПЗ</span></td><td><div class="t-team"><img src="assets/clubs/nn.webp" alt="" width="26" height="26"><span>Нижний Новгород</span></div></td><td class="cell-num tr-pts">95</td><td class="cell-num"><span class="tr-price__v"><i aria-hidden="true">₽</i>7.5</span></td></tr><tr class="tr-row" data-idx="5" data-name="Митров Т." data-pos="ВР" data-club="sochi" data-points="90" data-price="6.5" data-pop="18.3" data-goals="0" data-assists="0" data-form="6.7"><td class="tr-td-player"><span class="tr-name-wrap"><span class="tr-name">Митров Т.</span></span><span class="tr-club-inline">Сочи</span></td><td class="cell-num"><span class="pos pos--gk">ВР</span></td><td><div class="t-team"><img src="assets/clubs/sochi.webp" alt="" width="26" height="26"><span>Сочи</span></div></td><td class="cell-num tr-pts">90</td><td class="cell-num"><span class="tr-price__v"><i aria-hidden="true">₽</i>6.5</span></td></tr><tr class="tr-row" data-idx="6" data-name="Гудков Я." data-pos="ЗЩ" data-club="nn" data-points="89" data-price="6.5" data-pop="17.2" data-goals="2" data-assists="3" data-form="6.5"><td class="tr-td-player"><span class="tr-name-wrap"><span class="tr-name">Гудков Я.</span></span><span class="tr-club-inline">Нижний Новгород</span></td><td class="cell-num"><span class="pos pos--def">ЗЩ</span></td><td><div class="t-team"><img src="assets/clubs/nn.webp" alt="" width="26" height="26"><span>Нижний Новгород</span></div></td><td class="cell-num tr-pts">89</td><td class="cell-num"><span class="tr-price__v"><i aria-hidden="true">₽</i>6.5</span></td></tr><tr class="tr-row" data-idx="7" data-name="Магаль Р." data-pos="ЗЩ" data-club="sochi" data-points="89" data-price="6" data-pop="14.8" data-goals="1" data-assists="4" data-form="6.3"><td class="tr-td-player"><span class="tr-name-wrap"><span class="tr-name">Магаль Р.</span></span><span class="tr-club-inline">Сочи</span></td><td class="cell-num"><span class="pos pos--def">ЗЩ</span></td><td><div class="t-team"><img src="assets/clubs/sochi.webp" alt="" width="26" height="26"><span>Сочи</span></div></td><td class="cell-num tr-pts">89</td><td class="cell-num"><span class="tr-price__v"><i aria-hidden="true">₽</i>6</span></td></tr><tr class="tr-row" data-idx="8" data-name="Соколов А." data-pos="ПЗ" data-club="nn" data-points="89" data-price="8" data-pop="19.6" data-goals="7" data-assists="6" data-form="6.2"><td class="tr-td-player"><span class="tr-name-wrap"><span class="tr-name">Соколов А.</span></span><span class="tr-club-inline">Нижний Новгород</span></td><td class="cell-num"><span class="pos pos--mid">ПЗ</span></td><td><div class="t-team"><img src="assets/clubs/nn.webp" alt="" width="26" height="26"><span>Нижний Новгород</span></div></td><td class="cell-num tr-pts">89</td><td class="cell-num"><span class="tr-price__v"><i aria-hidden="true">₽</i>8</span></td></tr><tr class="tr-row" data-idx="9" data-name="Калинский Н." data-pos="ПЗ" data-club="nn" data-points="85" data-price="7" data-pop="16.9" data-goals="5" data-assists="8" data-form="6.0"><td class="tr-td-player"><span class="tr-name-wrap"><span class="tr-name">Калинский Н.</span></span><span class="tr-club-inline">Нижний Новгород</span></td><td class="cell-num"><span class="pos pos--mid">ПЗ</span></td><td><div class="t-team"><img src="assets/clubs/nn.webp" alt="" width="26" height="26"><span>Нижний Новгород</span></div></td><td class="cell-num tr-pts">85</td><td class="cell-num"><span class="tr-price__v"><i aria-hidden="true">₽</i>7</span></td></tr><tr class="tr-row" data-idx="10" data-name="Эльдарушев А." data-pos="НП" data-club="rotor" data-points="82" data-price="9" data-pop="12.5" data-goals="11" data-assists="2" data-form="5.8"><td class="tr-td-player"><span class="tr-name-wrap"><span class="tr-name">Эльдарушев А.</span></span><span class="tr-club-inline">Ротор</span></td><td class="cell-num"><span class="pos pos--fwd">НП</span></td><td><div class="t-team"><img src="assets/clubs/rotor.webp" alt="" width="26" height="26"><span>Ротор</span></div></td><td class="cell-num tr-pts">82</td><td class="cell-num"><span class="tr-price__v"><i aria-hidden="true">₽</i>9</span></td></tr><tr class="tr-row" data-idx="11" data-name="Ишков И." data-pos="ПЗ" data-club="ural" data-points="81" data-price="7.5" data-pop="11.7" data-goals="6" data-assists="5" data-form="5.5"><td class="tr-td-player"><span class="tr-name-wrap"><span class="tr-name">Ишков И.</span></span><span class="tr-club-inline">Урал</span></td><td class="cell-num"><span class="pos pos--mid">ПЗ</span></td><td><div class="t-team"><img src="assets/clubs/ural.webp" alt="" width="26" height="26"><span>Урал</span></div></td><td class="cell-num tr-pts">81</td><td class="cell-num"><span class="tr-price__v"><i aria-hidden="true">₽</i>7.5</span></td></tr><tr class="tr-row" data-idx="12" data-name="Коротков А." data-pos="ЗЩ" data-club="ural" data-points="80" data-price="5.5" data-pop="10.2" data-goals="1" data-assists="2" data-form="5.3"><td class="tr-td-player"><span class="tr-name-wrap"><span class="tr-name">Коротков А.</span></span><span class="tr-club-inline">Урал</span></td><td class="cell-num"><span class="pos pos--def">ЗЩ</span></td><td><div class="t-team"><img src="assets/clubs/ural.webp" alt="" width="26" height="26"><span>Урал</span></div></td><td class="cell-num tr-pts">80</td><td class="cell-num"><span class="tr-price__v"><i aria-hidden="true">₽</i>5.5</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tr-foot">
+            <span class="tr-showing" id="trShowing">Показано 13 из 13 игроков</span>
+            <nav class="tr-pager" aria-label="Страницы трансферного рынка">
+              <button class="tr-pg tr-pg--arrow" type="button" aria-label="Предыдущая страница" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><button class="tr-pg is-active" type="button" aria-current="page" aria-label="Страница 1">1</button><button class="tr-pg" type="button" data-page="2" aria-label="Страница 2 — демо" aria-disabled="true" title="Демо: доступна первая страница">2</button><button class="tr-pg" type="button" data-page="3" aria-label="Страница 3 — демо" aria-disabled="true" title="Демо: доступна первая страница">3</button><button class="tr-pg" type="button" data-page="4" aria-label="Страница 4 — демо" aria-disabled="true" title="Демо: доступна первая страница">4</button><button class="tr-pg" type="button" data-page="5" aria-label="Страница 5 — демо" aria-disabled="true" title="Демо: доступна первая страница">5</button><span class="tr-pg-gap" aria-hidden="true">…</span><button class="tr-pg" type="button" data-page="41" aria-label="Страница 41 — демо" aria-disabled="true" title="Демо: доступна первая страница">41</button><button class="tr-pg tr-pg--arrow" type="button" data-page="next" aria-label="Следующая страница — демо" aria-disabled="true" title="Демо: доступна первая страница"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+            </nav>
+          </div>
+        </div>
+
+        <div class="empty tr-empty" id="trEmpty" hidden>
+          <b>Ничего не найдено</b>
+          По этому запросу игроков нет. Измените фильтры или сбросьте их.
+          <div class="mt-16"><button class="btn btn--sm" type="button" id="trEmptyReset"><span>Сбросить фильтры</span></button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= МАТЧИ 21 ТУРА ================= -->
+  <section class="tm-matches" aria-labelledby="tm-matches-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 class="h-sec" id="tm-matches-title">Матчи 21 тура</h2>
+          <p class="sec-note">4–6 декабря 2026 · ФНЛ, 21-й тур · 8 матчей</p>
+        </div>
+        <a class="sec-link" href="player.html">Карточка Грулева</a>
+      </div>
+      <div class="tm-fixtures">
+        <article class="fix-card"><div class="fix-card__top"><span class="fix-card__date">4 декабря</span><span class="fix-card__tour">21 тур</span></div><div class="fix-card__body"><div class="fix-team fix-team--home"><img src="assets/clubs/spartak.webp" alt="Спартак Кострома" width="44" height="44"><span>Спартак Кострома</span></div><div class="fix-score" aria-label="Счёт 2:0"><b>2</b><i>:</i><b>0</b></div><div class="fix-team fix-team--away is-loss"><span>СКА-Хабаровск</span><img src="assets/clubs/ska.webp" alt="СКА-Хабаровск" width="44" height="44"></div></div></article><article class="fix-card"><div class="fix-card__top"><span class="fix-card__date">5 декабря</span><span class="fix-card__tour">21 тур</span></div><div class="fix-card__body"><div class="fix-team fix-team--home"><img src="assets/clubs/torpedo.webp" alt="Торпедо Москва" width="44" height="44"><span>Торпедо Москва</span></div><div class="fix-score" aria-label="Счёт 1:0"><b>1</b><i>:</i><b>0</b></div><div class="fix-team fix-team--away is-loss"><span>Челябинск</span><img src="assets/clubs/chelyabinsk.webp" alt="Челябинск" width="44" height="44"></div></div></article><article class="fix-card"><div class="fix-card__top"><span class="fix-card__date">5 декабря</span><span class="fix-card__tour">21 тур</span></div><div class="fix-card__body"><div class="fix-team fix-team--home"><img src="assets/clubs/arsenal.webp" alt="Арсенал" width="44" height="44"><span>Арсенал</span></div><div class="fix-score" aria-label="Счёт 2:2"><b>2</b><i>:</i><b>2</b></div><div class="fix-team fix-team--away"><span>Уфа</span><img src="assets/clubs/ufa.webp" alt="Уфа" width="44" height="44"></div></div></article><article class="fix-card fix-card--feature"><div class="fix-card__top"><span class="fix-card__date">5 декабря</span><span class="fix-card__tour">21 тур</span></div><div class="fix-card__body"><div class="fix-team fix-team--home"><img src="assets/clubs/nn.webp" alt="Нижний Новгород" width="44" height="44"><span>Нижний Новгород</span></div><div class="fix-score" aria-label="Счёт 5:0"><b>5</b><i>:</i><b>0</b></div><div class="fix-team fix-team--away is-loss"><span>КАМАЗ</span><img src="assets/clubs/kamaz.webp" alt="КАМАЗ" width="44" height="44"></div></div><a class="fix-card__note" href="player.html">Грулев В. — дубль <span>10 очков · карточка игрока →</span></a></article><article class="fix-card"><div class="fix-card__top"><span class="fix-card__date">5 декабря</span><span class="fix-card__tour">21 тур</span></div><div class="fix-card__body"><div class="fix-team fix-team--home"><img src="assets/clubs/sochi.webp" alt="Сочи" width="44" height="44"><span>Сочи</span></div><div class="fix-score" aria-label="Счёт 1:0"><b>1</b><i>:</i><b>0</b></div><div class="fix-team fix-team--away is-loss"><span>Ленинградец</span><img src="assets/clubs/leningradets.webp" alt="Ленинградец" width="44" height="44"></div></div></article><article class="fix-card"><div class="fix-card__top"><span class="fix-card__date">6 декабря</span><span class="fix-card__tour">21 тур</span></div><div class="fix-card__body"><div class="fix-team fix-team--home"><img src="assets/clubs/enisey.webp" alt="Енисей" width="44" height="44"><span>Енисей</span></div><div class="fix-score" aria-label="Счёт 0:0"><b>0</b><i>:</i><b>0</b></div><div class="fix-team fix-team--away"><span>Урал</span><img src="assets/clubs/ural.webp" alt="Урал" width="44" height="44"></div></div></article><article class="fix-card"><div class="fix-card__top"><span class="fix-card__date">6 декабря</span><span class="fix-card__tour">21 тур</span></div><div class="fix-card__body"><div class="fix-team fix-team--home"><img src="assets/clubs/tekstilshchik.webp" alt="Текстильщик" width="44" height="44"><span>Текстильщик</span></div><div class="fix-score" aria-label="Счёт 2:2"><b>2</b><i>:</i><b>2</b></div><div class="fix-team fix-team--away"><span>Нефтехимик</span><img src="assets/clubs/neftekhimik.webp" alt="Нефтехимик" width="44" height="44"></div></div></article><article class="fix-card"><div class="fix-card__top"><span class="fix-card__date">6 декабря</span><span class="fix-card__tour">21 тур</span></div><div class="fix-card__body"><div class="fix-team fix-team--home"><img src="assets/clubs/rotor.webp" alt="Ротор" width="44" height="44"><span>Ротор</span></div><div class="fix-score" aria-label="Счёт 0:0"><b>0</b><i>:</i><b>0</b></div><div class="fix-team fix-team--away"><span>Шинник</span><img src="assets/clubs/shinnik.webp" alt="Шинник" width="44" height="44"></div></div></article>
+      </div>
+    </div>
+  </section>
+</main>
+<div id="fnlFoot"></div>
+<div id="fnlMobNav"></div>
+<script src="assets/js/shell.js"></script>
+<script src="assets/js/team.js"></script>
+</body>
+</html>

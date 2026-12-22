@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Календарь турниров — ФНЛ Fantasy</title>
+<meta name="description" content="Календарь турниров ФНЛ Fantasy, сезон 2026/27: восемь турниров после Нового года — четыре H2H и четыре «Царя горы», по пять туров, гранд-финал в 34-м туре.">
+<link rel="icon" type="image/svg+xml" href="assets/logos/fnl.svg">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/tournaments.css">
+</head>
+<body data-page="tournaments">
+<div id="fnlTop"></div>
+<main class="page" id="top">
+
+  <!-- ===================== HERO ===================== -->
+  <header class="page-head tn-head">
+    <div class="wrap">
+      <div class="page-head__in">
+        <div class="page-head__main">
+          <nav class="crumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><i></i><b>Календарь турниров</b></nav>
+          <span class="eyebrow">ФНЛ FANTASY · СЕЗОН 2026/27</span>
+          <h1>Календарь <br><em>турниров</em></h1>
+          <p class="page-head__lead">Восемь турниров после Нового года: четыре H2H и четыре «Царя горы». Каждый идёт пять туров, а восемь победителей встречаются в гранд-финале 34-го тура. Здесь — форматы, даты и полное расписание.</p>
+          <div class="tn-head__tags">
+            <span class="chip"><i class="fdot fdot--h2h"></i>4 H2H</span>
+            <span class="chip"><i class="fdot fdot--koth"></i>4 Царь горы</span>
+            <span class="chip"><i class="fdot fdot--grand"></i>1 гранд-финал</span>
+          </div>
+          <div class="tn-head__actions">
+            <a class="btn btn--lg" href="#calendar"><span>Смотреть календарь
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+            </span></a>
+            <a class="btn btn--ghost btn--lg" href="arena.html"><span>Арена турниров</span></a>
+          </div>
+        </div>
+
+        <div class="page-head__side">
+          <aside class="tn-board" aria-label="Дорожка сезона: восемь турниров и гранд-финал">
+            <div class="tn-board__hd">
+              <span class="tn-board__k">Дорожка сезона</span>
+              <span class="tn-board__sub">8 запусков <i>→</i> 1 финал</span>
+            </div>
+            <ol class="tn-track">
+              <li class="tn-track__i is-h2h"><span class="tn-track__n">01</span><span class="tn-track__t">H2H-1</span><span class="tn-track__r">22 тур</span></li>
+              <li class="tn-track__i is-koth"><span class="tn-track__n">02</span><span class="tn-track__t">Царь горы-1</span><span class="tn-track__r">23 тур</span></li>
+              <li class="tn-track__i is-h2h"><span class="tn-track__n">03</span><span class="tn-track__t">H2H-2</span><span class="tn-track__r">24 тур</span></li>
+              <li class="tn-track__i is-koth"><span class="tn-track__n">04</span><span class="tn-track__t">Царь горы-2</span><span class="tn-track__r">25 тур</span></li>
+              <li class="tn-track__i is-h2h"><span class="tn-track__n">05</span><span class="tn-track__t">H2H-3</span><span class="tn-track__r">26 тур</span></li>
+              <li class="tn-track__i is-koth"><span class="tn-track__n">06</span><span class="tn-track__t">Царь горы-3</span><span class="tn-track__r">27 тур</span></li>
+              <li class="tn-track__i is-h2h"><span class="tn-track__n">07</span><span class="tn-track__t">H2H-4</span><span class="tn-track__r">28 тур</span></li>
+              <li class="tn-track__i is-koth"><span class="tn-track__n">08</span><span class="tn-track__t">Царь горы-4</span><span class="tn-track__r">29 тур</span></li>
+            </ol>
+            <div class="tn-board__fin">
+              <span class="tn-board__star"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.6 2.9 6 6.5.9-4.8 4.5 1.2 6.5L12 17.4 6.2 20.5l1.2-6.5L2.6 9.5l6.5-.9L12 2.6Z"/></svg></span>
+              <span class="tn-board__fin-t"><b>Гранд-финал</b><span>34-й тур · 29–30 мая · 8 победителей</span></span>
+              <span class="tn-board__fin-r"><b>8</b><span>→ 1</span></span>
+            </div>
+            <div class="tn-board__ft">
+              <span><i class="fdot fdot--h2h"></i>H2H · 22–32 туры</span>
+              <span><i class="fdot fdot--koth"></i>Царь горы · 23–33 туры</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== СВОДКА ===================== -->
+  <div class="wrap tn-summary">
+    <div class="tn-stats" aria-label="Сезон в цифрах">
+      <div class="tn-stat"><span class="tn-stat__v">13</span><span class="tn-stat__k">туров после Нового года</span></div>
+      <div class="tn-stat"><span class="tn-stat__v">8</span><span class="tn-stat__k">турниров</span></div>
+      <div class="tn-stat"><span class="tn-stat__v">5</span><span class="tn-stat__k">туров в каждом</span></div>
+      <div class="tn-stat"><span class="tn-stat__v">8</span><span class="tn-stat__k">финалистов</span></div>
+      <div class="tn-stat tn-stat--accent"><span class="tn-stat__v">34</span><span class="tn-stat__k">тур · гранд-финал</span></div>
+    </div>
+    <div class="tn-dates" aria-label="Ключевые даты">
+      <div class="tn-date"><span class="tn-date__k">H2H</span><span class="tn-date__v">22-й тур (5 марта) — 32-й тур (17 мая)</span></div>
+      <div class="tn-date tn-date--koth"><span class="tn-date__k">Царь горы</span><span class="tn-date__v">23-й тур (12 марта) — 33-й тур (24 мая)</span></div>
+      <div class="tn-date tn-date--grand"><span class="tn-date__k">Гранд-финал</span><span class="tn-date__v">34-й тур (29–30 мая)</span></div>
+    </div>
+  </div>
+
+  <!-- ===================== ЯКОРНАЯ НАВИГАЦИЯ ===================== -->
+  <nav class="pnav tn-pnav" id="tnNav" aria-label="Разделы страницы">
+    <div class="wrap pnav__in">
+      <div class="pnav__links" id="pnavLinks">
+        <a class="pnav__a is-active" href="#how">Как это будет</a>
+        <a class="pnav__a" href="#calendar">Календарь</a>
+        <a class="pnav__a" href="#rounds">По турам</a>
+        <a class="pnav__a" href="#formats">Форматы</a>
+        <a class="pnav__a" href="#notes">Важно знать</a>
+      </div>
+      <span class="pnav__meta"><i class="dot"></i> Сезон 2026/27 · туры 22–34</span>
+    </div>
+  </nav>
+
+  <div class="wrap tn-content">
+
+    <!-- ===================== КАК ЭТО БУДЕТ ===================== -->
+    <section class="section tn-sec" id="how" aria-labelledby="howTitle">
+      <div class="shead">
+        <div class="shead__main">
+          <span class="shead__k"><b>01</b><i>/</i> Механика</span>
+          <h2 class="h-sec" id="howTitle">Как это будет</h2>
+          <p class="shead__lead">После зимней паузы остаётся <b>13 туров — с 22-го по 34-й</b>. Восемь турниров запускаются в турах 22–29 подряд и чередуются: <b>H2H → «Царь горы»</b>.</p>
+        </div>
+        <div class="shead__aside">
+          <span class="chip">Туры <b>22–34</b></span>
+        </div>
+      </div>
+
+      <div class="how-intro">
+        <p class="how-intro__big">Восемь турниров,<br><em>пять туров</em>,<br>один финал</p>
+        <p class="how-intro__txt">Запуски идут подряд, с 22-го по 29-й тур, и чередуются: H2H → «Царь горы». Каждый турнир живёт ровно пять туров, а победители всех восьми встречаются в 34-м туре.</p>
+      </div>
+
+      <div class="how-grid">
+        <article class="how-step">
+          <div class="how-step__top">
+            <span class="how-step__n">01</span>
+            <span class="how-step__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 4.5-9 4.5-9-4.5L12 3Z"/><path d="m3 12 9 4.5 9-4.5M3 16.5 12 21l9-4.5"/></svg></span>
+          </div>
+          <h3>Восемь запусков подряд</h3>
+          <p>В каждом туре с 22-го по 29-й стартует новый турнир: <b>H2H-1, Царь горы-1, H2H-2, Царь горы-2, H2H-3, Царь горы-3, H2H-4, Царь горы-4</b>. Каждый идёт ровно пять туров.</p>
+          <div class="how-step__viz">
+            <div class="mini-track" aria-hidden="true">
+              <span class="mini-track__i is-h2h">1</span><span class="mini-track__i is-koth">2</span><span class="mini-track__i is-h2h">3</span><span class="mini-track__i is-koth">4</span><span class="mini-track__i is-h2h">5</span><span class="mini-track__i is-koth">6</span><span class="mini-track__i is-h2h">7</span><span class="mini-track__i is-koth">8</span>
+            </div>
+            <span class="how-step__cap"><i class="fdot fdot--h2h"></i> H2H <span class="arr">→</span> <i class="fdot fdot--koth"></i> Царь горы, чередуя</span>
+          </div>
+        </article>
+
+        <article class="how-step">
+          <div class="how-step__top">
+            <span class="how-step__n">02</span>
+            <span class="how-step__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0V4Z"/><path d="M7 6H4v1.5A3.5 3.5 0 0 0 7.5 11M17 6h3v1.5A3.5 3.5 0 0 1 16.5 11M12 14v3.5M8.5 20.5h7M10 17.5h4"/></svg></span>
+          </div>
+          <h3>Пять туров на турнир</h3>
+          <p>H2H: первый тур — квалификация без лимита участников, затем топ-16 и четыре раунда плей-офф на вылет. «Царь горы»: пять туров с отсечениями <b>50 → 25 → 10 → 5 → 1</b>.</p>
+          <div class="how-step__viz">
+            <div class="seq seq--gold" aria-hidden="true"><b>50</b><i>→</i><b>25</b><i>→</i><b>10</b><i>→</i><b>5</b><i>→</i><b>1</b></div>
+            <span class="how-step__cap"><i class="fdot fdot--koth"></i> Отсечения «Царя горы» · H2H — сетка на 16</span>
+          </div>
+        </article>
+
+        <article class="how-step">
+          <div class="how-step__top">
+            <span class="how-step__n">03</span>
+            <span class="how-step__ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.6 2.9 6 6.5.9-4.8 4.5 1.2 6.5L12 17.4 6.2 20.5l1.2-6.5L2.6 9.5l6.5-.9L12 2.6Z"/></svg></span>
+          </div>
+          <h3>Гранд-финал в 34-м туре</h3>
+          <p>Четыре победителя H2H и четыре победителя «Царя горы» встречаются в одном туре <b>29–30 мая</b>. Один состав, один тур, лучший результат забирает главный приз.</p>
+          <div class="how-step__viz">
+            <div class="how-final-mini"><span class="how-final-mini__n">34</span><span class="how-final-mini__t">тур</span><span class="how-final-mini__d">29–30 мая</span><span class="badge badge--solid">Гранд-финал</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== КАЛЕНДАРЬ ===================== -->
+    <section class="section tn-sec" id="calendar" aria-labelledby="calTitle">
+      <div class="shead">
+        <div class="shead__main">
+          <span class="shead__k"><b>02</b><i>/</i> Расписание</span>
+          <h2 class="h-sec" id="calTitle">Календарь</h2>
+          <p class="shead__lead">Слева — номер турнира. Старт и финиш указаны и туром, и датами; регистрация открывается за 7 дней и закрывается за день до первого тура.</p>
+        </div>
+      </div>
+
+      <div class="cal-bar">
+        <div class="cal-bar__title">
+          <h3 class="cal-title">Турниры сезона 2026/27</h3>
+          <p class="cal-sub">8 турниров + гранд-финал · формат, туры и окна регистрации <span class="cal-count" id="calCount" aria-live="polite">Показано 9 из 9</span></p>
+        </div>
+        <div class="seg cal-filter" role="group" aria-label="Фильтр турниров по формату">
+          <button class="seg__btn is-active" type="button" data-filter="all" aria-pressed="true">Все <span class="fcount">9</span></button>
+          <button class="seg__btn" type="button" data-filter="h2h" aria-pressed="false"><i class="fdot fdot--h2h"></i>H2H <span class="fcount">4</span></button>
+          <button class="seg__btn" type="button" data-filter="koth" aria-pressed="false"><i class="fdot fdot--koth"></i>Царь горы <span class="fcount">4</span></button>
+          <button class="seg__btn" type="button" data-filter="final" aria-pressed="false"><i class="fdot fdot--grand"></i>Финал <span class="fcount">1</span></button>
+        </div>
+      </div>
+
+      <div class="cal-legend">
+        <span class="cal-legend__i"><span class="badge"><i></i>H2H</span> квалификация + плей-офф</span>
+        <span class="cal-legend__i"><span class="badge badge--gold">Царь горы</span> пять туров с отсечениями</span>
+        <span class="cal-legend__i"><span class="badge badge--solid">Гранд-финал</span> 8 победителей</span>
+        <span class="cal-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M7 8l-4 4 4 4M17 8l4 4-4 4"/></svg>Таблица прокручивается по горизонтали</span>
+      </div>
+
+      <div class="table-scroll cal-scroll" id="calScroll">
+        <table class="cal-tbl" id="calTable">
+          <caption class="sr-only">Турниры сезона 2026/27: формат, старт, финиш, туры и регистрация</caption>
+          <thead>
+            <tr>
+              <th scope="col" class="c-no">№</th>
+              <th scope="col">Турнир</th>
+              <th scope="col">Формат</th>
+              <th scope="col">Старт</th>
+              <th scope="col">Финиш</th>
+              <th scope="col">Туры</th>
+              <th scope="col">Регистрация</th>
+            </tr>
+          </thead>
+          <tbody id="calBody">
+            <tr class="is-h2h" data-format="h2h">
+              <td class="c-no"><span class="cal-no">1</span></td>
+              <td><div class="cal-name"><b>H2H-1</b><span>Квалификация → плей-офф</span></div></td>
+              <td><span class="badge"><i></i>H2H</span></td>
+              <td><div class="cal-date"><b>22-й тур</b><span>5–8 марта</span></div></td>
+              <td><div class="cal-date"><b>26-й тур</b><span>9–12 апреля</span></div></td>
+              <td><span class="cal-tours">22–26</span></td>
+              <td><span class="cal-reg">26 фев — 4 мар</span></td>
+            </tr>
+            <tr class="is-koth" data-format="koth">
+              <td class="c-no"><span class="cal-no">2</span></td>
+              <td><div class="cal-name"><b>Царь горы-1</b><span>5 туров · отсечения 50 → 25 → 10 → 5 → 1</span></div></td>
+              <td><span class="badge badge--gold">Царь горы</span></td>
+              <td><div class="cal-date"><b>23-й тур</b><span>12–15 марта</span></div></td>
+              <td><div class="cal-date"><b>27-й тур</b><span>13–15 апреля</span></div></td>
+              <td><span class="cal-tours">23–27</span></td>
+              <td><span class="cal-reg">5–11 мар</span></td>
+            </tr>
+            <tr class="is-h2h" data-format="h2h">
+              <td class="c-no"><span class="cal-no">3</span></td>
+              <td><div class="cal-name"><b>H2H-2</b><span>Квалификация → плей-офф</span></div></td>
+              <td><span class="badge"><i></i>H2H</span></td>
+              <td><div class="cal-date"><b>24-й тур</b><span>19–21 марта</span></div></td>
+              <td><div class="cal-date"><b>28-й тур</b><span>16–19 апреля</span></div></td>
+              <td><span class="cal-tours">24–28</span></td>
+              <td><span class="cal-reg">12–18 мар</span></td>
+            </tr>
+            <tr class="is-koth" data-format="koth">
+              <td class="c-no"><span class="cal-no">4</span></td>
+              <td><div class="cal-name"><b>Царь горы-2</b><span>5 туров · отсечения 50 → 25 → 10 → 5 → 1</span></div></td>
+              <td><span class="badge badge--gold">Царь горы</span></td>
+              <td><div class="cal-date"><b>25-й тур</b><span>2–5 апреля</span></div></td>
+              <td><div class="cal-date"><b>29-й тур</b><span>23–26 апреля</span></div></td>
+              <td><span class="cal-tours">25–29</span></td>
+              <td><span class="cal-reg">26 мар — 1 апр</span></td>
+            </tr>
+            <tr class="is-h2h" data-format="h2h">
+              <td class="c-no"><span class="cal-no">5</span></td>
+              <td><div class="cal-name"><b>H2H-3</b><span>Квалификация → плей-офф</span></div></td>
+              <td><span class="badge"><i></i>H2H</span></td>
+              <td><div class="cal-date"><b>26-й тур</b><span>9–12 апреля</span></div></td>
+              <td><div class="cal-date"><b>30-й тур</b><span>30 апреля — 3 мая</span></div></td>
+              <td><span class="cal-tours">26–30</span></td>
+              <td><span class="cal-reg">2–8 апр</span></td>
+            </tr>
+            <tr class="is-koth" data-format="koth">
+              <td class="c-no"><span class="cal-no">6</span></td>
+              <td><div class="cal-name"><b>Царь горы-3</b><span>5 туров · отсечения 50 → 25 → 10 → 5 → 1</span></div></td>
+              <td><span class="badge badge--gold">Царь горы</span></td>
+              <td><div class="cal-date"><b>27-й тур</b><span>13–15 апреля</span></div></td>
+              <td><div class="cal-date"><b>31-й тур</b><span>7–10 мая</span></div></td>
+              <td><span class="cal-tours">27–31</span></td>
+              <td><span class="cal-reg">6–12 апр</span></td>
+            </tr>
+            <tr class="is-h2h" data-format="h2h">
+              <td class="c-no"><span class="cal-no">7</span></td>
+              <td><div class="cal-name"><b>H2H-4</b><span>Квалификация → плей-офф</span></div></td>
+              <td><span class="badge"><i></i>H2H</span></td>
+              <td><div class="cal-date"><b>28-й тур</b><span>16–19 апреля</span></div></td>
+              <td><div class="cal-date"><b>32-й тур</b><span>14–17 мая</span></div></td>
+              <td><span class="cal-tours">28–32</span></td>
+              <td><span class="cal-reg">9–15 апр</span></td>
+            </tr>
+            <tr class="is-koth" data-format="koth">
+              <td class="c-no"><span class="cal-no">8</span></td>
+              <td><div class="cal-name"><b>Царь горы-4</b><span>5 туров · отсечения 50 → 25 → 10 → 5 → 1</span></div></td>
+              <td><span class="badge badge--gold">Царь горы</span></td>
+              <td><div class="cal-date"><b>29-й тур</b><span>23–26 апреля</span></div></td>
+              <td><div class="cal-date"><b>33-й тур</b><span>21–24 мая</span></div></td>
+              <td><span class="cal-tours">29–33</span></td>
+              <td><span class="cal-reg">16–22 апр</span></td>
+            </tr>
+            <tr class="is-final" data-format="final">
+              <td class="c-no"><span class="cal-no cal-no--star"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.6 2.9 6 6.5.9-4.8 4.5 1.2 6.5L12 17.4 6.2 20.5l1.2-6.5L2.6 9.5l6.5-.9L12 2.6Z"/></svg></span></td>
+              <td><div class="cal-name"><b>Гранд-финал</b><span>8 победителей: 4 H2H + 4 «Царя горы»</span></div></td>
+              <td><span class="badge badge--solid">Гранд-финал</span></td>
+              <td><div class="cal-date"><b>34-й тур</b><span>29–30 мая</span></div></td>
+              <td><div class="cal-date"><b>34-й тур</b><span>29–30 мая</span></div></td>
+              <td><span class="cal-tours">34</span></td>
+              <td><span class="cal-reg cal-reg--none">—</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- мобильные/планшетные карточки -->
+      <div class="cal-cards" id="calCards" aria-label="Турниры сезона 2026/27">
+        <article class="cal-card is-h2h" data-format="h2h">
+          <div class="cal-card__hd"><span class="cal-card__no">1</span><div class="cal-card__ttl"><h3>H2H-1</h3></div><span class="badge"><i></i>H2H</span></div>
+          <p class="cal-card__sub">Квалификация → плей-офф</p>
+          <dl class="cal-card__meta">
+            <div><dt>Старт</dt><dd><b>22-й тур</b><span>5–8 марта</span></dd></div>
+            <div><dt>Финиш</dt><dd><b>26-й тур</b><span>9–12 апреля</span></dd></div>
+            <div><dt>Туры</dt><dd><b>22–26</b></dd></div>
+            <div><dt>Регистрация</dt><dd><b>26 фев — 4 мар</b></dd></div>
+          </dl>
+        </article>
+        <article class="cal-card is-koth" data-format="koth">
+          <div class="cal-card__hd"><span class="cal-card__no">2</span><div class="cal-card__ttl"><h3>Царь горы-1</h3></div><span class="badge badge--gold">Царь горы</span></div>
+          <p class="cal-card__sub">5 туров · отсечения 50 → 25 → 10 → 5 → 1</p>
+          <dl class="cal-card__meta">
+            <div><dt>Старт</dt><dd><b>23-й тур</b><span>12–15 марта</span></dd></div>
+            <div><dt>Финиш</dt><dd><b>27-й тур</b><span>13–15 апреля</span></dd></div>
+            <div><dt>Туры</dt><dd><b>23–27</b></dd></div>
+            <div><dt>Регистрация</dt><dd><b>5–11 мар</b></dd></div>
+          </dl>
+        </article>
+        <article class="cal-card is-h2h" data-format="h2h">
+          <div class="cal-card__hd"><span class="cal-card__no">3</span><div class="cal-card__ttl"><h3>H2H-2</h3></div><span class="badge"><i></i>H2H</span></div>
+          <p class="cal-card__sub">Квалификация → плей-офф</p>
+          <dl class="cal-card__meta">
+            <div><dt>Старт</dt><dd><b>24-й тур</b><span>19–21 марта</span></dd></div>
+            <div><dt>Финиш</dt><dd><b>28-й тур</b><span>16–19 апреля</span></dd></div>
+            <div><dt>Туры</dt><dd><b>24–28</b></dd></div>
+            <div><dt>Регистрация</dt><dd><b>12–18 мар</b></dd></div>
+          </dl>
+        </article>
+        <article class="cal-card is-koth" data-format="koth">
+          <div class="cal-card__hd"><span class="cal-card__no">4</span><div class="cal-card__ttl"><h3>Царь горы-2</h3></div><span class="badge badge--gold">Царь горы</span></div>
+          <p class="cal-card__sub">5 туров · отсечения 50 → 25 → 10 → 5 → 1</p>
+          <dl class="cal-card__meta">
+            <div><dt>Старт</dt><dd><b>25-й тур</b><span>2–5 апреля</span></dd></div>
+            <div><dt>Финиш</dt><dd><b>29-й тур</b><span>23–26 апреля</span></dd></div>
+            <div><dt>Туры</dt><dd><b>25–29</b></dd></div>
+            <div><dt>Регистрация</dt><dd><b>26 мар — 1 апр</b></dd></div>
+          </dl>
+        </article>
+        <article class="cal-card is-h2h" data-format="h2h">
+          <div class="cal-card__hd"><span class="cal-card__no">5</span><div class="cal-card__ttl"><h3>H2H-3</h3></div><span class="badge"><i></i>H2H</span></div>
+          <p class="cal-card__sub">Квалификация → плей-офф</p>
+          <dl class="cal-card__meta">
+            <div><dt>Старт</dt><dd><b>26-й тур</b><span>9–12 апреля</span></dd></div>
+            <div><dt>Финиш</dt><dd><b>30-й тур</b><span>30 апреля — 3 мая</span></dd></div>
+            <div><dt>Туры</dt><dd><b>26–30</b></dd></div>
+            <div><dt>Регистрация</dt><dd><b>2–8 апр</b></dd></div>
+          </dl>
+        </article>
+        <article class="cal-card is-koth" data-format="koth">
+          <div class="cal-card__hd"><span class="cal-card__no">6</span><div class="cal-card__ttl"><h3>Царь горы-3</h3></div><span class="badge badge--gold">Царь горы</span></div>
+          <p class="cal-card__sub">5 туров · отсечения 50 → 25 → 10 → 5 → 1</p>
+          <dl class="cal-card__meta">
+            <div><dt>Старт</dt><dd><b>27-й тур</b><span>13–15 апреля</span></dd></div>
+            <div><dt>Финиш</dt><dd><b>31-й тур</b><span>7–10 мая</span></dd></div>
+            <div><dt>Туры</dt><dd><b>27–31</b></dd></div>
+            <div><dt>Регистрация</dt><dd><b>6–12 апр</b></dd></div>
+          </dl>
+        </article>
+        <article class="cal-card is-h2h" data-format="h2h">
+          <div class="cal-card__hd"><span class="cal-card__no">7</span><div class="cal-card__ttl"><h3>H2H-4</h3></div><span class="badge"><i></i>H2H</span></div>
+          <p class="cal-card__sub">Квалификация → плей-офф</p>
+          <dl class="cal-card__meta">
+            <div><dt>Старт</dt><dd><b>28-й тур</b><span>16–19 апреля</span></dd></div>
+            <div><dt>Финиш</dt><dd><b>32-й тур</b><span>14–17 мая</span></dd></div>
+            <div><dt>Туры</dt><dd><b>28–32</b></dd></div>
+            <div><dt>Регистрация</dt><dd><b>9–15 апр</b></dd></div>
+          </dl>
+        </article>
+        <article class="cal-card is-koth" data-format="koth">
+          <div class="cal-card__hd"><span class="cal-card__no">8</span><div class="cal-card__ttl"><h3>Царь горы-4</h3></div><span class="badge badge--gold">Царь горы</span></div>
+          <p class="cal-card__sub">5 туров · отсечения 50 → 25 → 10 → 5 → 1</p>
+          <dl class="cal-card__meta">
+            <div><dt>Старт</dt><dd><b>29-й тур</b><span>23–26 апреля</span></dd></div>
+            <div><dt>Финиш</dt><dd><b>33-й тур</b><span>21–24 мая</span></dd></div>
+            <div><dt>Туры</dt><dd><b>29–33</b></dd></div>
+            <div><dt>Регистрация</dt><dd><b>16–22 апр</b></dd></div>
+          </dl>
+        </article>
+        <article class="cal-card is-final" data-format="final">
+          <div class="cal-card__hd"><span class="cal-card__no cal-card__no--star"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.6 2.9 6 6.5.9-4.8 4.5 1.2 6.5L12 17.4 6.2 20.5l1.2-6.5L2.6 9.5l6.5-.9L12 2.6Z"/></svg></span><div class="cal-card__ttl"><h3>Гранд-финал</h3></div><span class="badge badge--solid">Финал</span></div>
+          <p class="cal-card__sub">8 победителей: 4 H2H + 4 «Царя горы»</p>
+          <dl class="cal-card__meta">
+            <div><dt>Старт</dt><dd><b>34-й тур</b><span>29–30 мая</span></dd></div>
+            <div><dt>Финиш</dt><dd><b>34-й тур</b><span>29–30 мая</span></dd></div>
+            <div><dt>Туры</dt><dd><b>34</b></dd></div>
+            <div><dt>Регистрация</dt><dd><b class="dim">—</b></dd></div>
+          </dl>
+        </article>
+      </div>
+
+      <div class="cal-notes">
+        <p class="cal-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></svg><span><b>Даты</b> — по календарю Первой лиги сезона-2026/27; внутри тура матчи могут идти 2–4 дня.</span></p>
+        <p class="cal-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.6 3.2 7.7 8 9 4.8-1.3 8-4.4 8-9V6l-8-3Z"/><path d="M9 12.5 11 15l4.5-5"/></svg><span><b>Турниры независимы:</b> один состав на тур засчитывается во всех турнирах, где участвует игрок.</span></p>
+      </div>
+    </section>
+
+    <!-- ===================== ПО ТУРАМ ===================== -->
+    <section class="section tn-sec" id="rounds" aria-labelledby="roundsTitle">
+      <div class="shead">
+        <div class="shead__main">
+          <span class="shead__k"><b>03</b><i>/</i> По турам</span>
+          <h2 class="h-sec" id="roundsTitle">По турам</h2>
+          <p class="shead__lead">В турах 26–29 — пик: по пять турниров одновременно. 27-й тур — будний (13–15 апреля), а между 24-м и 25-м — пауза 22–30 марта.</p>
+        </div>
+        <div class="shead__aside">
+          <span class="chip">Туры <b>22–34</b></span>
+        </div>
+      </div>
+
+      <div class="rd-head">
+        <h3 class="rd-title">Что происходит в каждом туре</h3>
+        <div class="rd-legend" aria-label="Обозначения в таблице">
+          <span class="rd-legend__i"><span class="stage stage--h2h">H2H-1 · 1/4</span> турнир и стадия</span>
+          <span class="rd-legend__i"><span class="stage stage--koth">Царь горы-1 · Т3</span> тур «Царя горы»</span>
+          <span class="rd-legend__i"><span class="stage stage--h2h is-final">финал</span> решающий тур</span>
+          <span class="cal-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M7 8l-4 4 4 4M17 8l4 4-4 4"/></svg>Таблица прокручивается по горизонтали</span>
+        </div>
+      </div>
+
+      <div class="table-scroll rounds-scroll" id="roundsScroll">
+        <table class="rd-tbl" id="roundsTable">
+          <caption class="sr-only">Что происходит в каждом туре: H2H и «Царь горы», туры 22–34</caption>
+          <thead>
+            <tr><th scope="col">Тур</th><th scope="col">Даты</th><th scope="col">H2H</th><th scope="col">Царь горы</th></tr>
+          </thead>
+          <tbody>
+            <tr class="is-h2h">
+              <td class="rd-num"><span class="rd-n">22</span></td>
+              <td class="rd-date"><span class="rd-date__v">5–8 марта</span></td>
+              <td class="rd-cell rd-h2h" data-label="H2H"><div class="rd-stages"><span class="stage stage--h2h">H2H-1 · квалификация</span></div></td>
+              <td class="rd-cell rd-koth" data-label="Царь горы"><div class="rd-stages"><span class="stage-none">—</span></div></td>
+            </tr>
+            <tr class="is-koth">
+              <td class="rd-num"><span class="rd-n">23</span></td>
+              <td class="rd-date"><span class="rd-date__v">12–15 марта</span></td>
+              <td class="rd-cell rd-h2h" data-label="H2H"><div class="rd-stages"><span class="stage stage--h2h">H2H-1 · 1/8</span></div></td>
+              <td class="rd-cell rd-koth" data-label="Царь горы"><div class="rd-stages"><span class="stage stage--koth">Царь горы-1 · Т1</span></div></td>
+            </tr>
+            <tr>
+              <td class="rd-num"><span class="rd-n">24</span></td>
+              <td class="rd-date"><span class="rd-date__v">19–21 марта</span></td>
+              <td class="rd-cell rd-h2h" data-label="H2H"><div class="rd-stages"><span class="stage stage--h2h">H2H-1 · 1/4</span><span class="stage stage--h2h">H2H-2 · квалификация</span></div></td>
+              <td class="rd-cell rd-koth" data-label="Царь горы"><div class="rd-stages"><span class="stage stage--koth">Царь горы-1 · Т2</span><span class="stage-none">—</span></div></td>
+            </tr>
+            <tr class="rd-pause">
+              <td colspan="4"><div class="rd-pause__in"><span class="rd-pause__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg></span><b>22–30 марта</b><span>Пауза в чемпионате</span></div></td>
+            </tr>
+            <tr>
+              <td class="rd-num"><span class="rd-n">25</span></td>
+              <td class="rd-date"><span class="rd-date__v">2–5 апреля</span></td>
+              <td class="rd-cell rd-h2h" data-label="H2H"><div class="rd-stages"><span class="stage stage--h2h">H2H-1 · 1/2</span><span class="stage stage--h2h">H2H-2 · 1/8</span></div></td>
+              <td class="rd-cell rd-koth" data-label="Царь горы"><div class="rd-stages"><span class="stage stage--koth">Царь горы-1 · Т3</span><span class="stage stage--koth">Царь горы-2 · Т1</span></div></td>
+            </tr>
+            <tr class="is-peak">
+              <td class="rd-num"><span class="rd-n">26</span><span class="rd-flag">пик</span></td>
+              <td class="rd-date"><span class="rd-date__v">9–12 апреля</span></td>
+              <td class="rd-cell rd-h2h" data-label="H2H"><div class="rd-stages"><span class="stage stage--h2h is-final">H2H-1 · финал</span><span class="stage stage--h2h">H2H-2 · 1/4</span><span class="stage stage--h2h">H2H-3 · квалификация</span></div></td>
+              <td class="rd-cell rd-koth" data-label="Царь горы"><div class="rd-stages"><span class="stage stage--koth">Царь горы-1 · Т4</span><span class="stage stage--koth">Царь горы-2 · Т2</span></div></td>
+            </tr>
+            <tr class="is-peak is-weekday">
+              <td class="rd-num"><span class="rd-n">27</span><span class="rd-flag rd-flag--gold">будний</span></td>
+              <td class="rd-date"><span class="rd-date__v">13–15 апреля</span></td>
+              <td class="rd-cell rd-h2h" data-label="H2H"><div class="rd-stages"><span class="stage stage--h2h">H2H-2 · 1/2</span><span class="stage stage--h2h">H2H-3 · 1/8</span></div></td>
+              <td class="rd-cell rd-koth" data-label="Царь горы"><div class="rd-stages"><span class="stage stage--koth is-final">Царь горы-1 · Т5 — финал</span><span class="stage stage--koth">Царь горы-2 · Т3</span><span class="stage stage--koth">Царь горы-3 · Т1</span></div></td>
+            </tr>
+            <tr class="is-peak">
+              <td class="rd-num"><span class="rd-n">28</span><span class="rd-flag">пик</span></td>
+              <td class="rd-date"><span class="rd-date__v">16–19 апреля</span></td>
+              <td class="rd-cell rd-h2h" data-label="H2H"><div class="rd-stages"><span class="stage stage--h2h is-final">H2H-2 · финал</span><span class="stage stage--h2h">H2H-3 · 1/4</span><span class="stage stage--h2h">H2H-4 · квалификация</span></div></td>
+              <td class="rd-cell rd-koth" data-label="Царь горы"><div class="rd-stages"><span class="stage stage--koth">Царь горы-2 · Т4</span><span class="stage stage--koth">Царь горы-3 · Т2</span></div></td>
+            </tr>
+            <tr class="is-peak">
+              <td class="rd-num"><span class="rd-n">29</span><span class="rd-flag">пик</span></td>
+              <td class="rd-date"><span class="rd-date__v">23–26 апреля</span></td>
+              <td class="rd-cell rd-h2h" data-label="H2H"><div class="rd-stages"><span class="stage stage--h2h">H2H-3 · 1/2</span><span class="stage stage--h2h">H2H-4 · 1/8</span></div></td>
+              <td class="rd-cell rd-koth" data-label="Царь горы"><div class="rd-stages"><span class="stage stage--koth is-final">Царь горы-2 · Т5 — финал</span><span class="stage stage--koth">Царь горы-3 · Т3</span><span class="stage stage--koth">Царь горы-4 · Т1</span></div></td>
+            </tr>
+            <tr>
+              <td class="rd-num"><span class="rd-n">30</span></td>
+              <td class="rd-date"><span class="rd-date__v">30 апреля — 3 мая</span></td>
+              <td class="rd-cell rd-h2h" data-label="H2H"><div class="rd-stages"><span class="stage stage--h2h is-final">H2H-3 · финал</span><span class="stage stage--h2h">H2H-4 · 1/4</span></div></td>
+              <td class="rd-cell rd-koth" data-label="Царь горы"><div class="rd-stages"><span class="stage stage--koth">Царь горы-3 · Т4</span><span class="stage stage--koth">Царь горы-4 · Т2</span></div></td>
+            </tr>
+            <tr>
+              <td class="rd-num"><span class="rd-n">31</span></td>
+              <td class="rd-date"><span class="rd-date__v">7–10 мая</span></td>
+              <td class="rd-cell rd-h2h" data-label="H2H"><div class="rd-stages"><span class="stage stage--h2h">H2H-4 · 1/2</span></div></td>
+              <td class="rd-cell rd-koth" data-label="Царь горы"><div class="rd-stages"><span class="stage stage--koth is-final">Царь горы-3 · Т5 — финал</span><span class="stage stage--koth">Царь горы-4 · Т3</span></div></td>
+            </tr>
+            <tr>
+              <td class="rd-num"><span class="rd-n">32</span></td>
+              <td class="rd-date"><span class="rd-date__v">14–17 мая</span></td>
+              <td class="rd-cell rd-h2h" data-label="H2H"><div class="rd-stages"><span class="stage stage--h2h is-final">H2H-4 · финал</span></div></td>
+              <td class="rd-cell rd-koth" data-label="Царь горы"><div class="rd-stages"><span class="stage stage--koth">Царь горы-4 · Т4</span></div></td>
+            </tr>
+            <tr>
+              <td class="rd-num"><span class="rd-n">33</span></td>
+              <td class="rd-date"><span class="rd-date__v">21–24 мая</span></td>
+              <td class="rd-cell rd-h2h" data-label="H2H"><div class="rd-stages"><span class="stage-none">—</span></div></td>
+              <td class="rd-cell rd-koth" data-label="Царь горы"><div class="rd-stages"><span class="stage stage--koth is-final">Царь горы-4 · Т5 — финал</span></div></td>
+            </tr>
+            <tr class="is-grand">
+              <td class="rd-num"><span class="rd-n rd-n--final">34</span><span class="rd-flag rd-flag--final">финал</span></td>
+              <td class="rd-date"><span class="rd-date__v">29–30 мая</span></td>
+              <td class="rd-cell rd-h2h" data-label="H2H"><div class="rd-stages"><span class="stage-none">—</span></div></td>
+              <td class="rd-cell rd-koth" data-label="Царь горы"><div class="rd-stages"><span class="stage stage--grand"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.6 2.9 6 6.5.9-4.8 4.5 1.2 6.5L12 17.4 6.2 20.5l1.2-6.5L2.6 9.5l6.5-.9L12 2.6Z"/></svg>Гранд-финал: 8 победителей, один тур за главный приз</span></div></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="rd-note">
+        <span class="rd-note__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.2"/></svg></span>
+        <p><b>Т1–Т5</b> — пять туров «Царя горы»; <b>1/8, 1/4, 1/2</b> — стадии плей-офф H2H; <b>квалификация</b> — первый тур H2H, после которого остаются 16. В 30–33-м турах турниры только финишируют, новых запусков нет.</p>
+      </div>
+    </section>
+
+    <!-- ===================== ФОРМАТЫ ===================== -->
+    <section class="section tn-sec" id="formats" aria-labelledby="formatsTitle">
+      <div class="shead">
+        <div class="shead__main">
+          <span class="shead__k"><b>04</b><i>/</i> Форматы</span>
+          <h2 class="h-sec" id="formatsTitle">Форматы</h2>
+          <p class="shead__lead">У H2H и «Царя горы» общая длина — пять туров, но разные механики отбора. Победитель каждого турнира получает путёвку в гранд-финал.</p>
+        </div>
+        <div class="shead__aside">
+          <span class="chip">2 формата · <b>5 туров</b></span>
+        </div>
+      </div>
+
+      <div class="fmt-grid">
+        <article class="fmt-card fmt-card--h2h">
+          <div class="fmt-card__hd">
+            <span class="badge"><i></i>H2H</span>
+            <span class="fmt-card__len">5 туров · плей-офф на вылет</span>
+          </div>
+          <h3 class="fmt-card__t">Квалификация и <span class="nowrap">плей-офф</span></h3>
+          <p class="fmt-card__d">Турнир на <b>5 туров</b>. В первом туре участвуют все зарегистрированные; после него остаются 16 лучших, которые играют плей-офф на вылет. Посев — по итогам квалификации: 1–16, 2–15, …, 8–9.</p>
+          <ol class="fmt-steps">
+            <li class="fmt-step"><span class="fmt-step__k">Тур 1</span><div><b>Квалификация</b><p>Без лимита участников. После тура остаются лучшие 16.</p></div></li>
+            <li class="fmt-step"><span class="fmt-step__k">Тур 2</span><div><b>1/8 финала</b><p>16 участников → 8 победителей дуэлей.</p></div></li>
+            <li class="fmt-step"><span class="fmt-step__k">Тур 3</span><div><b>1/4 финала</b><p>8 → 4.</p></div></li>
+            <li class="fmt-step"><span class="fmt-step__k">Тур 4</span><div><b>1/2 финала</b><p>4 → 2.</p></div></li>
+            <li class="fmt-step"><span class="fmt-step__k">Тур 5</span><div><b>Финал</b><p>2 → 1 победитель. Он едет в гранд-финал.</p></div></li>
+          </ol>
+          <p class="fmt-note"><span class="fmt-note__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.2"/></svg></span><span><b>В дуэли</b> побеждает тот, у кого больше фэнтези-очков; при равенстве — выше сеяный.</span></p>
+        </article>
+
+        <article class="fmt-card fmt-card--koth">
+          <div class="fmt-card__hd">
+            <span class="badge badge--gold"><i></i>Царь горы</span>
+            <span class="fmt-card__len">5 туров · отсечения</span>
+          </div>
+          <h3 class="fmt-card__t">Пять туров на вылет</h3>
+          <p class="fmt-card__d">Очки каждого тура считаются отдельно и <b>не суммируются</b>. После каждого тура часть участников отсекается; к пятому туру остаётся только победитель.</p>
+          <ol class="fmt-steps">
+            <li class="fmt-step"><span class="fmt-step__k">Тур 1</span><div><b>Все участники → топ-50</b><p>После первого тура остаются 50 лучших.</p></div></li>
+            <li class="fmt-step"><span class="fmt-step__k">Тур 2</span><div><b>Топ-50 → топ-25</b><p>Отсечение на линии 25.</p></div></li>
+            <li class="fmt-step"><span class="fmt-step__k">Тур 3</span><div><b>Топ-25 → топ-10</b><p>Отсечение на линии 10.</p></div></li>
+            <li class="fmt-step"><span class="fmt-step__k">Тур 4</span><div><b>Топ-10 → топ-5</b><p>В финальный тур проходят пять участников.</p></div></li>
+            <li class="fmt-step"><span class="fmt-step__k">Тур 5</span><div><b>Топ-5 → победитель</b><p>Лучший в пятом туре получает путёвку в гранд-финал.</p></div></li>
+          </ol>
+          <p class="fmt-note"><span class="fmt-note__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.2"/></svg></span><span><b>На линии отсечения</b> при равенстве очков применяется тайбрейк по регламенту.</span></p>
+        </article>
+      </div>
+
+      <div class="gf">
+        <div class="gf__main">
+          <span class="gf__k"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.6 2.9 6 6.5.9-4.8 4.5 1.2 6.5L12 17.4 6.2 20.5l1.2-6.5L2.6 9.5l6.5-.9L12 2.6Z"/></svg>Гранд-финал · 34-й тур · 29–30 мая</span>
+          <h3 class="gf__t">Восемь победителей — один матч за главный приз</h3>
+          <p class="gf__d">Четыре победителя H2H и четыре победителя «Царя горы» выставляют состав на 34-й тур. Победитель определяется по очкам этого тура; при равенстве — тайбрейк. После финала — стыковые матчи 2 и 5 июня, но в фэнтези они уже не участвуют.</p>
+          <a class="btn gf__btn" href="arena.html"><span>Открыть Арену
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+          </span></a>
+        </div>
+        <div class="gf__side" aria-hidden="true">
+          <span class="gf__n">34</span>
+          <span class="gf__n-cap">тур · 29–30 мая</span>
+          <span class="gf__n-sub">8 победителей · один состав</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ВАЖНО ЗНАТЬ ===================== -->
+    <section class="section tn-sec" id="notes" aria-labelledby="notesTitle">
+      <div class="shead">
+        <div class="shead__main">
+          <span class="shead__k"><b>05</b><i>/</i> Чек-лист</span>
+          <h2 class="h-sec" id="notesTitle">Важно знать</h2>
+          <p class="shead__lead">Короткий чек-лист по регистрации, дедлайнам и пересечениям турниров.</p>
+        </div>
+        <div class="shead__aside">
+          <span class="chip"><b>6</b> пунктов</span>
+        </div>
+      </div>
+
+      <div class="notes-grid">
+        <article class="note-card">
+          <div class="note-card__top"><span class="note-card__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 4.5-9 4.5-9-4.5L12 3Z"/><path d="m3 12 9 4.5 9-4.5M3 16.5 12 21l9-4.5"/></svg></span><span class="note-card__no">01</span></div>
+          <h3>Один состав на тур</h3>
+          <p>Состав, который игрок собирает на тур ФНЛ, засчитывается во всех турнирах, где он участвует. Пересечения турниров не требуют отдельных составов — достаточно одного.</p>
+        </article>
+        <article class="note-card">
+          <div class="note-card__top"><span class="note-card__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="8" r="3.4"/><path d="M3.5 20a6.5 6.5 0 0 1 13 0M19 8v6M16 11h6"/></svg></span><span class="note-card__no">02</span></div>
+          <h3>Регистрация</h3>
+          <p>Открывается за 7 дней и закрывается за день до первого тура. У каждого турнира своё окно — даты в таблице календаря. В H2H первый тур — квалификация, в «Царе горы» — первый тур отсечения.</p>
+        </article>
+        <article class="note-card note-card--warn">
+          <div class="note-card__top"><span class="note-card__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l2.5-6 5 12 2.5-6h4"/></svg></span><span class="note-card__no">03</span></div>
+          <h3>Пик нагрузки — 26–29 туры</h3>
+          <p>В этих турах одновременно идут по пять турниров, включая будний 27-й (13–15 апреля): финал «Царя горы-1», старт «Царя горы-3», полуфинал H2H-2 и другие. Нужны напоминания и запас времени на дедлайны.</p>
+        </article>
+        <article class="note-card">
+          <div class="note-card__top"><span class="note-card__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg></span><span class="note-card__no">04</span></div>
+          <h3>Пауза 22–30 марта</h3>
+          <p>Она попадает внутрь H2H-1, «Царя горы-1» и квалификации H2H-2. После паузы сразу идут полуфиналы и финалы, поэтому составы лучше готовить заранее.</p>
+        </article>
+        <article class="note-card">
+          <div class="note-card__top"><span class="note-card__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg></span><span class="note-card__no">05</span></div>
+          <h3>Майские праздники</h3>
+          <p>30-й и 31-й туры проходят 30 апреля — 3 мая и 7–10 мая. В эти даты возможна просадка активности — напоминания особенно важны.</p>
+        </article>
+        <article class="note-card">
+          <div class="note-card__top"><span class="note-card__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14M5 7l-3 6a3.2 3.2 0 0 0 6 0L5 7ZM19 7l-3 6a3.2 3.2 0 0 0 6 0l-3-6Z"/></svg></span><span class="note-card__no">06</span></div>
+          <h3>Тайбрейки</h3>
+          <p>Правила при равенстве очков фиксируются заранее: за 16-е место в квалификации H2H, в дуэлях плей-офф, на линии отсечения «Царя горы» и в гранд-финале.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== CTA ===================== -->
+    <section class="section tn-cta" aria-labelledby="ctaTitle">
+      <div class="tn-cta__in">
+        <div class="tn-cta__main">
+          <span class="tn-cta__k">Сезон 2026/27 · туры 22–34</span>
+          <h2 id="ctaTitle">Готовы играть?</h2>
+          <p>Соберите состав на 22-й тур и следите за календарём: первый турнир — H2H-1 — стартует 5–8 марта, регистрация откроется 26 февраля.</p>
+          <div class="tn-cta__actions">
+            <a class="btn btn--lg" href="arena.html"><span>Открыть Арену
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+            </span></a>
+            <a class="btn btn--ghost btn--lg" href="#calendar"><span>Смотреть календарь</span></a>
+            <a class="btn btn--plain" href="rules.html">Правила турниров <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <aside class="tn-cta__next" aria-label="Ближайший старт">
+          <span class="tn-cta__next-k"><i class="dot"></i> Ближайший старт</span>
+          <b class="tn-cta__next-t">H2H-1</b>
+          <span class="tn-cta__next-d">22-й тур · 5–8 марта</span>
+          <span class="tn-cta__next-reg">Регистрация: 26 фев — 4 мар</span>
+          <a class="tn-cta__next-link" href="#calendar">Все турниры <span aria-hidden="true">→</span></a>
+        </aside>
+      </div>
+    </section>
+
+  </div>
+</main>
+<div id="fnlFoot"></div>
+<div id="fnlMobNav"></div>
+<script src="assets/js/shell.js"></script>
+<script src="assets/js/tournaments.js"></script>
+</body>
+</html>

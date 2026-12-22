@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Профиль — ФНЛ Fantasy</title>
+<meta name="description" content="Профиль ФНЛ Fantasy: название команды «Локо», согласия на участие в акции и обработку персональных данных, быстрые переходы к составу, турнирам и правилам.">
+<meta name="theme-color" content="#09111A">
+<link rel="icon" type="image/svg+xml" href="assets/logos/fnl.svg">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/leagues.css">
+</head>
+<body data-page="profile">
+<div id="fnlTop"></div>
+<main class="page">
+
+  <!-- ================= HERO ================= -->
+  <header class="page-head profile-hero">
+    <div class="wrap">
+      <div class="page-head__in">
+        <div class="page-head__main">
+          <nav class="crumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><i></i><b>Профиль</b></nav>
+          <span class="eyebrow">Личный кабинет · сезон 2026/27</span>
+          <h1>Профиль</h1>
+          <p class="page-head__lead">Название команды, согласия и быстрые переходы — всё, что нужно для участия в <b>ФНЛ Fantasy</b>.</p>
+        </div>
+        <div class="page-head__side">
+          <aside class="account-card" aria-label="Карточка команды">
+            <div class="account-card__ava">
+              <img src="assets/players/user-avatar.webp" alt="Аватар команды «Локо»" width="64" height="64">
+            </div>
+            <div class="account-card__body">
+              <span class="account-card__k">Моя команда</span>
+              <b class="account-card__name" id="accountName">Локо</b>
+              <span class="account-card__sub"><i class="dot"></i> Сезон 2026/27 · 21-й тур</span>
+            </div>
+            <div class="account-card__place">
+              <span class="account-card__place-k">Место в Общей</span>
+              <b class="account-card__place-v">993</b>
+              <span class="account-card__place-s"><b>601</b> очко</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= CONTENT ================= -->
+  <div class="wrap">
+    <div class="profile-layout">
+
+      <div class="profile-main">
+
+        <!-- Моя команда -->
+        <section class="panel profile-panel" aria-labelledby="teamPanelTitle">
+          <div class="profile-panel__head">
+            <h2 class="h-sec h-sec--sm" id="teamPanelTitle">Моя команда</h2>
+            <span class="profile-panel__tag"><i></i>Видно в рейтинге</span>
+          </div>
+          <form class="team-form" id="teamForm" novalidate>
+            <label class="field__label" for="teamName">Название команды</label>
+            <div class="team-form__row">
+              <input class="input team-form__input" id="teamName" name="teamName" type="text" value="Локо" maxlength="24" autocomplete="off" spellcheck="false" placeholder="Например, Локо" aria-describedby="teamNameHint teamNameError">
+              <button class="btn team-form__btn" type="submit" id="teamSave">
+                <span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11l3 3v13H5V4Z"/><path d="M8 4v5h7V4M8 20v-6h8v6"/></svg>
+                  Сохранить
+                </span>
+              </button>
+            </div>
+            <div class="team-form__foot">
+              <span class="note" id="teamNameHint">От 2 до 24 символов. Название отображается в рейтинге, турнирах и лигах.</span>
+              <span class="field__err" id="teamNameError" role="alert" hidden></span>
+            </div>
+          </form>
+        </section>
+
+        <!-- Согласия -->
+        <section class="panel profile-panel" aria-labelledby="consentsTitle">
+          <div class="profile-panel__head">
+            <h2 class="h-sec h-sec--sm" id="consentsTitle">Согласия</h2>
+            <span class="profile-panel__tag"><i></i>Для участия в акции</span>
+          </div>
+          <div class="consents" id="consents">
+            <div class="consent-row">
+              <label class="check consent-check" for="consentRules">
+                <input type="checkbox" id="consentRules" checked>
+                <span class="check__box"></span>
+                <span class="sr-only">Согласен с правилами акции</span>
+              </label>
+              <div class="consent-row__text">Согласен с <button type="button" class="linklike" data-act="open-rules">Правилами акции ФНЛ «Фрибеты от титульного спонсора лиги PARI»</button></div>
+            </div>
+            <div class="consent-row">
+              <label class="check consent-check" for="consentData">
+                <input type="checkbox" id="consentData" checked>
+                <span class="check__box"></span>
+                <span class="sr-only">Согласие на обработку персональных данных</span>
+              </label>
+              <div class="consent-row__text">Даю <button type="button" class="linklike" data-act="open-consent">согласие на обработку персональных данных</button></div>
+            </div>
+          </div>
+          <div class="consents-warn" id="consentsWarn" hidden>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 22 20H2L12 3.5Z"/><path d="M12 10v4.5M12 17.2v.2"/></svg>
+            <span>Отметьте оба пункта — без согласий участие в акции недоступно.</span>
+          </div>
+          <p class="note consents-note">Полный текст правил и согласия открывается в модальном окне — вы не покидаете страницу.</p>
+        </section>
+
+        <!-- Действия -->
+        <div class="profile-actions">
+          <a class="btn btn--lg profile-actions__main" href="team.html">
+            <span>К составу
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+            </span>
+          </a>
+          <a class="btn btn--lg btn--ghost" href="rules.html"><span>Правила</span></a>
+          <button class="btn btn--lg btn--ghost profile-logout" type="button" data-act="logout">
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4H5v16h5M15 8l4 4-4 4M19 12H9"/></svg>
+              Выход
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Полезное -->
+      <aside class="profile-side" aria-label="Полезные разделы">
+        <div class="profile-side__head">
+          <h2 class="h-sec h-sec--sm">Полезное</h2>
+          <span class="sec-note">Куда перейти дальше</span>
+        </div>
+        <nav class="quick-links" aria-label="Быстрые переходы">
+          <a class="quick-link" href="arena.html">
+            <span class="quick-link__ic" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v5a4 4 0 0 1-8 0V4Z"/><path d="M8 6H5v1a3 3 0 0 0 3 3M16 6h3v1a3 3 0 0 1-3 3M12 13v4M8.5 20h7M10 17h4"/></svg>
+            </span>
+            <span class="quick-link__body">
+              <b>Арена турниров</b>
+              <small>H2H, «Царь горы» и другие форматы</small>
+            </span>
+            <span class="quick-link__arr" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-link" href="tournaments.html">
+            <span class="quick-link__ic" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="1"/><path d="M3.5 9.5h17M8 3v4M16 3v4M8 13.5h2.5M14 13.5h2.5M8 17h2.5"/></svg>
+            </span>
+            <span class="quick-link__body">
+              <b>Календарь турниров</b>
+              <small>Расписание и ближайшие старты</small>
+            </span>
+            <span class="quick-link__arr" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-link" href="rules.html">
+            <span class="quick-link__ic" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6V3Z"/><path d="M15 3v4h4M9 11h7M9 15h7M9 19h4"/></svg>
+            </span>
+            <span class="quick-link__body">
+              <b>Правила</b>
+              <small>Как начисляются очки и проходят турниры</small>
+            </span>
+            <span class="quick-link__arr" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-link" href="https://t.me/fnl_fantasy" target="_blank" rel="noopener">
+            <span class="quick-link__ic" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 3 10.5l7 3 3 7L21 3Z"/><path d="m10 13.5 4.5-4.5"/></svg>
+            </span>
+            <span class="quick-link__body">
+              <b>Fantasy чат в Telegram</b>
+              <small>Новости, анонсы и общение участников</small>
+            </span>
+            <span class="quick-link__arr quick-link__arr--ext" aria-hidden="true">↗</span>
+          </a>
+        </nav>
+
+        <div class="profile-tip panel">
+          <span class="profile-tip__k">Совет</span>
+          <p>Капитан приносит двойные очки за тур — не забудьте выбрать его в составе перед стартом матчей.</p>
+          <a class="sec-link" href="team.html">К составу</a>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+
+</main>
+<div id="fnlFoot"></div>
+<div id="fnlMobNav"></div>
+<script src="assets/js/shell.js"></script>
+<script src="assets/js/profile.js"></script>
+</body>
+</html>

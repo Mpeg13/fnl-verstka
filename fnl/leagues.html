@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мои лиги — ФНЛ Fantasy</title>
+<meta name="description" content="Мои лиги ФНЛ Fantasy: создайте свою игровую лигу, пригласите друзей и вступите в официальную лигу одного из 18 клубов Лиги PARI.">
+<meta name="theme-color" content="#09111A">
+<link rel="icon" type="image/svg+xml" href="assets/logos/fnl.svg">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/leagues.css">
+</head>
+<body data-page="leagues">
+<div id="fnlTop"></div>
+<main class="page">
+
+  <!-- ================= HERO ================= -->
+  <header class="page-head leagues-hero">
+    <div class="wrap">
+      <div class="page-head__in">
+        <div class="page-head__main">
+          <nav class="crumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><i></i><b>Мои лиги</b></nav>
+          <span class="eyebrow">Сезон 2026/27 · 21-й тур</span>
+          <h1>Мои <em>лиги</em></h1>
+          <p class="page-head__lead">Каждый пользователь может создать одну игровую лигу. <b>Собирайте друзей</b> в личной лиге или присоединяйтесь к официальной лиге клуба — и следите за своим местом в таблице.</p>
+          <div class="page-head__meta">
+            <span class="chip"><b>18</b> клубных лиг</span>
+            <span class="chip"><b>1</b> личная лига на игрока</span>
+            <span class="chip">Сезон <b>2026/27</b></span>
+          </div>
+        </div>
+        <div class="page-head__side">
+          <aside class="hero-plate" aria-label="Лиги сезона">
+            <div class="hero-plate__top">
+              <span class="hero-plate__kicker">Лиги сезона</span>
+              <span class="hero-plate__season">2026/27</span>
+            </div>
+            <div class="hero-plate__row">
+              <b class="hero-plate__n">18</b>
+              <div class="hero-plate__body">
+                <span class="hero-plate__t">Клубных лиг</span>
+                <small>Официальные лиги всех 18 клубов</small>
+              </div>
+            </div>
+            <div class="hero-plate__row">
+              <b class="hero-plate__n">1</b>
+              <div class="hero-plate__body">
+                <span class="hero-plate__t">Личная лига</span>
+                <small>Создайте свою и пригласите друзей</small>
+              </div>
+            </div>
+            <div class="hero-plate__foot"><i class="dot"></i> Данные зафиксированы на 20.12.2026</div>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= МОЯ ИГРОВАЯ ЛИГА ================= -->
+  <section class="section section--first" id="my-leagues" aria-labelledby="myLeaguesTitle">
+    <div class="wrap">
+      <div class="sec-head leagues-sechead">
+        <div class="leagues-sechead__main">
+          <h2 class="h-sec" id="myLeaguesTitle">Моя игровая лига</h2>
+          <p class="sec-note">Одна лига на игрока: создайте свою или примите приглашение. Все ваши лиги — в таблице ниже.</p>
+        </div>
+        <span class="leagues-count"><b id="myCountNum">2</b> <span id="myCountWord">лиги</span> <em>в списке</em></span>
+      </div>
+
+      <!-- Создание лиги / заблокированное состояние -->
+      <div class="league-create panel panel--glow" id="leagueCreate">
+        <form class="league-create__form" id="leagueForm" novalidate>
+          <div class="league-create__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M19 8v6M16 11h6"/></svg>
+          </div>
+          <div class="league-create__body">
+            <div class="league-create__top">
+              <div>
+                <span class="league-create__k">Новая лига</span>
+                <h3 class="league-create__title">Создайте свою лигу</h3>
+              </div>
+              <span class="league-create__limit">от 3 до 30 символов</span>
+            </div>
+            <div class="league-create__row">
+              <label class="sr-only" for="leagueName">Название лиги</label>
+              <input class="input league-create__input" id="leagueName" name="leagueName" type="text" placeholder="Введите название лиги" maxlength="30" autocomplete="off" spellcheck="false" aria-describedby="leagueNameError">
+              <button class="btn btn--lg league-create__btn" type="submit" id="leagueCreateBtn"><span>Создать лигу</span></button>
+            </div>
+            <p class="field__err" id="leagueNameError" role="alert" hidden></p>
+          </div>
+        </form>
+
+        <div class="league-create__locked" id="leagueLocked" hidden>
+          <div class="league-create__icon league-create__icon--lock" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="1"/><path d="M8 10.5V7.8a4 4 0 0 1 8 0v2.7M12 14.6v2.4"/></svg>
+          </div>
+          <div class="league-create__body">
+            <span class="league-create__k">Лимит исчерпан</span>
+            <b class="league-create__locked-title">Вы уже создали лигу — можно создать только одну</b>
+            <p class="league-create__locked-text">Ваша лига — <b id="lockedLeagueName">«Тест»</b>. Управляйте ею в списке ниже: пригласите друзей или удалите лигу, чтобы создать новую.</p>
+          </div>
+          <a class="btn btn--sm btn--ghost league-create__to" href="#myLeaguesTable"><span>К моим лигам</span></a>
+        </div>
+      </div>
+
+      <!-- Входящее приглашение -->
+      <div class="invite-strip" id="inviteStrip" hidden>
+        <div class="invite-strip__ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5 12 13l9-5.5"/><rect x="3" y="5" width="18" height="14" rx="1"/></svg>
+        </div>
+        <div class="invite-strip__body">
+          <span class="invite-strip__k">Входящее приглашение</span>
+          <b class="invite-strip__title">Вас пригласили в лигу «Друзья»</b>
+          <span class="invite-strip__meta">Приглашение от команды <b>Fc Enisey</b> · 6 участников</span>
+        </div>
+        <button class="btn btn--sm invite-strip__btn" type="button" data-act="invite-open" data-code="friends"><span>Открыть приглашение</span></button>
+      </div>
+
+      <!-- Таблица «Мои лиги» -->
+      <div class="table-scroll my-leagues-scroll" id="myLeaguesTable">
+        <table class="tbl my-leagues-tbl" aria-label="Мои лиги: название, место, действия">
+          <thead>
+            <tr>
+              <th scope="col">Название</th>
+              <th scope="col">Место</th>
+              <th scope="col">Действия</th>
+            </tr>
+          </thead>
+          <tbody id="myLeaguesBody"></tbody>
+        </table>
+      </div>
+
+      <div class="leagues-foot">
+        <span class="note">Демо-режим: ваши лиги, приглашения и клубная лига сохраняются в браузере (localStorage).</span>
+        <button class="linklike leagues-reset" type="button" id="resetLeagues">Сбросить демо-данные</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ОФИЦИАЛЬНЫЕ ЛИГИ КЛУБОВ ================= -->
+  <section class="section" id="club-leagues" aria-labelledby="clubLeaguesTitle">
+    <div class="wrap">
+      <div class="sec-head leagues-sechead">
+        <div class="leagues-sechead__main">
+          <h2 class="h-sec" id="clubLeaguesTitle">Официальные лиги клубов</h2>
+          <p class="sec-note">18 клубов Лиги PARI · одна клубная лига на сезон</p>
+        </div>
+        <div class="clubs-tools">
+          <div class="search clubs-search">
+            <label class="sr-only" for="clubSearch">Поиск клуба по названию</label>
+            <input class="input input--sm" id="clubSearch" type="search" placeholder="Поиск клуба" autocomplete="off" autocapitalize="off" spellcheck="false">
+          </div>
+          <span class="clubs-found" id="clubsFound" aria-live="polite">18 клубов</span>
+        </div>
+      </div>
+
+      <div class="club-rules">
+        <span class="club-rules__ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.2"/></svg>
+        </span>
+        <p class="club-rules__text">Сменить клубную лигу можно только один раз за сезон. Выйти из клубной лиги можно лишь в течение 30 дней после вступления в неё. После выхода из лиги войти в новую лигу можно только в течение 7 дней.</p>
+        <a class="sec-link club-rules__link" href="rules.html">Правила</a>
+      </div>
+
+      <div class="club-current" id="clubCurrent" hidden></div>
+
+      <div class="table-scroll clubs-scroll">
+        <table class="tbl clubs-tbl" aria-label="Официальные лиги клубов: название, участники, вступление">
+          <thead>
+            <tr>
+              <th scope="col">Клуб</th>
+              <th scope="col" class="cell-num">Участники</th>
+              <th scope="col" class="club-th-action">Действие</th>
+            </tr>
+          </thead>
+          <tbody id="clubsBody"></tbody>
+        </table>
+      </div>
+
+      <p class="note clubs-note">Число участников — на 20.12.2026. После вступления в клубную лигу вы не сможете её покинуть в этом сезоне.</p>
+    </div>
+  </section>
+
+</main>
+<div id="fnlFoot"></div>
+<div id="fnlMobNav"></div>
+<script src="assets/js/shell.js"></script>
+<script src="assets/js/leagues.js"></script>
+</body>
+</html>

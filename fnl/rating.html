@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Рейтинг — ФНЛ Fantasy</title>
+<meta name="description" content="Общий рейтинг фэнтези-лиги ФНЛ: очки команд за 21 тур сезона 2026/27, лучший состав 21 тура и рейтинг лиги «Тест».">
+<link rel="icon" type="image/svg+xml" href="assets/logos/fnl.svg">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/rating.css">
+</head>
+<body data-page="rating">
+<div id="fnlTop"></div>
+<main class="page">
+  <div class="wrap">
+
+    <header class="page-head rt-head">
+      <div class="page-head__in">
+        <div class="page-head__main">
+          <nav class="crumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><i></i><b>Рейтинг</b></nav>
+          <span class="eyebrow" id="rtEyebrow">Сезон 2026/27 · 21 тур</span>
+          <h1>Рейтинг</h1>
+          <p class="page-head__lead" id="rtHeroLead">Общий зачёт фэнтези-лиги ФНЛ: очки команд за каждый тур. На первой странице — <b>топ-15 и «Локо»</b>, всего в зачёте — 122 страницы.</p>
+        </div>
+        <div class="page-head__side rt-head__side">
+          <div class="rt-hero-stats" role="list" aria-label="Ключевые цифры рейтинга">
+            <div class="rt-hero-stat" role="listitem"><span class="rt-hero-stat__k">Туров в зачёте</span><span class="rt-hero-stat__v">19</span></div>
+            <div class="rt-hero-stat" role="listitem"><span class="rt-hero-stat__k" id="rtStat3K">Страниц в зачёте</span><span class="rt-hero-stat__v" id="rtStat3V">122</span></div>
+            <div class="rt-hero-stat" role="listitem"><span class="rt-hero-stat__k">Лучший состав 21 тура</span><span class="rt-hero-stat__v">90.5 <small>Локо</small></span></div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="section--first" aria-label="Рейтинг команд">
+      <div class="rt-layout">
+        <div class="rt-board">
+
+          <div class="rt-toolbar">
+            <div class="rt-controls">
+              <div class="rt-search search">
+                <label class="sr-only" for="rtSearch">Поиск команды по названию</label>
+                <input class="input" id="rtSearch" type="search" placeholder="Поиск команды…" autocomplete="off" autocapitalize="off" spellcheck="false">
+                <button type="button" class="rt-search__x" id="rtClear" aria-label="Очистить поиск" hidden>×</button>
+              </div>
+              <div class="rt-segwrap">
+                <span class="rt-sel-label" id="rtLeagueLabel">Лига</span>
+                <div class="seg" role="group" aria-labelledby="rtLeagueLabel" id="rtLeagueSeg">
+                  <button type="button" class="seg__btn is-active" data-league="general" aria-pressed="true">Общая <span class="rt-segcount">16</span></button>
+                  <button type="button" class="seg__btn" data-league="test" aria-pressed="false">Тест <span class="rt-segcount">2</span></button>
+                </div>
+              </div>
+            </div>
+            <div class="rt-meta">
+              <p class="rt-meta__left" id="rtSummary" aria-live="polite">16 команд · сортировка: <b>Итого ↓</b></p>
+              <div class="rt-meta__right">
+                <button type="button" class="rt-reset" id="rtResetSort" hidden>По итогу</button>
+                <a class="rt-metallink" id="rtTestLink" href="league.html" hidden>Страница лиги «Тест»</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="rt-boardhead">
+            <h2 class="h-sec h-sec--sm" id="rtTitle">Общий зачёт</h2>
+            <p class="rt-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M8 8l-4 4 4 4M16 8l4 4-4 4"/></svg><span id="rtHint">Показаны последние туры — прокрутите влево к началу сезона</span></p>
+          </div>
+
+          <div class="rt-tablebox">
+            <div class="rt-table-scroll" id="rtScroll" tabindex="0" role="region" aria-label="Таблица рейтинга. Прокручивается по горизонтали; колонки №, Команда и Итого закреплены.">
+              <table class="rt-table" id="rtTable">
+                <thead>
+                  <tr>
+                    <th class="rt-th rt-th--rank" scope="col" title="№ — место по итогам сезона; при сортировке по туру не меняется"><span class="rt-th__plain">№</span></th>
+                    <th class="rt-th rt-th--team" scope="col"><span class="rt-th__plain">Команда</span></th>
+                    <th class="rt-th rt-th--tour" scope="col" aria-sort="none"><button type="button" class="rt-sort" data-sort="t0" aria-label="Сортировать по 1 туру"><span class="rt-sort__n">1</span><span class="rt-sort__sub">тур<svg class="rt-sort__arr" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></th>
+                    <th class="rt-th rt-th--tour" scope="col" aria-sort="none"><button type="button" class="rt-sort" data-sort="t1" aria-label="Сортировать по 2 туру"><span class="rt-sort__n">2</span><span class="rt-sort__sub">тур<svg class="rt-sort__arr" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></th>
+                    <th class="rt-th rt-th--tour" scope="col" aria-sort="none"><button type="button" class="rt-sort" data-sort="t2" aria-label="Сортировать по 3 туру"><span class="rt-sort__n">3</span><span class="rt-sort__sub">тур<svg class="rt-sort__arr" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></th>
+                    <th class="rt-th rt-th--tour" scope="col" aria-sort="none"><button type="button" class="rt-sort" data-sort="t3" aria-label="Сортировать по 4 туру"><span class="rt-sort__n">4</span><span class="rt-sort__sub">тур<svg class="rt-sort__arr" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></th>
+                    <th class="rt-th rt-th--tour" scope="col" aria-sort="none"><button type="button" class="rt-sort" data-sort="t4" aria-label="Сортировать по 5 туру"><span class="rt-sort__n">5</span><span class="rt-sort__sub">тур<svg class="rt-sort__arr" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></th>
+                    <th class="rt-th rt-th--tour" scope="col" aria-sort="none"><button type="button" class="rt-sort" data-sort="t5" aria-label="Сортировать по 6 туру"><span class="rt-sort__n">6</span><span class="rt-sort__sub">тур<svg class="rt-sort__arr" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></th>
+                    <th class="rt-th rt-th--tour" scope="col" aria-sort="none"><button type="button" class="rt-sort" data-sort="t6" aria-label="Сортировать по 8 туру"><span class="rt-sort__n">8</span><span class="rt-sort__sub">тур<svg class="rt-sort__arr" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></th>
+                    <th class="rt-th rt-th--tour" scope="col" aria-sort="none"><button type="button" class="rt-sort" data-sort="t7" aria-label="Сортировать по 9 туру"><span class="rt-sort__n">9</span><span class="rt-sort__sub">тур<svg class="rt-sort__arr" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></th>
+                    <th class="rt-th rt-th--tour" scope="col" aria-sort="none"><button type="button" class="rt-sort" data-sort="t8" aria-label="Сортировать по 10 туру"><span class="rt-sort__n">10</span><span class="rt-sort__sub">тур<svg class="rt-sort__arr" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></th>
+                    <th class="rt-th rt-th--tour" scope="col" aria-sort="none"><button type="button" class="rt-sort" data-sort="t9" aria-label="Сортировать по 11 туру"><span class="rt-sort__n">11</span><span class="rt-sort__sub">тур<svg class="rt-sort__arr" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></th>
+                    <th class="rt-th rt-th--tour" scope="col" aria-sort="none"><button type="button" class="rt-sort" data-sort="t10" aria-label="Сортировать по 12 туру"><span class="rt-sort__n">12</span><span class="rt-sort__sub">тур<svg class="rt-sort__arr" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></th>
+                    <th class="rt-th rt-th--tour" scope="col" aria-sort="none"><button type="button" class="rt-sort" data-sort="t11" aria-label="Сортировать по 13 туру"><span class="rt-sort__n">13</span><span class="rt-sort__sub">тур<svg class="rt-sort__arr" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></th>
+                    <th class="rt-th rt-th--tour" scope="col" aria-sort="none"><button type="button" class="rt-sort" data-sort="t12" aria-label="Сортировать по 14 туру"><span class="rt-sort__n">14</span><span class="rt-sort__sub">тур<svg class="rt-sort__arr" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></th>
+                    <th class="rt-th rt-th--tour" scope="col" aria-sort="none"><button type="button" class="rt-sort" data-sort="t13" aria-label="Сортировать по 15 туру"><span class="rt-sort__n">15</span><span class="rt-sort__sub">тур<svg class="rt-sort__arr" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></th>
+                    <th class="rt-th rt-th--tour" scope="col" aria-sort="none"><button type="button" class="rt-sort" data-sort="t14" aria-label="Сортировать по 16 туру"><span class="rt-sort__n">16</span><span class="rt-sort__sub">тур<svg class="rt-sort__arr" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></th>
+                    <th class="rt-th rt-th--tour" scope="col" aria-sort="none"><button type="button" class="rt-sort" data-sort="t15" aria-label="Сортировать по 17 туру"><span class="rt-sort__n">17</span><span class="rt-sort__sub">тур<svg class="rt-sort__arr" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></th>
+                    <th class="rt-th rt-th--tour" scope="col" aria-sort="none"><button type="button" class="rt-sort" data-sort="t16" aria-label="Сортировать по 18 туру"><span class="rt-sort__n">18</span><span class="rt-sort__sub">тур<svg class="rt-sort__arr" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></th>
+                    <th class="rt-th rt-th--tour" scope="col" aria-sort="none"><button type="button" class="rt-sort" data-sort="t17" aria-label="Сортировать по 20 туру"><span class="rt-sort__n">20</span><span class="rt-sort__sub">тур<svg class="rt-sort__arr" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></th>
+                    <th class="rt-th rt-th--tour" scope="col" aria-sort="none"><button type="button" class="rt-sort" data-sort="t18" aria-label="Сортировать по 21 туру"><span class="rt-sort__n">21</span><span class="rt-sort__sub">тур<svg class="rt-sort__arr" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></th>
+                    <th class="rt-th rt-th--total" scope="col" aria-sort="descending"><button type="button" class="rt-sort rt-sort--total" data-sort="total" aria-label="Сортировать по итоговым очкам"><span class="rt-sort__n">Итого</span><svg class="rt-sort__arr" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></th>
+                  </tr>
+                </thead>
+                <tbody id="rtBody"></tbody>
+              </table>
+            </div>
+            <div class="empty rt-empty" id="rtEmpty" hidden>
+              <b>Команда не найдена</b>
+              <span>По запросу <em id="rtEmptyQ"></em> в рейтинге никого нет. Проверьте название или сбросьте поиск.</span>
+              <button type="button" class="btn btn--sm" id="rtEmptyReset"><span>Сбросить поиск</span></button>
+            </div>
+          </div>
+
+          <div class="rt-under" id="rtUnder">
+            <nav class="rt-pager" id="rtPager" aria-label="Страницы рейтинга">
+              <button type="button" class="rt-pager__btn" data-page="prev" aria-label="Предыдущая страница" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
+              <button type="button" class="rt-pager__btn is-active" data-page="1" aria-current="page" aria-label="Страница 1">1</button>
+              <button type="button" class="rt-pager__btn" data-page="2" aria-label="Страница 2">2</button>
+              <button type="button" class="rt-pager__btn" data-page="3" aria-label="Страница 3">3</button>
+              <button type="button" class="rt-pager__btn" data-page="4" aria-label="Страница 4">4</button>
+              <button type="button" class="rt-pager__btn" data-page="5" aria-label="Страница 5">5</button>
+              <span class="rt-pager__dots" aria-hidden="true">…</span>
+              <button type="button" class="rt-pager__btn" data-page="122" aria-label="Страница 122">122</button>
+              <button type="button" class="rt-pager__btn" data-page="next" aria-label="Следующая страница"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button>
+            </nav>
+            <p class="rt-pager-note" id="rtPagerNote" hidden></p>
+          </div>
+
+        </div>
+
+        <aside class="rt-side" aria-label="Лучший состав 21 тура">
+          <div class="rt-squad panel">
+            <header class="rt-squad__head">
+              <div class="rt-squad__titles">
+                <span class="rt-squad__kicker">Тур 21 · схема 4-4-2</span>
+                <h2 class="rt-squad__title">Лучший состав 21 тура</h2>
+              </div>
+              <div class="rt-squad__team"><span class="rt-squad__club">Локо</span><span class="rt-squad__pts"><b>48</b> очков</span></div>
+            </header>
+
+            <div class="rt-pitch" role="group" aria-label="Стартовый состав 4-4-2: вратарь Ломаев И., защитники Калинин И., Котин Н., Коротков А., Поярков Н., полузащитники Бамматгереев М., Берковский И., Кулишев А., Горбунов И., нападающие Бачинский М., Шейдаев Р.">
+              <div class="rt-pitch__marks" aria-hidden="true"><i class="rt-pitch__half"></i><i class="rt-pitch__circle"></i><i class="rt-pitch__box rt-pitch__box--top"></i><i class="rt-pitch__box rt-pitch__box--bottom"></i><i class="rt-pitch__goal rt-pitch__goal--top"></i><i class="rt-pitch__goal rt-pitch__goal--bottom"></i></div>
+
+              <div class="rt-line rt-line--fwd">
+                <div class="rt-player"><span class="rt-player__shirt"><img src="assets/shirts/bachinskiy.webp" alt="" width="48" height="47"></span><span class="rt-player__name">Бачинский М.</span><span class="rt-player__pts">2</span></div>
+                <div class="rt-player"><span class="rt-player__shirt"><img src="assets/shirts/sheydaev.webp" alt="" width="48" height="47"></span><span class="rt-player__name">Шейдаев Р.</span><span class="rt-player__pts is-zero">—</span></div>
+              </div>
+              <div class="rt-line rt-line--mid">
+                <div class="rt-player"><span class="rt-player__shirt"><img src="assets/shirts/bammatgereev.webp" alt="" width="48" height="47"></span><span class="rt-player__name">Бамматгереев М.</span><span class="rt-player__pts is-zero">—</span></div>
+                <div class="rt-player"><span class="rt-player__shirt"><img src="assets/shirts/berkovskiy.webp" alt="" width="48" height="47"></span><span class="rt-player__name">Берковский И.</span><span class="rt-player__pts">3</span></div>
+                <div class="rt-player"><span class="rt-player__shirt"><img src="assets/shirts/kulishev.webp" alt="" width="48" height="47"></span><span class="rt-player__name">Кулишев А.</span><span class="rt-player__pts">2</span></div>
+                <div class="rt-player"><span class="rt-player__shirt"><img src="assets/shirts/gorbunov.webp" alt="" width="48" height="47"></span><span class="rt-player__name">Горбунов И.</span><span class="rt-player__pts">8</span></div>
+              </div>
+              <div class="rt-line rt-line--def">
+                <div class="rt-player"><span class="rt-player__shirt"><img src="assets/shirts/kalinin.webp" alt="" width="48" height="47"></span><span class="rt-player__name">Калинин И.</span><span class="rt-player__pts is-zero">—</span></div>
+                <div class="rt-player"><span class="rt-player__shirt"><img src="assets/shirts/kotin.webp" alt="" width="48" height="47"></span><span class="rt-player__name">Котин Н.</span><span class="rt-player__pts">6</span></div>
+                <div class="rt-player"><span class="rt-player__shirt"><img src="assets/shirts/korotkov.webp" alt="" width="48" height="47"></span><span class="rt-player__name">Коротков А.</span><span class="rt-player__pts">6</span></div>
+                <div class="rt-player rt-player--top"><span class="rt-player__shirt"><img src="assets/shirts/poyarkov.webp" alt="" width="48" height="47"></span><span class="rt-player__name">Поярков Н.</span><span class="rt-player__pts">12</span></div>
+              </div>
+              <div class="rt-line rt-line--gk">
+                <div class="rt-player"><span class="rt-player__shirt"><img src="assets/shirts/lomaev.png" alt="" width="48" height="47"></span><span class="rt-player__name">Ломаев И.</span><span class="rt-player__pts">2</span></div>
+              </div>
+            </div>
+
+            <div class="rt-bench">
+              <div class="rt-bench__head"><b>Скамейка запасных</b><span>4 игрока · по одному на позицию</span></div>
+              <div class="rt-bench__grid">
+                <div class="rt-bench__item"><span class="rt-bench__pos">ВР</span><span class="rt-bench__shirt"><img src="assets/shirts/lyasov.webp" alt="" width="38" height="38"></span><span class="rt-bench__name">Лясов А.</span><span class="rt-bench__pts is-zero">—</span></div>
+                <div class="rt-bench__item"><span class="rt-bench__pos">ЗЩ</span><span class="rt-bench__shirt"><img src="assets/shirts/gyurdzhan.webp" alt="" width="38" height="38"></span><span class="rt-bench__name">Гюрджан А.</span><span class="rt-bench__pts">6</span></div>
+                <div class="rt-bench__item"><span class="rt-bench__pos">ПЗ</span><span class="rt-bench__shirt"><img src="assets/shirts/shubin.webp" alt="" width="38" height="38"></span><span class="rt-bench__name">Шубин А.</span><span class="rt-bench__pts is-zero">—</span></div>
+                <div class="rt-bench__item"><span class="rt-bench__pos">НП</span><span class="rt-bench__shirt"><img src="assets/shirts/kamenshchikov.png" alt="" width="38" height="38"></span><span class="rt-bench__name">Каменщиков Д.</span><span class="rt-bench__pts">1</span></div>
+              </div>
+            </div>
+
+            <div class="rt-squad__foot">
+              <div class="rt-squad__sum"><span>Сумма</span><b>90.5</b></div>
+              <a class="rt-squad__link" href="team.html">Моя команда <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+            <p class="rt-squad__note">Очки игроков — за 21 тур. «—» — 0 очков. Поярков Н. — лучший по очкам в составе (12).</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Другие разделы">
+      <div class="sec-head">
+        <h2 class="h-sec">Дальше по лиге</h2>
+        <span class="sec-note">Рейтинг — часть сезона 2026/27</span>
+      </div>
+      <div class="rt-cta__grid">
+        <a class="rt-cta__card" href="leagues.html">
+          <span class="rt-cta__k">Лиги</span>
+          <span class="rt-cta__t">Мои лиги</span>
+          <span class="rt-cta__d">Частные лиги, приглашения и рейтинг лиги «Тест».</span>
+          <span class="rt-cta__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="rt-cta__card" href="team.html">
+          <span class="rt-cta__k">Команда</span>
+          <span class="rt-cta__t">Моя команда</span>
+          <span class="rt-cta__d">Состав на 21 тур, трансферы и очки команды.</span>
+          <span class="rt-cta__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="rt-cta__card" href="rules.html">
+          <span class="rt-cta__k">Правила</span>
+          <span class="rt-cta__t">Как играть</span>
+          <span class="rt-cta__d">Начисление очков, капитан, замены и скамейка запасных.</span>
+          <span class="rt-cta__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </div>
+    </section>
+
+  </div>
+</main>
+<div id="fnlFoot"></div>
+<div id="fnlMobNav"></div>
+<script type="application/json" id="rtData">{"rating":[{"rank":"1","name":"Fc Enisey","cls":"gold","scores":[67,43,32,41,76,59,59,45,43,54,92,67,49,60,44,50,74,65,67],"total":1087},{"rank":"2","name":"yonger","cls":"silver","scores":[53,43,43,64,70,61,80,42,33,53,86,64,52,48,39,39,81,77,54],"total":1082},{"rank":"3","name":"SpacePotatoe","cls":"copper","scores":[63,45,40,60,68,52,78,45,36,57,90,64,60,31,39,37,79,69,61],"total":1074},{"rank":"4","name":"Компрессор голов","cls":"","scores":[47,42,57,67,69,53,79,39,34,50,73,62,51,40,32,62,84,58,64],"total":1063},{"rank":"5","name":"Карим Mirakzz","cls":"","scores":[50,43,34,51,67,52,76,46,31,58,86,70,60,36,39,40,63,83,74],"total":1059},{"rank":"6","name":"за спартака гогниева","cls":"","scores":[74,34,40,56,62,52,68,47,20,47,73,47,47,46,48,59,100,70,68],"total":1058},{"rank":"7","name":"Легенды ЛЛМ","cls":"","scores":[56,44,42,44,65,44,83,39,34,50,92,63,48,45,42,43,94,62,68],"total":1058},{"rank":"8","name":"ФНЛовские Мирамаксы","cls":"","scores":[49,44,53,58,65,55,63,38,30,51,92,60,53,54,40,42,80,58,71],"total":1056},{"rank":"9","name":"Урожай","cls":"","scores":[53,43,47,48,70,43,74,43,34,51,70,70,57,46,44,40,88,69,62],"total":1052},{"rank":"10","name":"Ну попробую затащить","cls":"","scores":[54,51,36,73,67,45,59,39,31,51,84,70,47,37,39,53,75,78,62],"total":1051},{"rank":"11","name":"Fira","cls":"","scores":[48,34,42,52,63,51,72,45,39,54,82,68,53,36,38,49,91,76,56],"total":1049},{"rank":"12","name":"Зависимость","cls":"","scores":[70,33,41,48,72,61,74,36,30,51,77,65,57,31,35,42,90,67,68],"total":1048},{"rank":"13","name":"Simply The Best","cls":"","scores":[63,49,45,57,49,41,67,43,38,56,92,68,55,52,41,39,68,59,63],"total":1045},{"rank":"14","name":"Вне игры","cls":"","scores":[58,32,41,55,58,46,86,33,27,65,82,76,48,43,40,46,82,57,61],"total":1036},{"rank":"15","name":"Baltiec","cls":"","scores":[59,47,38,64,61,49,65,43,35,66,89,58,49,41,40,40,74,55,60],"total":1033},{"rank":"993","name":"Локо","cls":"active","scores":[30,39,19,51,50,25,28,24,36,28,34,21,13,14,24,23,46,48,48],"total":601}],"league":[{"rank":"1","name":"Локо","cls":"gold active","scores":[30,39,19,51,50,25,28,24,36,28,34,21,13,14,24,23,46,48,48],"total":601},{"rank":"2","name":"Liver","cls":"silver","scores":[37,24,38,21,19,17,34,22,20,33,35,26,27,31,20,26,34,58,32],"total":554}]}</script>
+<script src="assets/js/shell.js"></script>
+<script src="assets/js/rating.js"></script>
+</body>
+</html>

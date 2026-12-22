@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ФНЛ Fantasy — новая вёрстка · все экраны</title>
+<meta name="description" content="Все страницы ФНЛ Fantasy в новой дизайн-системе fnl.pro: команда, Арена турниров, календарь, рейтинг, лиги, правила, профиль и вход. Сверху — переключатель «Текущая вёрстка / ФНЛ».">
+<link rel="icon" type="image/svg+xml" href="assets/logos/fnl.svg">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/hub.css">
+</head>
+<body data-page="index" class="hub-page">
+<div id="fnlTop"></div>
+
+<main class="page hub">
+  <!-- ============ HERO ============ -->
+  <section class="hub-hero">
+    <div class="hub-hero__deco" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="hub-hero__grid">
+        <div class="hub-hero__copy">
+          <nav class="crumbs" aria-label="Хлебные крошки"><b>Все экраны</b><i></i><span>Новая вёрстка</span></nav>
+          <span class="eyebrow">Дизайн-система fnl.pro</span>
+          <h1 class="hero-h1">ФНЛ <em>Fantasy</em><br>новая <em>вёрстка</em></h1>
+          <p class="hero-lead">Все экраны ФНЛ Fantasy, собранные заново на языке <b>fnl.pro</b>: тёмный графит, TT Runs, зелёный <b>#05CE7C</b> и угловатая спортивная графика. Та же навигация, те же данные и та же логика — только новая форма.</p>
+          <div class="hero-actions">
+            <a class="btn btn--lg" href="team.html"><span>Открыть «Мою команду»</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn--ghost btn--lg" href="arena.html"><span>Арена турниров</span></a>
+          </div>
+          <ul class="hero-chips" aria-label="Коротко о вёрстке">
+            <li><b>10</b> экранов продукта</li>
+            <li><b>1</b> дизайн-система</li>
+            <li><b>3</b> формата Арены</li>
+            <li><b>0</b> внешних зависимостей</li>
+          </ul>
+        </div>
+
+        <div class="hub-hero__visual">
+          <div class="hero-shot">
+            <div class="hero-shot__bar">
+              <span class="hero-shot__dots"><i></i><i></i><i></i></span>
+              <span class="hero-shot__url">127.0.0.1:8910/pages/fnl/team.html</span>
+              <span class="hero-shot__tag">живой экран</span>
+            </div>
+            <a class="hero-shot__img" href="team.html" aria-label="Открыть «Мою команду» в новой вёрстке">
+              <img src="assets/previews/team.webp" alt="Моя команда — новая вёрстка ФНЛ Fantasy" width="720" height="450" fetchpriority="high">
+            </a>
+          </div>
+          <div class="hero-float hero-float--a" aria-hidden="true"><span>TT Runs</span><b>900</b></div>
+          <div class="hero-float hero-float--b" aria-hidden="true"><i></i><span>#05CE7C</span></div>
+          <div class="hero-float hero-float--c" aria-hidden="true"><span>скос</span><b>−20°</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ПЕРЕКЛЮЧАТЕЛЬ ============ -->
+  <section class="hub-about" aria-label="Как устроена новая вёрстка">
+    <div class="wrap">
+      <div class="about-grid">
+        <article class="about-card">
+          <span class="about-card__num">01</span>
+          <h2>Переключатель — в самом верху</h2>
+          <p>На каждой странице над шапкой — полоса <b>«Текущая вёрстка / ФНЛ»</b>. Она есть и в новой версии, и в старой: можно сравнить один и тот же экран в двух дизайнах и вернуться обратно в один клик.</p>
+        </article>
+        <article class="about-card">
+          <span class="about-card__num">02</span>
+          <h2>Старая вёрстка не тронута</h2>
+          <p>Все прежние экраны и состояния остались на месте — мы лишь добавили к ним верхнюю полосу переключения. Данные, тексты и структура страниц взяты из текущей версии.</p>
+        </article>
+        <article class="about-card">
+          <span class="about-card__num">03</span>
+          <h2>Дизайн-система fnl.pro</h2>
+          <p>Токены, типографика, скосы, кнопки, таблицы и карточки — из языка основного сайта <b>fnl.pro</b>. Полная документация системы открывается отдельным файлом.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ДИЗАЙН-СИСТЕМА ============ -->
+  <section class="section hub-ds" id="design">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Основа новой вёрстки</span>
+          <h2 class="h-sec">Дизайн-система fnl.pro</h2>
+        </div>
+        <a class="sec-link" href="design-system.html" target="_blank" rel="noopener">Открыть документацию</a>
+      </div>
+
+      <div class="ds-grid">
+        <article class="ds-card ds-card--palette">
+          <div class="ds-card__head"><span class="tag">Палитра</span><span class="tag">16 цветов</span></div>
+          <div class="ds-swatches">
+            <div class="ds-sw" style="--sw:#09111A"><i></i><b>#09111A</b><span>фон</span></div>
+            <div class="ds-sw" style="--sw:#101820"><i></i><b>#101820</b><span>панель</span></div>
+            <div class="ds-sw" style="--sw:#1D2631"><i></i><b>#1D2631</b><span>плитка</span></div>
+            <div class="ds-sw" style="--sw:#343E4B"><i></i><b>#343E4B</b><span>линия</span></div>
+            <div class="ds-sw" style="--sw:#05CE7C"><i></i><b>#05CE7C</b><span>акцент</span></div>
+            <div class="ds-sw" style="--sw:#FFBC00"><i></i><b>#FFBC00</b><span>золото</span></div>
+            <div class="ds-sw" style="--sw:#D62628"><i></i><b>#D62628</b><span>красный</span></div>
+            <div class="ds-sw" style="--sw:#F6F6F6"><i></i><b>#F6F6F6</b><span>текст</span></div>
+          </div>
+          <p class="ds-card__note">Тёмный графит, панели <b>#101820 / #1D2631</b>, один акцент — <b>#05CE7C</b>. Золото и красный — только для статусов и зон.</p>
+        </article>
+
+        <article class="ds-card ds-card--type">
+          <div class="ds-card__head"><span class="tag">Типографика</span><span class="tag">2 гарнитуры</span></div>
+          <div class="ds-type">
+            <div class="ds-type__big">Аа</div>
+            <div class="ds-type__meta">
+              <b>TT Runs</b><span>заголовки, меню, кнопки, цифры</span>
+              <b>TT Norms</b><span>длинные тексты, таблицы, подписи</span>
+            </div>
+          </div>
+          <div class="ds-type__sample">
+            <span class="ds-type__h">Заголовок 900</span>
+            <span class="ds-type__p">Обычный текст правил и описаний — TT Norms, 16/1.6.</span>
+          </div>
+        </article>
+
+        <article class="ds-card ds-card--form">
+          <div class="ds-card__head"><span class="tag">Форма и движение</span><span class="tag">−20°</span></div>
+          <div class="ds-form">
+            <span class="ds-form__btn">Кнопка</span>
+            <span class="ds-form__btn ds-form__btn--ghost">Ghost</span>
+            <span class="ds-form__badge">H2H</span>
+          </div>
+          <div class="ds-form__row">
+            <div class="ds-form__bracket"><span>Скошенные кнопки</span></div>
+            <p>Скос −16°…−20°, скобка-маркер у заголовков, тонкие рамки и плотные строки таблиц. Без больших радиусов и «стеклянных» карточек.</p>
+          </div>
+        </article>
+
+        <article class="ds-card ds-card--kit">
+          <div class="ds-card__head"><span class="tag">Компоненты</span><span class="tag">живые</span></div>
+          <div class="ds-kit">
+            <div class="ds-kit__row"><span class="badge"><i></i> Набор открыт</span><span class="chip">Тур <b>21</b></span><span class="badge badge--gold">Царь горы</span></div>
+            <div class="ds-kit__table">
+              <div><span class="ds-kit__rank">1</span><span class="ds-kit__team"><img src="assets/clubs/enisey.webp" alt="" width="24" height="24">Fc Enisey</span><b>1087</b></div>
+              <div class="is-self"><span class="ds-kit__rank">2</span><span class="ds-kit__team"><img src="assets/clubs/sochi.webp" alt="" width="24" height="24">Локо</span><b>601</b></div>
+            </div>
+          </div>
+          <p class="ds-card__note">Кнопки, бейджи, таблицы, формы, модалки, тосты и мобильное меню — общие для всех страниц.</p>
+        </article>
+      </div>
+
+      <div class="ds-cta">
+        <div>
+          <b>Полная документация системы — отдельный файл</b>
+          <span>Палитра и темы, 10 образцов шкалы, сетка, движение, 12 компонентов, 14 экранов fnl.pro, токены и чек-лист новой страницы.</span>
+        </div>
+        <a class="btn" href="design-system.html" target="_blank" rel="noopener"><span>Открыть дизайн-систему</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ЯКОРНАЯ НАВИГАЦИЯ ============ -->
+  <nav class="hub-toc" aria-label="Разделы страниц">
+    <div class="wrap hub-toc__in">
+      <span class="hub-toc__label">Экраны</span>
+      <a href="#team">Команда</a>
+      <a href="#arena">Арена</a>
+      <a href="#tournaments">Турниры</a>
+      <a href="#rating">Рейтинг</a>
+      <a href="#leagues">Лиги</a>
+      <a href="#rules">Правила</a>
+      <a href="#auth">Профиль и вход</a>
+      <a href="#design">Дизайн-система</a>
+      <a href="#mobile">Mobile</a>
+    </div>
+  </nav>
+
+  <!-- ============ 01 КОМАНДА ============ -->
+  <section class="hub-sec" id="team">
+    <div class="wrap">
+      <div class="hub-sec__head">
+        <div class="hub-sec__title"><span class="hub-sec__num">01</span><h2 class="h-sec">Команда</h2></div>
+        <p class="hub-sec__note">Главный экран продукта и карточка игрока: поле 4-4-2, состав, скамейка, туры, трансферы и матчи 21 тура.</p>
+        <span class="hub-sec__count">2 экрана</span>
+      </div>
+      <div class="cards cards--2">
+        <a class="scard" href="team.html">
+          <div class="scard__img"><img src="assets/previews/team.webp" alt="Моя команда" width="720" height="450"><span class="scard__badge">team.html</span></div>
+          <div class="scard__body"><div><h3 class="scard__title">Моя команда</h3><p class="scard__desc">Поле 4-4-2, состав, скамейка, туры, трансферы, матчи 21 тура и метрики «Локо».</p></div><span class="scard__arrow" aria-hidden="true">→</span></div>
+        </a>
+        <a class="scard" href="player.html">
+          <div class="scard__img"><img src="assets/previews/player.webp" alt="Карточка игрока" width="720" height="450"><span class="scard__badge">player.html</span></div>
+          <div class="scard__body"><div><h3 class="scard__title">Карточка игрока</h3><p class="scard__desc">Грулев Вячеслав: статистика, график по турам, история матчей и раскрытие начислений.</p></div><span class="scard__arrow" aria-hidden="true">→</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 02 АРЕНА ============ -->
+  <section class="hub-sec" id="arena">
+    <div class="wrap">
+      <div class="hub-sec__head">
+        <div class="hub-sec__title"><span class="hub-sec__num">02</span><h2 class="h-sec">Арена турниров</h2></div>
+        <p class="hub-sec__note">Интерактивная Арена: H2H, «Царь горы» и приватные лиги. Форматы, регистрация, матчи с составами, этапы и модалки — всё работает в браузере.</p>
+        <span class="hub-sec__count">1 страница · 20 состояний</span>
+      </div>
+      <div class="cards cards--3">
+        <a class="scard" href="arena.html">
+          <div class="scard__img"><img src="assets/previews/arena-all.webp" alt="Арена — все форматы" width="720" height="450"><span class="scard__badge">arena.html</span></div>
+          <div class="scard__body"><div><h3 class="scard__title">Арена · все форматы</h3><p class="scard__desc">Hero, форматы, карточки турниров, сортировка и статусы участия.</p></div><span class="scard__arrow" aria-hidden="true">→</span></div>
+        </a>
+        <a class="scard" href="arena.html?format=h2h">
+          <div class="scard__img"><img src="assets/previews/arena-h2h.webp" alt="Арена — H2H" width="720" height="450"><span class="scard__badge">?format=h2h</span></div>
+          <div class="scard__body"><div><h3 class="scard__title">H2H-турниры</h3><p class="scard__desc">Дуэли один на один: список H2H-турниров и сортировка.</p></div><span class="scard__arrow" aria-hidden="true">→</span></div>
+        </a>
+        <a class="scard" href="arena.html?format=koth">
+          <div class="scard__img"><img src="assets/previews/arena-koth.webp" alt="Арена — Царь горы" width="720" height="450"><span class="scard__badge">?format=koth</span></div>
+          <div class="scard__body"><div><h3 class="scard__title">Царь горы</h3><p class="scard__desc">Формат на вылет: отсечения 50 → 25 → 10 → 1.</p></div><span class="scard__arrow" aria-hidden="true">→</span></div>
+        </a>
+        <a class="scard" href="arena.html?tournament=pari-h2h">
+          <div class="scard__img"><img src="assets/previews/arena-pari.webp" alt="PARI H2H League" width="720" height="450"><span class="scard__badge">?tournament=pari-h2h</span></div>
+          <div class="scard__body"><div><h3 class="scard__title">PARI H2H League</h3><p class="scard__desc">Шапка турнира, таблица участников, следующий соперник и матчи.</p></div><span class="scard__arrow" aria-hidden="true">→</span></div>
+        </a>
+        <a class="scard" href="arena.html?tournament=king-of-the-hill&amp;stage=4">
+          <div class="scard__img"><img src="assets/previews/arena-final.webp" alt="Царь горы — финал" width="720" height="450"><span class="scard__badge">?stage=4</span></div>
+          <div class="scard__body"><div><h3 class="scard__title">Царь горы · финал</h3><p class="scard__desc">Золотой блок победителя, лестница отсечений и финальная таблица.</p></div><span class="scard__arrow" aria-hidden="true">→</span></div>
+        </a>
+        <a class="scard" href="arena.html?format=leagues">
+          <div class="scard__img"><img src="assets/previews/arena-leagues.webp" alt="Арена — лиги" width="720" height="450"><span class="scard__badge">?format=leagues</span></div>
+          <div class="scard__body"><div><h3 class="scard__title">Приватные лиги</h3><p class="scard__desc">Создание лиги, приглашение по ссылке, участники и удаление.</p></div><span class="scard__arrow" aria-hidden="true">→</span></div>
+        </a>
+      </div>
+      <div class="hub-states">
+        <span class="hub-states__label">Внутри Арены</span>
+        <span class="chip">вступление и выход</span>
+        <span class="chip">раскрытие матча: основа / замена</span>
+        <span class="chip">5 этапов «Царя горы»</span>
+        <span class="chip">модалки: авторизация, лига, приглашение</span>
+        <span class="chip chip--code">URL: ?format · ?tournament · &amp;stage</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 03 ТУРНИРЫ ============ -->
+  <section class="hub-sec" id="tournaments">
+    <div class="wrap">
+      <div class="hub-sec__head">
+        <div class="hub-sec__title"><span class="hub-sec__num">03</span><h2 class="h-sec">Турниры</h2></div>
+        <p class="hub-sec__note">Календарь сезона 2026/27: восемь турниров после Нового года, пять туров каждый и гранд-финал в 34-м туре.</p>
+        <span class="hub-sec__count">1 экран</span>
+      </div>
+      <div class="cards cards--1">
+        <a class="scard scard--wide" href="tournaments.html">
+          <div class="scard__img"><img src="assets/previews/tournaments.webp" alt="Календарь турниров" width="720" height="450"><span class="scard__badge">tournaments.html</span></div>
+          <div class="scard__body"><div><h3 class="scard__title">Календарь турниров</h3><p class="scard__desc">Восемь запусков подряд, таблица по турам 22–34, механика H2H и «Царя горы», чек-лист участника и гранд-финал 29–30 мая.</p></div><span class="scard__arrow" aria-hidden="true">→</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 04 РЕЙТИНГ ============ -->
+  <section class="hub-sec" id="rating">
+    <div class="wrap">
+      <div class="hub-sec__head">
+        <div class="hub-sec__title"><span class="hub-sec__num">04</span><h2 class="h-sec">Рейтинг</h2></div>
+        <p class="hub-sec__note">Общая таблица лиги и рейтинг частной лиги: поиск, сортировка по турам и лучший состав 21 тура на поле.</p>
+        <span class="hub-sec__count">2 экрана</span>
+      </div>
+      <div class="cards cards--2">
+        <a class="scard" href="rating.html">
+          <div class="scard__img"><img src="assets/previews/rating.webp" alt="Рейтинг" width="720" height="450"><span class="scard__badge">rating.html</span></div>
+          <div class="scard__body"><div><h3 class="scard__title">Рейтинг</h3><p class="scard__desc">Таблица лиги, поиск, сортировка по столбцам и лучший состав 21 тура.</p></div><span class="scard__arrow" aria-hidden="true">→</span></div>
+        </a>
+        <a class="scard" href="league.html">
+          <div class="scard__img"><img src="assets/previews/league.webp" alt="Рейтинг лиги" width="720" height="450"><span class="scard__badge">league.html</span></div>
+          <div class="scard__body"><div><h3 class="scard__title">Рейтинг лиги</h3><p class="scard__desc">Частная лига «Тест», таблица участников и состав лидера.</p></div><span class="scard__arrow" aria-hidden="true">→</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 05 ЛИГИ ============ -->
+  <section class="hub-sec" id="leagues">
+    <div class="wrap">
+      <div class="hub-sec__head">
+        <div class="hub-sec__title"><span class="hub-sec__num">05</span><h2 class="h-sec">Лиги</h2></div>
+        <p class="hub-sec__note">Личная лига, официальные лиги всех 18 клубов, вступление, приглашения и подтверждения.</p>
+        <span class="hub-sec__count">1 экран</span>
+      </div>
+      <div class="cards cards--1">
+        <a class="scard scard--wide" href="leagues.html">
+          <div class="scard__img"><img src="assets/previews/leagues.webp" alt="Мои лиги" width="720" height="450"><span class="scard__badge">leagues.html</span></div>
+          <div class="scard__body"><div><h3 class="scard__title">Мои лиги</h3><p class="scard__desc">Создание лиги, таблица «Название / Место», официальные лиги клубов с логотипами и вступлением, модалки приглашения и участников.</p></div><span class="scard__arrow" aria-hidden="true">→</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 06 ПРАВИЛА ============ -->
+  <section class="hub-sec" id="rules">
+    <div class="wrap">
+      <div class="hub-sec__head">
+        <div class="hub-sec__title"><span class="hub-sec__num">06</span><h2 class="h-sec">Правила</h2></div>
+        <p class="hub-sec__note">Полный регламент: термины, легенда обозначений, таблица очков по позициям и PDF-документы.</p>
+        <span class="hub-sec__count">1 экран</span>
+      </div>
+      <div class="cards cards--1">
+        <a class="scard scard--wide" href="rules.html">
+          <div class="scard__img"><img src="assets/previews/rules.webp" alt="Правила" width="720" height="450"><span class="scard__badge">rules.html</span></div>
+          <div class="scard__body"><div><h3 class="scard__title">Правила</h3><p class="scard__desc">Фэнтези-футбол, организатор, термины, «За что игроки получают очки?» и два PDF: правила ФНЛ Fantasy и фрибеты от PARI.</p></div><span class="scard__arrow" aria-hidden="true">→</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 07 ПРОФИЛЬ И ВХОД ============ -->
+  <section class="hub-sec" id="auth">
+    <div class="wrap">
+      <div class="hub-sec__head">
+        <div class="hub-sec__title"><span class="hub-sec__num">07</span><h2 class="h-sec">Профиль и вход</h2></div>
+        <p class="hub-sec__note">Личный кабинет с названием команды, согласиями и выходом — и отдельный экран авторизации.</p>
+        <span class="hub-sec__count">2 экрана</span>
+      </div>
+      <div class="cards cards--2">
+        <a class="scard" href="profile.html">
+          <div class="scard__img"><img src="assets/previews/profile.webp" alt="Профиль" width="720" height="450"><span class="scard__badge">profile.html</span></div>
+          <div class="scard__body"><div><h3 class="scard__title">Профиль</h3><p class="scard__desc">Команда «Локо», согласие на обработку данных, правила акции и выход.</p></div><span class="scard__arrow" aria-hidden="true">→</span></div>
+        </a>
+        <a class="scard" href="login.html">
+          <div class="scard__img"><img src="assets/previews/login.webp" alt="Авторизация" width="720" height="450"><span class="scard__badge">login.html</span></div>
+          <div class="scard__body"><div><h3 class="scard__title">Авторизация</h3><p class="scard__desc">Вход по телефону или e-mail, показ пароля, валидация и регистрация на FNL.PRO.</p></div><span class="scard__arrow" aria-hidden="true">→</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 08 ДИЗАЙН-СИСТЕМА ============ -->
+  <section class="hub-sec" id="ds-file">
+    <div class="wrap">
+      <div class="hub-sec__head">
+        <div class="hub-sec__title"><span class="hub-sec__num">08</span><h2 class="h-sec">Дизайн-система</h2></div>
+        <p class="hub-sec__note">Отдельный самодостаточный документ по дизайн-системе fnl.pro — источник всех токенов новой вёрстки.</p>
+        <span class="hub-sec__count">1 файл</span>
+      </div>
+      <div class="cards cards--1">
+        <a class="scard scard--wide scard--ds" href="design-system.html" target="_blank" rel="noopener">
+          <div class="scard__img"><img src="assets/previews/design.webp" alt="Дизайн-система fnl.pro" width="720" height="450"><span class="scard__badge">design-system.html ↗</span></div>
+          <div class="scard__body"><div><h3 class="scard__title">Дизайн-система fnl.pro</h3><p class="scard__desc">Токены и темы, типографика TT Runs / TT Norms, сетка и движение, 12 живых компонентов, 14 экранов, код и чек-лист новой страницы.</p></div><span class="scard__arrow" aria-hidden="true">→</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 09 MOBILE ============ -->
+  <section class="hub-sec" id="mobile">
+    <div class="wrap">
+      <div class="hub-sec__head">
+        <div class="hub-sec__title"><span class="hub-sec__num">09</span><h2 class="h-sec">Mobile</h2></div>
+        <p class="hub-sec__note">Никаких отдельных мобильных снимков: те же страницы адаптируются под 320–430 px. Нижняя навигация, бургер-меню, переключатель версий и таблицы со скроллом.</p>
+        <span class="hub-sec__count">390 px</span>
+      </div>
+      <div class="phones">
+        <a class="phone" href="team.html"><img src="assets/previews/m-team.webp" alt="Моя команда на мобильном" width="390" height="844"><span>Моя команда</span></a>
+        <a class="phone" href="arena.html"><img src="assets/previews/m-arena.webp" alt="Арена на мобильном" width="390" height="844"><span>Арена</span></a>
+        <a class="phone" href="rating.html"><img src="assets/previews/m-rating.webp" alt="Рейтинг на мобильном" width="390" height="844"><span>Рейтинг</span></a>
+        <a class="phone" href="leagues.html"><img src="assets/previews/m-leagues.webp" alt="Лиги на мобильном" width="390" height="844"><span>Лиги</span></a>
+        <a class="phone" href="rules.html"><img src="assets/previews/m-rules.webp" alt="Правила на мобильном" width="390" height="844"><span>Правила</span></a>
+        <a class="phone" href="login.html"><img src="assets/previews/m-login.webp" alt="Авторизация на мобильном" width="390" height="844"><span>Авторизация</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ФИНАЛЬНЫЙ CTA ============ -->
+  <section class="hub-final">
+    <div class="wrap">
+      <div class="hub-final__box">
+        <div>
+          <span class="eyebrow">Сравнить версии</span>
+          <h2 class="hub-final__title">Один и тот же экран —<br>два дизайна.</h2>
+          <p>Переключатель вверху каждой страницы ведёт на тот же экран в другой версии. Текущая вёрстка осталась прежней — с ней можно сравнить новую.</p>
+        </div>
+        <div class="hub-final__actions">
+          <a class="btn btn--lg" href="../index.html"><span>Текущая вёрстка</span></a>
+          <a class="btn btn--ghost btn--lg" href="team.html"><span>Новая вёрстка</span></a>
+          <a class="btn btn--plain" href="https://fantasy.fnl.pro/" target="_blank" rel="noopener">Живой сайт fantasy.fnl.pro ↗</a>
+        </div>
+      </div>
+      <p class="hub-disclaimer">Демо-вёрстка на дизайн-системе fnl.pro · данные зафиксированы на 20.12.2026 · реклама, cookie-баннер и плавающие промо не воспроизводились · все стили, шрифты и изображения локальные.</p>
+    </div>
+  </section>
+</main>
+
+<div id="fnlFoot"></div>
+<div id="fnlMobNav"></div>
+<script src="assets/js/shell.js"></script>
+</body>
+</html>

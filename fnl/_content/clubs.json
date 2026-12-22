@@ -1,0 +1,74 @@
+{
+ "arsenal": {
+  "name": "Арсенал",
+  "bytes": 67440
+ },
+ "veles": {
+  "name": "Велес",
+  "bytes": 27512
+ },
+ "volga": {
+  "name": "Волга",
+  "bytes": 38272
+ },
+ "enisey": {
+  "name": "Енисей",
+  "bytes": 55834
+ },
+ "kamaz": {
+  "name": "КАМАЗ",
+  "bytes": 64008
+ },
+ "leningradets": {
+  "name": "Ленинградец",
+  "bytes": 27132
+ },
+ "neftekhimik": {
+  "name": "Нефтехимик",
+  "bytes": 48884
+ },
+ "nn": {
+  "name": "Пари Нижний Новгород",
+  "bytes": 17852
+ },
+ "rotor": {
+  "name": "Ротор",
+  "bytes": 37134
+ },
+ "ska": {
+  "name": "СКА-Хабаровск",
+  "bytes": 39810
+ },
+ "sochi": {
+  "name": "Сочи",
+  "bytes": 58084
+ },
+ "spartak": {
+  "name": "Спартак",
+  "bytes": 52320
+ },
+ "tekstilshchik": {
+  "name": "Текстильщик",
+  "bytes": 53400
+ },
+ "torpedo": {
+  "name": "Торпедо Москва",
+  "bytes": 15898
+ },
+ "ural": {
+  "name": "Урал",
+  "bytes": 54952
+ },
+ "ufa": {
+  "name": "Уфа",
+  "bytes": 31934
+ },
+ "chelyabinsk": {
+  "name": "Челябинск",
+  "bytes": 31969
+ },
+ "shinnik": {
+  "name": "Шинник",
+  "bytes": 43590
+ }
+}
